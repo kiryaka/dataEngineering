@@ -90,28 +90,38 @@ body {
 .column-content {
   flex: 1;
   padding: 20px;
+  /* Use stable scrollbar gutter for flex containers */
   overflow-y: auto;
   overflow-x: hidden;
-  /* Reserve space for scrollbar */
-  padding-right: 24px;
+  scrollbar-gutter: stable;
+  /* Adjust padding to center content when no scrollbar */
+  padding-right: 8px;
 }
 
+/* Custom scrollbar styling - always visible but subtle */
 .column-content::-webkit-scrollbar {
   width: 8px;
 }
 
 .column-content::-webkit-scrollbar-track {
-  background: #f1f1f1;
+  background: #f8f9fa;
   border-radius: 4px;
 }
 
 .column-content::-webkit-scrollbar-thumb {
-  background: #c1c1c1;
+  background: #d1d5db;
   border-radius: 4px;
+  border: 1px solid #e5e7eb;
 }
 
 .column-content::-webkit-scrollbar-thumb:hover {
-  background: #a8a8a8;
+  background: #9ca3af;
+}
+
+/* Firefox scrollbar - stable style */
+.column-content {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db #f8f9fa;
 }
 
 .section {
