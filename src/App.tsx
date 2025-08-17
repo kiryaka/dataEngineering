@@ -54,13 +54,24 @@ const App: React.FC = () => {
         <div className="table-header">
           <h2>Modern Data Platform Architecture</h2>
           <div className="search-container">
-            <input
-              type="text"
-              placeholder="Search tools... (min 2 characters)"
-              value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
-              className="search-input"
-            />
+            <div className="search-input-wrapper">
+              <input
+                type="text"
+                placeholder="Search tools... (min 2 characters)"
+                value={searchTerm}
+                onChange={(e) => setSearchTerm(e.target.value)}
+                className="search-input"
+              />
+              {searchTerm.length > 0 && (
+                <span
+                  className="search-clear-icon"
+                  onClick={() => setSearchTerm('')}
+                  title="Clear search"
+                >
+                  ✕
+                </span>
+              )}
+            </div>
             {searchTerm.length >= 2 && (
               <div className="search-info">
                 Found {filteredColumns.reduce((total, col) => 
