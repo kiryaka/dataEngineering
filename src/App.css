@@ -45,6 +45,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 100;
+  position: relative;
 }
 
 .table-header h2 {
@@ -408,4 +409,49 @@ body {
   .tool-item {
     padding: 6px 12px;
   }
+}
+
+/* Search functionality */
+.search-container {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-input {
+  width: 250px;
+  padding: 8px 12px 8px 35px;
+  border: 1px solid #e1e8ed;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2395a5a6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='8'%3E%3C/circle%3E%3Cpath d='m21 21-4.35-4.35'%3E%3C/path%3E%3C/svg%3E") no-repeat 10px center;
+  color: #2c3e50;
+}
+
+.search-input:focus {
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.1);
+}
+
+.search-input::placeholder {
+  color: #95a5a6;
+  font-style: italic;
+}
+
+.search-info {
+  position: absolute;
+  top: 45px;
+  right: 20px;
+  font-size: 11px;
+  color: #7f8c8d;
+  font-weight: 500;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 4px 8px;
+  border-radius: 3px;
+  white-space: nowrap;
 }
