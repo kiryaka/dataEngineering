@@ -40,7 +40,7 @@ body {
 .table-header {
   background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
   color: white;
-  padding: 20px;
+  padding: 15px 20px;
   text-align: center;
   position: sticky;
   top: 0;
@@ -49,7 +49,7 @@ body {
 
 .table-header h2 {
   margin: 0;
-  font-size: 1.5rem;
+  font-size: 1.3rem;
   font-weight: 600;
 }
 
@@ -57,13 +57,13 @@ body {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 0;
-  min-height: calc(100vh - 80px);
+  height: calc(100vh - 60px);
   padding: 0;
 }
 
 .column {
   border-right: 1px solid #e1e8ed;
-  min-height: calc(100vh - 80px);
+  height: calc(100vh - 60px);
   background: white;
   display: flex;
   flex-direction: column;
@@ -75,14 +75,14 @@ body {
 
 .column-header {
   background: #f8f9fa;
-  padding: 20px;
+  padding: 12px 20px;
   text-align: center;
   border-bottom: 2px solid #e1e8ed;
   font-weight: 600;
-  font-size: 1.1rem;
+  font-size: 1rem;
   color: #2c3e50;
   position: sticky;
-  top: 80px;
+  top: 60px;
   z-index: 99;
   flex-shrink: 0;
 }
@@ -92,6 +92,26 @@ body {
   padding: 20px;
   overflow-y: auto;
   overflow-x: hidden;
+  /* Reserve space for scrollbar */
+  padding-right: 24px;
+}
+
+.column-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.column-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.column-content::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+.column-content::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
 }
 
 .section {
@@ -202,7 +222,7 @@ body {
   box-shadow: 0 1px 3px rgba(0,0,0,0.1);
   min-height: 32px;
   display: flex;
-  align-items: center;
+  flex-direction: column;
   cursor: pointer;
   transition: all 0.2s ease;
 }
@@ -253,9 +273,13 @@ body {
   transition: transform 0.2s ease;
 }
 
+.tool-item.expanded .tool-expand-icon {
+  transform: rotate(90deg);
+}
+
 /* Tool details expansion */
 .tool-details {
-  margin-top: 4px;
+  margin-top: 8px;
   padding: 12px;
   background: #f8f9fa;
   border-radius: 6px;

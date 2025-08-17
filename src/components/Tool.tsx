@@ -1,14 +1,5 @@
 import React, { useState } from 'react';
-
-interface ToolData {
-  name: string;
-  status: 'popular' | 'active' | 'emerging' | 'deprecated';
-  started: number;
-  peak_year: number;
-  description: string;
-  pros: string[];
-  cons: string[];
-}
+import type { ToolData } from '../types/architecture';
 
 interface ToolProps {
   tool: ToolData;
@@ -52,7 +43,7 @@ const Tool: React.FC<ToolProps> = ({ tool }) => {
   };
 
   return (
-    <div className="tool-item" onClick={toggleExpanded}>
+    <div className={`tool-item ${isExpanded ? 'expanded' : ''}`} onClick={toggleExpanded}>
       <div className="tool-content">
         <div className="tool-status-icon">
           <span className={getStatusColor(tool.status)} title={`${tool.status}: ${tool.description}`}>
