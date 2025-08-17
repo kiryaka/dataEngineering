@@ -1,0 +1,13 @@
+clickhouse:
+  target: dev
+  outputs:
+    dev:
+      type: clickhouse
+      schema: default
+      user: default
+      password: ''
+      host: host.docker.internal
+      port: 8123
+      secure: false
+      verify: false
+      retries: 1

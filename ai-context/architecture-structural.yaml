@@ -1,0 +1,1286 @@
+# Modern Data Platform Architecture - Structural Overview
+# Generated on: 2025-08-17T18:24:40.638Z
+# Format: Column -> Section -> Row -> Tools with IDs
+
+Analysis:
+  AI_MODELS:
+    Large Language Models:
+      gpt_4__openai_:
+        toolId: "gpt_4__openai_"
+        name: "GPT-4 (OpenAI)"
+      claude__anthropic_:
+        toolId: "claude__anthropic_"
+        name: "Claude (Anthropic)"
+      llama__meta_:
+        toolId: "llama__meta_"
+        name: "LLaMA (Meta)"
+      gemini__google_:
+        toolId: "gemini__google_"
+        name: "Gemini (Google)"
+      bert__google_:
+        toolId: "bert__google_"
+        name: "BERT (Google)"
+    Computer Vision:
+      resnet:
+        toolId: "resnet"
+        name: "ResNet"
+      yolo:
+        toolId: "yolo"
+        name: "YOLO"
+      vision_transformer__vit_:
+        toolId: "vision_transformer__vit_"
+        name: "Vision Transformer (ViT)"
+      efficientnet:
+        toolId: "efficientnet"
+        name: "EfficientNet"
+    Reinforcement Learning:
+      openai_gym:
+        toolId: "openai_gym"
+        name: "OpenAI Gym"
+      stable_baselines3:
+        toolId: "stable_baselines3"
+        name: "Stable Baselines3"
+      rllib:
+        toolId: "rllib"
+        name: "RLlib"
+      unity_ml_agents:
+        toolId: "unity_ml_agents"
+        name: "Unity ML-Agents"
+    Generative AI:
+      dall_e__openai_:
+        toolId: "dall_e__openai_"
+        name: "DALL-E (OpenAI)"
+      midjourney:
+        toolId: "midjourney"
+        name: "Midjourney"
+      stable_diffusion:
+        toolId: "stable_diffusion"
+        name: "Stable Diffusion"
+      chatgpt__openai_:
+        toolId: "chatgpt__openai_"
+        name: "ChatGPT (OpenAI)"
+      github_copilot:
+        toolId: "github_copilot"
+        name: "GitHub Copilot"
+    Modern ML Platforms:
+      databricks_ml:
+        toolId: "databricks_ml"
+        name: "Databricks ML"
+      sagemaker:
+        toolId: "sagemaker"
+        name: "SageMaker"
+      vertex_ai:
+        toolId: "vertex_ai"
+        name: "Vertex AI"
+      mlflow:
+        toolId: "mlflow"
+        name: "MLflow"
+      kubeflow:
+        toolId: "kubeflow"
+        name: "Kubeflow"
+
+  Insights:
+    Business Intelligence:
+      tableau:
+        toolId: "tableau"
+        name: "Tableau"
+      power_bi:
+        toolId: "power_bi"
+        name: "Power BI"
+      qlikview_qlik_sense:
+        toolId: "qlikview_qlik_sense"
+        name: "QlikView/Qlik Sense"
+      looker:
+        toolId: "looker"
+        name: "Looker"
+      microstrategy:
+        toolId: "microstrategy"
+        name: "MicroStrategy"
+    Data Discovery:
+      apache_zeppelin:
+        toolId: "apache_zeppelin"
+        name: "Apache Zeppelin"
+      jupyter_notebooks:
+        toolId: "jupyter_notebooks"
+        name: "Jupyter Notebooks"
+      databricks_notebooks:
+        toolId: "databricks_notebooks"
+        name: "Databricks Notebooks"
+      google_colab:
+        toolId: "google_colab"
+        name: "Google Colab"
+    Anomaly Detection:
+      isolation_forest:
+        toolId: "isolation_forest"
+        name: "Isolation Forest"
+      one_class_svm:
+        toolId: "one_class_svm"
+        name: "One-Class SVM"
+      dbscan:
+        toolId: "dbscan"
+        name: "DBSCAN"
+      monte_carlo:
+        toolId: "monte_carlo"
+        name: "Monte Carlo"
+    Pattern Recognition:
+      scikit_learn:
+        toolId: "scikit_learn"
+        name: "Scikit-learn"
+      r__caret_package_:
+        toolId: "r__caret_package_"
+        name: "R (caret package)"
+      weka:
+        toolId: "weka"
+        name: "Weka"
+      rapidminer:
+        toolId: "rapidminer"
+        name: "RapidMiner"
+
+  Predictions:
+    Machine Learning:
+      scikit_learn:
+        toolId: "scikit_learn"
+        name: "Scikit-learn"
+      tensorflow:
+        toolId: "tensorflow"
+        name: "TensorFlow"
+      pytorch:
+        toolId: "pytorch"
+        name: "PyTorch"
+      apache_spark_mllib:
+        toolId: "apache_spark_mllib"
+        name: "Apache Spark MLlib"
+      h2o_ai:
+        toolId: "h2o_ai"
+        name: "H2O.ai"
+    Deep Learning:
+      tensorflow:
+        toolId: "tensorflow"
+        name: "TensorFlow"
+      pytorch:
+        toolId: "pytorch"
+        name: "PyTorch"
+      keras:
+        toolId: "keras"
+        name: "Keras"
+      fast_ai:
+        toolId: "fast_ai"
+        name: "Fast.ai"
+      caffe:
+        toolId: "caffe"
+        name: "Caffe"
+    AutoML:
+      google_automl:
+        toolId: "google_automl"
+        name: "Google AutoML"
+      datarobot:
+        toolId: "datarobot"
+        name: "DataRobot"
+      h2o_automl:
+        toolId: "h2o_automl"
+        name: "H2O AutoML"
+      azure_automl:
+        toolId: "azure_automl"
+        name: "Azure AutoML"
+    Time Series Forecasting:
+      prophet:
+        toolId: "prophet"
+        name: "Prophet"
+      arima__statsmodels_:
+        toolId: "arima__statsmodels_"
+        name: "ARIMA (statsmodels)"
+      lstm__keras_tensorflow_:
+        toolId: "lstm__keras_tensorflow_"
+        name: "LSTM (Keras/TensorFlow)"
+      r__forecast_package_:
+        toolId: "r__forecast_package_"
+        name: "R (forecast package)"
+      amazon_forecast:
+        toolId: "amazon_forecast"
+        name: "Amazon Forecast"
+
+  Statistics:
+    Descriptive Analytics:
+      pandas:
+        toolId: "pandas"
+        name: "Pandas"
+      numpy:
+        toolId: "numpy"
+        name: "NumPy"
+      r__base_:
+        toolId: "r__base_"
+        name: "R (Base)"
+      sas:
+        toolId: "sas"
+        name: "SAS"
+    Statistical Testing:
+      scipy:
+        toolId: "scipy"
+        name: "SciPy"
+      r__stats_package_:
+        toolId: "r__stats_package_"
+        name: "R (stats package)"
+      jmp:
+        toolId: "jmp"
+        name: "JMP"
+      minitab:
+        toolId: "minitab"
+        name: "Minitab"
+    Correlation Analysis:
+      pandas_corr__:
+        toolId: "pandas_corr__"
+        name: "Pandas corr()"
+      r__cor_package_:
+        toolId: "r__cor_package_"
+        name: "R (cor package)"
+      spss:
+        toolId: "spss"
+        name: "SPSS"
+      stata:
+        toolId: "stata"
+        name: "Stata"
+    Trend Analysis:
+      prophet:
+        toolId: "prophet"
+        name: "Prophet"
+      arima__statsmodels_:
+        toolId: "arima__statsmodels_"
+        name: "ARIMA (statsmodels)"
+      r__forecast_package_:
+        toolId: "r__forecast_package_"
+        name: "R (forecast package)"
+      tableau:
+        toolId: "tableau"
+        name: "Tableau"
+      power_bi:
+        toolId: "power_bi"
+        name: "Power BI"
+
+
+Enablers:
+  Governance:
+    Data Governance Platforms:
+      collibra:
+        toolId: "collibra"
+        name: "Collibra"
+      alation:
+        toolId: "alation"
+        name: "Alation"
+      datahub:
+        toolId: "datahub"
+        name: "DataHub"
+      apache_atlas:
+        toolId: "apache_atlas"
+        name: "Apache Atlas"
+      ibm_infosphere_information_governance_catalog:
+        toolId: "ibm_infosphere_information_governance_catalog"
+        name: "IBM InfoSphere Information Governance Catalog"
+    Data Observability:
+      data_world:
+        toolId: "data_world"
+        name: "Data.world"
+      amundsen:
+        toolId: "amundsen"
+        name: "Amundsen"
+      monte_carlo:
+        toolId: "monte_carlo"
+        name: "Monte Carlo"
+      anomalo:
+        toolId: "anomalo"
+        name: "Anomalo"
+    Data Quality Management:
+      great_expectations:
+        toolId: "great_expectations"
+        name: "Great Expectations"
+      apache_griffin:
+        toolId: "apache_griffin"
+        name: "Apache Griffin"
+      talend_data_quality:
+        toolId: "talend_data_quality"
+        name: "Talend Data Quality"
+      informatica_data_quality:
+        toolId: "informatica_data_quality"
+        name: "Informatica Data Quality"
+      microsoft_data_quality_services:
+        toolId: "microsoft_data_quality_services"
+        name: "Microsoft Data Quality Services"
+    Compliance & Auditing:
+      collibra_privacy___risk:
+        toolId: "collibra_privacy___risk"
+        name: "Collibra Privacy & Risk"
+      onetrust:
+        toolId: "onetrust"
+        name: "OneTrust"
+      trustarc:
+        toolId: "trustarc"
+        name: "TrustArc"
+      bigid:
+        toolId: "bigid"
+        name: "BigID"
+      apache_ranger:
+        toolId: "apache_ranger"
+        name: "Apache Ranger"
+    Data Lineage & Cataloging:
+      apache_atlas:
+        toolId: "apache_atlas"
+        name: "Apache Atlas"
+      datalineage_io:
+        toolId: "datalineage_io"
+        name: "DataLineage.io"
+      manta:
+        toolId: "manta"
+        name: "Manta"
+      octopai:
+        toolId: "octopai"
+        name: "Octopai"
+      collibra_data_lineage:
+        toolId: "collibra_data_lineage"
+        name: "Collibra Data Lineage"
+
+  Infrastructure:
+    Cloud Platforms:
+      aws__amazon_web_services_:
+        toolId: "aws__amazon_web_services_"
+        name: "AWS (Amazon Web Services)"
+      microsoft_azure:
+        toolId: "microsoft_azure"
+        name: "Microsoft Azure"
+      google_cloud_platform:
+        toolId: "google_cloud_platform"
+        name: "Google Cloud Platform"
+      ibm_cloud:
+        toolId: "ibm_cloud"
+        name: "IBM Cloud"
+      oracle_cloud:
+        toolId: "oracle_cloud"
+        name: "Oracle Cloud"
+    Hadoop Ecosystem:
+      apache_hadoop:
+        toolId: "apache_hadoop"
+        name: "Apache Hadoop"
+      cloudera:
+        toolId: "cloudera"
+        name: "Cloudera"
+      hortonworks:
+        toolId: "hortonworks"
+        name: "Hortonworks"
+      mapr:
+        toolId: "mapr"
+        name: "MapR"
+    Container Orchestration:
+      kubernetes:
+        toolId: "kubernetes"
+        name: "Kubernetes"
+      docker_swarm:
+        toolId: "docker_swarm"
+        name: "Docker Swarm"
+      apache_mesos:
+        toolId: "apache_mesos"
+        name: "Apache Mesos"
+      amazon_ecs:
+        toolId: "amazon_ecs"
+        name: "Amazon ECS"
+      azure_kubernetes_service:
+        toolId: "azure_kubernetes_service"
+        name: "Azure Kubernetes Service"
+    Infrastructure as Code:
+      terraform:
+        toolId: "terraform"
+        name: "Terraform"
+      aws_cloudformation:
+        toolId: "aws_cloudformation"
+        name: "AWS CloudFormation"
+      azure_resource_manager:
+        toolId: "azure_resource_manager"
+        name: "Azure Resource Manager"
+      ansible:
+        toolId: "ansible"
+        name: "Ansible"
+      chef:
+        toolId: "chef"
+        name: "Chef"
+    Monitoring & Observability:
+      prometheus:
+        toolId: "prometheus"
+        name: "Prometheus"
+      grafana:
+        toolId: "grafana"
+        name: "Grafana"
+      datadog:
+        toolId: "datadog"
+        name: "Datadog"
+      new_relic:
+        toolId: "new_relic"
+        name: "New Relic"
+      splunk:
+        toolId: "splunk"
+        name: "Splunk"
+    Cloud-Native Platforms:
+      hashicorp_terraform:
+        toolId: "hashicorp_terraform"
+        name: "HashiCorp Terraform"
+      pulumi:
+        toolId: "pulumi"
+        name: "Pulumi"
+      gitlab_ci_cd:
+        toolId: "gitlab_ci_cd"
+        name: "GitLab CI/CD"
+
+  Orchestration:
+    Workflow Orchestration:
+      apache_airflow:
+        toolId: "apache_airflow"
+        name: "Apache Airflow"
+      apache_nifi:
+        toolId: "apache_nifi"
+        name: "Apache NiFi"
+      prefect:
+        toolId: "prefect"
+        name: "Prefect"
+      dagster:
+        toolId: "dagster"
+        name: "Dagster"
+      luigi:
+        toolId: "luigi"
+        name: "Luigi"
+    Data Pipeline Orchestration:
+      apache_beam:
+        toolId: "apache_beam"
+        name: "Apache Beam"
+      apache_spark:
+        toolId: "apache_spark"
+        name: "Apache Spark"
+      apache_flink:
+        toolId: "apache_flink"
+        name: "Apache Flink"
+      kafka_streams:
+        toolId: "kafka_streams"
+        name: "Kafka Streams"
+      aws_glue:
+        toolId: "aws_glue"
+        name: "AWS Glue"
+    Job Scheduling:
+      apache_airflow:
+        toolId: "apache_airflow"
+        name: "Apache Airflow"
+      cron:
+        toolId: "cron"
+        name: "Cron"
+      quartz:
+        toolId: "quartz"
+        name: "Quartz"
+      aws_eventbridge:
+        toolId: "aws_eventbridge"
+        name: "AWS EventBridge"
+      azure_scheduler:
+        toolId: "azure_scheduler"
+        name: "Azure Scheduler"
+    Resource Management:
+      apache_mesos:
+        toolId: "apache_mesos"
+        name: "Apache Mesos"
+      apache_yarn:
+        toolId: "apache_yarn"
+        name: "Apache YARN"
+      kubernetes:
+        toolId: "kubernetes"
+        name: "Kubernetes"
+      docker_swarm:
+        toolId: "docker_swarm"
+        name: "Docker Swarm"
+      amazon_ecs:
+        toolId: "amazon_ecs"
+        name: "Amazon ECS"
+
+  Security:
+    Identity & Access Management:
+      okta:
+        toolId: "okta"
+        name: "Okta"
+      microsoft_azure_ad:
+        toolId: "microsoft_azure_ad"
+        name: "Microsoft Azure AD"
+      aws_iam:
+        toolId: "aws_iam"
+        name: "AWS IAM"
+      google_cloud_iam:
+        toolId: "google_cloud_iam"
+        name: "Google Cloud IAM"
+      keycloak:
+        toolId: "keycloak"
+        name: "Keycloak"
+    Data Encryption:
+      aws_kms:
+        toolId: "aws_kms"
+        name: "AWS KMS"
+      azure_key_vault:
+        toolId: "azure_key_vault"
+        name: "Azure Key Vault"
+      google_cloud_kms:
+        toolId: "google_cloud_kms"
+        name: "Google Cloud KMS"
+      hashicorp_vault:
+        toolId: "hashicorp_vault"
+        name: "HashiCorp Vault"
+      openssl:
+        toolId: "openssl"
+        name: "OpenSSL"
+    Network Security:
+      aws_waf:
+        toolId: "aws_waf"
+        name: "AWS WAF"
+      azure_application_gateway:
+        toolId: "azure_application_gateway"
+        name: "Azure Application Gateway"
+      cloudflare:
+        toolId: "cloudflare"
+        name: "Cloudflare"
+      modsecurity:
+        toolId: "modsecurity"
+        name: "ModSecurity"
+      pfsense:
+        toolId: "pfsense"
+        name: "pfSense"
+    Data Loss Prevention:
+      symantec_dlp:
+        toolId: "symantec_dlp"
+        name: "Symantec DLP"
+      microsoft_365_dlp:
+        toolId: "microsoft_365_dlp"
+        name: "Microsoft 365 DLP"
+      google_workspace_dlp:
+        toolId: "google_workspace_dlp"
+        name: "Google Workspace DLP"
+      aws_macie:
+        toolId: "aws_macie"
+        name: "AWS Macie"
+      azure_information_protection:
+        toolId: "azure_information_protection"
+        name: "Azure Information Protection"
+
+
+ETL:
+  Cleansing:
+    Data Validation:
+      great_expectations:
+        toolId: "great_expectations"
+        name: "Great Expectations"
+      deequ:
+        toolId: "deequ"
+        name: "Deequ"
+      pydantic:
+        toolId: "pydantic"
+        name: "Pydantic"
+    Data Profiling:
+      pandas_profiling:
+        toolId: "pandas_profiling"
+        name: "Pandas Profiling"
+      sweetviz:
+        toolId: "sweetviz"
+        name: "Sweetviz"
+      datacleaner:
+        toolId: "datacleaner"
+        name: "DataCleaner"
+    Data Standardization:
+      openrefine:
+        toolId: "openrefine"
+        name: "OpenRefine"
+      trifacta:
+        toolId: "trifacta"
+        name: "Trifacta"
+      datawrangler:
+        toolId: "datawrangler"
+        name: "DataWrangler"
+    Quality Checks:
+      monte_carlo:
+        toolId: "monte_carlo"
+        name: "Monte Carlo"
+      soda:
+        toolId: "soda"
+        name: "Soda"
+      anomalo:
+        toolId: "anomalo"
+        name: "Anomalo"
+
+  Enrichment:
+    Data Transformation:
+      dbt__data_build_tool_:
+        toolId: "dbt__data_build_tool_"
+        name: "dbt (data build tool)"
+      apache_spark:
+        toolId: "apache_spark"
+        name: "Apache Spark"
+      pandas:
+        toolId: "pandas"
+        name: "Pandas"
+    Data Enrichment:
+      fivetran:
+        toolId: "fivetran"
+        name: "Fivetran"
+      stitch_data:
+        toolId: "stitch_data"
+        name: "Stitch Data"
+      segment:
+        toolId: "segment"
+        name: "Segment"
+    Data Quality Enhancement:
+      datarobot:
+        toolId: "datarobot"
+        name: "DataRobot"
+      feature_store:
+        toolId: "feature_store"
+        name: "Feature Store"
+      dataiku:
+        toolId: "dataiku"
+        name: "Dataiku"
+    Metadata Management:
+      apache_atlas:
+        toolId: "apache_atlas"
+        name: "Apache Atlas"
+      datahub:
+        toolId: "datahub"
+        name: "DataHub"
+      collibra:
+        toolId: "collibra"
+        name: "Collibra"
+
+  Ingestion:
+    Batch Processing:
+      apache_spark:
+        toolId: "apache_spark"
+        name: "Apache Spark"
+      apache_airflow:
+        toolId: "apache_airflow"
+        name: "Apache Airflow"
+      apache_nifi:
+        toolId: "apache_nifi"
+        name: "Apache NiFi"
+      talend:
+        toolId: "talend"
+        name: "Talend"
+      informatica_powercenter:
+        toolId: "informatica_powercenter"
+        name: "Informatica PowerCenter"
+    Big Data Processing:
+      apache_sqoop:
+        toolId: "apache_sqoop"
+        name: "Apache Sqoop"
+      apache_flume:
+        toolId: "apache_flume"
+        name: "Apache Flume"
+      apache_oozie:
+        toolId: "apache_oozie"
+        name: "Apache Oozie"
+      apache_storm:
+        toolId: "apache_storm"
+        name: "Apache Storm"
+    Stream Processing:
+      apache_kafka:
+        toolId: "apache_kafka"
+        name: "Apache Kafka"
+      apache_flink:
+        toolId: "apache_flink"
+        name: "Apache Flink"
+      apache_pulsar:
+        toolId: "apache_pulsar"
+        name: "Apache Pulsar"
+      apache_samza:
+        toolId: "apache_samza"
+        name: "Apache Samza"
+    Change Data Capture:
+      debezium:
+        toolId: "debezium"
+        name: "Debezium"
+      aws_dms:
+        toolId: "aws_dms"
+        name: "AWS DMS"
+      confluent_connect:
+        toolId: "confluent_connect"
+        name: "Confluent Connect"
+      oracle_goldengate:
+        toolId: "oracle_goldengate"
+        name: "Oracle GoldenGate"
+    API Integration:
+      apache_camel:
+        toolId: "apache_camel"
+        name: "Apache Camel"
+      zapier:
+        toolId: "zapier"
+        name: "Zapier"
+      n8n:
+        toolId: "n8n"
+        name: "n8n"
+      mulesoft_anypoint:
+        toolId: "mulesoft_anypoint"
+        name: "MuleSoft Anypoint"
+      boomi:
+        toolId: "boomi"
+        name: "Boomi"
+    Enterprise Legacy Systems:
+      ibm_datastage:
+        toolId: "ibm_datastage"
+        name: "IBM DataStage"
+      sas_data_integration_studio:
+        toolId: "sas_data_integration_studio"
+        name: "SAS Data Integration Studio"
+      ab_initio:
+        toolId: "ab_initio"
+        name: "Ab Initio"
+      mainframe_systems:
+        toolId: "mainframe_systems"
+        name: "Mainframe Systems"
+      sap_systems:
+        toolId: "sap_systems"
+        name: "SAP Systems"
+      salesforce:
+        toolId: "salesforce"
+        name: "Salesforce"
+
+  Sources:
+    Raw Files:
+      csv:
+        toolId: "csv"
+        name: "CSV"
+      json:
+        toolId: "json"
+        name: "JSON"
+      xml:
+        toolId: "xml"
+        name: "XML"
+      excel___xlsx_:
+        toolId: "excel___xlsx_"
+        name: "Excel (.xlsx)"
+    Big Data (Parquet, ORC):
+      apache_parquet:
+        toolId: "apache_parquet"
+        name: "Apache Parquet"
+      apache_orc:
+        toolId: "apache_orc"
+        name: "Apache ORC"
+      avro:
+        toolId: "avro"
+        name: "Avro"
+      arrow:
+        toolId: "arrow"
+        name: "Arrow"
+    OLAP Systems:
+      postgresql:
+        toolId: "postgresql"
+        name: "PostgreSQL"
+      mysql:
+        toolId: "mysql"
+        name: "MySQL"
+      oracle:
+        toolId: "oracle"
+        name: "Oracle"
+      sql_server:
+        toolId: "sql_server"
+        name: "SQL Server"
+    APIs & Streams:
+      apache_kafka:
+        toolId: "apache_kafka"
+        name: "Apache Kafka"
+      apache_pulsar:
+        toolId: "apache_pulsar"
+        name: "Apache Pulsar"
+      rest_apis:
+        toolId: "rest_apis"
+        name: "REST APIs"
+      grpc:
+        toolId: "grpc"
+        name: "gRPC"
+
+
+Reporting:
+  Dashboards:
+    Business Intelligence Dashboards:
+      tableau:
+        toolId: "tableau"
+        name: "Tableau"
+      power_bi:
+        toolId: "power_bi"
+        name: "Power BI"
+      qlikview_qlik_sense:
+        toolId: "qlikview_qlik_sense"
+        name: "QlikView/Qlik Sense"
+      looker:
+        toolId: "looker"
+        name: "Looker"
+      microstrategy:
+        toolId: "microstrategy"
+        name: "MicroStrategy"
+    Enterprise Legacy BI:
+      business_objects:
+        toolId: "business_objects"
+        name: "Business Objects"
+      cognos:
+        toolId: "cognos"
+        name: "Cognos"
+      hyperion:
+        toolId: "hyperion"
+        name: "Hyperion"
+      crystal_reports:
+        toolId: "crystal_reports"
+        name: "Crystal Reports"
+    Real-time Dashboards:
+      grafana:
+        toolId: "grafana"
+        name: "Grafana"
+      kibana:
+        toolId: "kibana"
+        name: "Kibana"
+      datadog:
+        toolId: "datadog"
+        name: "Datadog"
+      new_relic:
+        toolId: "new_relic"
+        name: "New Relic"
+      splunk:
+        toolId: "splunk"
+        name: "Splunk"
+    Custom Dashboard Frameworks:
+      d3_js:
+        toolId: "d3_js"
+        name: "D3.js"
+      chart_js:
+        toolId: "chart_js"
+        name: "Chart.js"
+      plotly:
+        toolId: "plotly"
+        name: "Plotly"
+      apache_superset:
+        toolId: "apache_superset"
+        name: "Apache Superset"
+      metabase:
+        toolId: "metabase"
+        name: "Metabase"
+    Embedded Dashboards:
+      tableau_embedded:
+        toolId: "tableau_embedded"
+        name: "Tableau Embedded"
+      power_bi_embedded:
+        toolId: "power_bi_embedded"
+        name: "Power BI Embedded"
+      looker_embedded:
+        toolId: "looker_embedded"
+        name: "Looker Embedded"
+      chart_js_embedded:
+        toolId: "chart_js_embedded"
+        name: "Chart.js Embedded"
+      d3_js_embedded:
+        toolId: "d3_js_embedded"
+        name: "D3.js Embedded"
+
+  Delivery:
+    Email Delivery:
+      sendgrid:
+        toolId: "sendgrid"
+        name: "SendGrid"
+      mailgun:
+        toolId: "mailgun"
+        name: "Mailgun"
+      amazon_ses:
+        toolId: "amazon_ses"
+        name: "Amazon SES"
+      smtp_servers:
+        toolId: "smtp_servers"
+        name: "SMTP Servers"
+    API Delivery:
+      rest_apis:
+        toolId: "rest_apis"
+        name: "REST APIs"
+      graphql:
+        toolId: "graphql"
+        name: "GraphQL"
+      grpc:
+        toolId: "grpc"
+        name: "gRPC"
+      websockets:
+        toolId: "websockets"
+        name: "WebSockets"
+    File Delivery:
+      ftp_sftp:
+        toolId: "ftp_sftp"
+        name: "FTP/SFTP"
+      cloud_storage:
+        toolId: "cloud_storage"
+        name: "Cloud Storage"
+      cdn_services:
+        toolId: "cdn_services"
+        name: "CDN Services"
+    Real-time Delivery:
+      apache_kafka:
+        toolId: "apache_kafka"
+        name: "Apache Kafka"
+      apache_pulsar:
+        toolId: "apache_pulsar"
+        name: "Apache Pulsar"
+      redis:
+        toolId: "redis"
+        name: "Redis"
+      rabbitmq:
+        toolId: "rabbitmq"
+        name: "RabbitMQ"
+
+  Reports:
+    Business Reports:
+      crystal_reports:
+        toolId: "crystal_reports"
+        name: "Crystal Reports"
+      ssrs__sql_server_reporting_services_:
+        toolId: "ssrs__sql_server_reporting_services_"
+        name: "SSRS (SQL Server Reporting Services)"
+      jasperreports:
+        toolId: "jasperreports"
+        name: "JasperReports"
+      birt__business_intelligence_and_reporting_tools_:
+        toolId: "birt__business_intelligence_and_reporting_tools_"
+        name: "BIRT (Business Intelligence and Reporting Tools)"
+      power_bi_report_builder:
+        toolId: "power_bi_report_builder"
+        name: "Power BI Report Builder"
+    Automated Reports:
+      apache_airflow:
+        toolId: "apache_airflow"
+        name: "Apache Airflow"
+      apache_nifi:
+        toolId: "apache_nifi"
+        name: "Apache NiFi"
+      talend:
+        toolId: "talend"
+        name: "Talend"
+      informatica_powercenter:
+        toolId: "informatica_powercenter"
+        name: "Informatica PowerCenter"
+      cron_jobs:
+        toolId: "cron_jobs"
+        name: "Cron Jobs"
+    Report Templates:
+      microsoft_word:
+        toolId: "microsoft_word"
+        name: "Microsoft Word"
+      adobe_indesign:
+        toolId: "adobe_indesign"
+        name: "Adobe InDesign"
+      latex:
+        toolId: "latex"
+        name: "LaTeX"
+      markdown:
+        toolId: "markdown"
+        name: "Markdown"
+      html_css:
+        toolId: "html_css"
+        name: "HTML/CSS"
+    Report Distribution:
+      email_distribution:
+        toolId: "email_distribution"
+        name: "Email Distribution"
+      sharepoint:
+        toolId: "sharepoint"
+        name: "SharePoint"
+      google_drive:
+        toolId: "google_drive"
+        name: "Google Drive"
+      dropbox:
+        toolId: "dropbox"
+        name: "Dropbox"
+      slack:
+        toolId: "slack"
+        name: "Slack"
+
+  Visualizations:
+    Chart Libraries:
+      d3_js:
+        toolId: "d3_js"
+        name: "D3.js"
+      chart_js:
+        toolId: "chart_js"
+        name: "Chart.js"
+      plotly_js:
+        toolId: "plotly_js"
+        name: "Plotly.js"
+      highcharts:
+        toolId: "highcharts"
+        name: "Highcharts"
+      apache_echarts:
+        toolId: "apache_echarts"
+        name: "Apache ECharts"
+    Business Intelligence Visualization:
+      tableau:
+        toolId: "tableau"
+        name: "Tableau"
+      power_bi:
+        toolId: "power_bi"
+        name: "Power BI"
+      qlikview_qlik_sense:
+        toolId: "qlikview_qlik_sense"
+        name: "QlikView/Qlik Sense"
+      looker:
+        toolId: "looker"
+        name: "Looker"
+    Scientific Visualization:
+      matplotlib:
+        toolId: "matplotlib"
+        name: "Matplotlib"
+      r__ggplot2_:
+        toolId: "r__ggplot2_"
+        name: "R (ggplot2)"
+      plotly__python_r_:
+        toolId: "plotly__python_r_"
+        name: "Plotly (Python/R)"
+      bokeh:
+        toolId: "bokeh"
+        name: "Bokeh"
+    Geospatial Visualization:
+      leaflet:
+        toolId: "leaflet"
+        name: "Leaflet"
+      mapbox_gl_js:
+        toolId: "mapbox_gl_js"
+        name: "Mapbox GL JS"
+      google_maps_api:
+        toolId: "google_maps_api"
+        name: "Google Maps API"
+      qgis:
+        toolId: "qgis"
+        name: "QGIS"
+      arcgis:
+        toolId: "arcgis"
+        name: "ArcGIS"
+
+
+Storage:
+  DATA_LAKE:
+    Object Storage:
+      amazon_s3:
+        toolId: "amazon_s3"
+        name: "Amazon S3"
+      azure_blob_storage:
+        toolId: "azure_blob_storage"
+        name: "Azure Blob Storage"
+      google_cloud_storage:
+        toolId: "google_cloud_storage"
+        name: "Google Cloud Storage"
+    Cloud-Native Platforms:
+      databricks:
+        toolId: "databricks"
+        name: "Databricks"
+      confluent:
+        toolId: "confluent"
+        name: "Confluent"
+      mongodb_atlas:
+        toolId: "mongodb_atlas"
+        name: "MongoDB Atlas"
+      snowflake:
+        toolId: "snowflake"
+        name: "Snowflake"
+    Data Lake Formats:
+      apache_parquet:
+        toolId: "apache_parquet"
+        name: "Apache Parquet"
+      apache_iceberg:
+        toolId: "apache_iceberg"
+        name: "Apache Iceberg"
+      delta_lake:
+        toolId: "delta_lake"
+        name: "Delta Lake"
+    Data Lake Management:
+      aws_lake_formation:
+        toolId: "aws_lake_formation"
+        name: "AWS Lake Formation"
+      apache_ranger:
+        toolId: "apache_ranger"
+        name: "Apache Ranger"
+      apache_atlas:
+        toolId: "apache_atlas"
+        name: "Apache Atlas"
+    Data Lake Analytics:
+      amazon_athena:
+        toolId: "amazon_athena"
+        name: "Amazon Athena"
+      presto:
+        toolId: "presto"
+        name: "Presto"
+      trino:
+        toolId: "trino"
+        name: "Trino"
+
+  Data Warehouse:
+    Relational Databases:
+      postgresql:
+        toolId: "postgresql"
+        name: "PostgreSQL"
+      oracle_database:
+        toolId: "oracle_database"
+        name: "Oracle Database"
+      microsoft_sql_server:
+        toolId: "microsoft_sql_server"
+        name: "Microsoft SQL Server"
+      mysql:
+        toolId: "mysql"
+        name: "MySQL"
+      ibm_db2:
+        toolId: "ibm_db2"
+        name: "IBM Db2"
+    Columnar Storage:
+      clickhouse:
+        toolId: "clickhouse"
+        name: "ClickHouse"
+      amazon_redshift:
+        toolId: "amazon_redshift"
+        name: "Amazon Redshift"
+      snowflake:
+        toolId: "snowflake"
+        name: "Snowflake"
+      google_bigquery:
+        toolId: "google_bigquery"
+        name: "Google BigQuery"
+      apache_druid:
+        toolId: "apache_druid"
+        name: "Apache Druid"
+    OLAP Cubes:
+      microsoft_analysis_services:
+        toolId: "microsoft_analysis_services"
+        name: "Microsoft Analysis Services"
+      oracle_essbase:
+        toolId: "oracle_essbase"
+        name: "Oracle Essbase"
+      ibm_cognos_tm1:
+        toolId: "ibm_cognos_tm1"
+        name: "IBM Cognos TM1"
+      apache_kylin:
+        toolId: "apache_kylin"
+        name: "Apache Kylin"
+    Indexing & Partitioning:
+      postgresql_indexing:
+        toolId: "postgresql_indexing"
+        name: "PostgreSQL Indexing"
+      oracle_partitioning:
+        toolId: "oracle_partitioning"
+        name: "Oracle Partitioning"
+      sql_server_partitioning:
+        toolId: "sql_server_partitioning"
+        name: "SQL Server Partitioning"
+      mysql_partitioning:
+        toolId: "mysql_partitioning"
+        name: "MySQL Partitioning"
+
+  Metadata Management:
+    Data Catalogs:
+      apache_atlas:
+        toolId: "apache_atlas"
+        name: "Apache Atlas"
+      datahub:
+        toolId: "datahub"
+        name: "DataHub"
+      collibra:
+        toolId: "collibra"
+        name: "Collibra"
+      alation:
+        toolId: "alation"
+        name: "Alation"
+    Data Lineage:
+      apache_atlas:
+        toolId: "apache_atlas"
+        name: "Apache Atlas"
+      datalineage_io:
+        toolId: "datalineage_io"
+        name: "DataLineage.io"
+      manta:
+        toolId: "manta"
+        name: "Manta"
+      octopai:
+        toolId: "octopai"
+        name: "Octopai"
+    Data Dictionaries:
+      collibra_data_dictionary:
+        toolId: "collibra_data_dictionary"
+        name: "Collibra Data Dictionary"
+      ibm_infosphere_business_glossary:
+        toolId: "ibm_infosphere_business_glossary"
+        name: "IBM InfoSphere Business Glossary"
+      dataedo:
+        toolId: "dataedo"
+        name: "Dataedo"
+      sap_data_dictionary:
+        toolId: "sap_data_dictionary"
+        name: "SAP Data Dictionary"
+    Schema Management:
+      apache_avro:
+        toolId: "apache_avro"
+        name: "Apache Avro"
+      apache_schema_registry:
+        toolId: "apache_schema_registry"
+        name: "Apache Schema Registry"
+      confluent_schema_registry:
+        toolId: "confluent_schema_registry"
+        name: "Confluent Schema Registry"
+      aws_glue_schema_registry:
+        toolId: "aws_glue_schema_registry"
+        name: "AWS Glue Schema Registry"
+
+  Real-time Storage:
+    Streaming Databases:
+      clickhouse:
+        toolId: "clickhouse"
+        name: "ClickHouse"
+      apache_kafka:
+        toolId: "apache_kafka"
+        name: "Apache Kafka"
+      apache_pulsar:
+        toolId: "apache_pulsar"
+        name: "Apache Pulsar"
+      amazon_kinesis:
+        toolId: "amazon_kinesis"
+        name: "Amazon Kinesis"
+      google_cloud_pub_sub:
+        toolId: "google_cloud_pub_sub"
+        name: "Google Cloud Pub/Sub"
+    In-Memory Databases:
+      redis:
+        toolId: "redis"
+        name: "Redis"
+      apache_ignite:
+        toolId: "apache_ignite"
+        name: "Apache Ignite"
+      hazelcast:
+        toolId: "hazelcast"
+        name: "Hazelcast"
+      memsql:
+        toolId: "memsql"
+        name: "MemSQL"
+    Time-Series Databases:
+      influxdb:
+        toolId: "influxdb"
+        name: "InfluxDB"
+      prometheus:
+        toolId: "prometheus"
+        name: "Prometheus"
+      opentsdb:
+        toolId: "opentsdb"
+        name: "OpenTSDB"
+      questdb:
+        toolId: "questdb"
+        name: "QuestDB"
+    Event Stores:
+      eventstoredb:
+        toolId: "eventstoredb"
+        name: "EventStoreDB"
+      apache_pulsar:
+        toolId: "apache_pulsar"
+        name: "Apache Pulsar"
+      apache_kafka:
+        toolId: "apache_kafka"
+        name: "Apache Kafka"
+      nats:
+        toolId: "nats"
+        name: "NATS"
+
+
+metadata:
+  total_columns: 5
+  total_sections: 20
+  total_items: 88
+  total_tools: 379
+  generated_at: "2025-08-17T18:24:40.639Z"
+  version: "structural_v1"

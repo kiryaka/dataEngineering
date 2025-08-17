@@ -11,7 +11,8 @@
     "generate-overview": "node scripts/generate-architecture-overview.js",
     "check-yaml": "node scripts/check-yaml-structure.js",
     "convert-yaml": "node scripts/convert-yaml-structure.js",
-    "update-peak-years": "node scripts/update-peak-years.js"
+    "update-peak-years": "node scripts/update-peak-years.js",
+    "generate-structural": "node scripts/generate-structural-overview.js"
   },
   "dependencies": {
     "react": "^18.3.1",

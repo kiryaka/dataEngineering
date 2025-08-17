@@ -1,0 +1,28 @@
+name: 'vibe_lab_data_pipeline'
+version: '1.0.0'
+config-version: 2
+
+# This setting configures which "profile" dbt uses for this project.
+profile: 'default'
+
+# These configurations specify where dbt should look for different types of files.
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# Configuring models
+models:
+  vibe_lab_data_pipeline:
+    # Config indicated by + and applies to all files under models/example/
+    +materialized: view
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
