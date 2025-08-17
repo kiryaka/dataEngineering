@@ -1,0 +1,156 @@
+direction: right
+
+Security: "Security & Compliance" {
+  link: "/#main"
+  style: { fill: "#fff8e1" }
+}
+Security.style.font-size: 20
+Security.style.bold: true
+
+IdentityManagement: "Identity & Access Management" {
+  link: "/#security-identity"
+  style: { fill: "#ffecb3" }
+}
+IdentityManagement.style.font-size: 18
+
+Authentication: "Authentication" {
+  style: { fill: "#ffe082" }
+  
+  OAuth: "OAuth 2.0\n(Authorization framework)" { link: "/#tech-oauth" }
+  OIDC: "OpenID Connect\n(Identity layer)" { link: "/#tech-oidc" }
+  SAML: "SAML\n(Security assertion markup)" { link: "/#tech-saml" }
+  MFA: "Multi-Factor Authentication\n(2FA, biometrics)" { link: "/#tech-mfa" }
+}
+Authentication.style.font-size: 16
+
+Authorization: "Authorization" {
+  style: { fill: "#ffd54f" }
+  
+  RBAC: "Role-Based Access Control\n(User permissions)" { link: "/#tech-rbac" }
+  ABAC: "Attribute-Based Access Control\n(Contextual permissions)" { link: "/#tech-abac" }
+  ZeroTrust: "Zero Trust\n(Verify everything)" { link: "/#tech-zero-trust" }
+}
+Authorization.style.font-size: 16
+
+DataProtection: "Data Protection" {
+  link: "/#security-protection"
+  style: { fill: "#ffe082" }
+}
+DataProtection.style.font-size: 18
+
+Encryption: "Encryption" {
+  style: { fill: "#ffd54f" }
+  
+  AtRest: "Encryption at Rest\n(Disk encryption)" { link: "/#tech-encryption-rest" }
+  InTransit: "Encryption in Transit\n(TLS/SSL)" { link: "/#tech-encryption-transit" }
+  FieldLevel: "Field-Level Encryption\n(Column encryption)" { link: "/#tech-encryption-field" }
+  KeyManagement: "Key Management\n(KMS, HSM)" { link: "/#tech-key-management" }
+}
+Encryption.style.font-size: 16
+
+Privacy: "Privacy & Anonymization" {
+  style: { fill: "#ffca28" }
+  
+  DataMasking: "Data Masking\n(PII protection)" { link: "/#tech-data-masking" }
+  Anonymization: "Data Anonymization\n(Privacy preservation)" { link: "/#tech-anonymization" }
+  Tokenization: "Tokenization\n(Data substitution)" { link: "/#tech-tokenization" }
+}
+Privacy.style.font-size: 16
+
+NetworkSecurity: "Network Security" {
+  link: "/#security-network"
+  style: { fill: "#ffd54f" }
+}
+NetworkSecurity.style.font-size: 18
+
+Firewalls: "Firewalls & WAF" {
+  style: { fill: "#ffca28" }
+  
+  NetworkFirewall: "Network Firewall\n(Traffic filtering)" { link: "/#tech-network-firewall" }
+  WebApplicationFirewall: "Web Application Firewall\n(Web security)" { link: "/#tech-waf" }
+  NextGenFirewall: "Next-Gen Firewall\n(Advanced features)" { link: "/#tech-ngfw" }
+}
+Firewalls.style.font-size: 16
+
+NetworkSegmentation: "Network Segmentation" {
+  style: { fill: "#ffc107" }
+  
+  VPC: "Virtual Private Cloud\n(Network isolation)" { link: "/#tech-vpc" }
+  Subnets: "Subnets\n(Network segments)" { link: "/#tech-subnets" }
+  SecurityGroups: "Security Groups\n(Traffic rules)" { link: "/#tech-security-groups" }
+}
+NetworkSegmentation.style.font-size: 16
+
+ThreatDetection: "Threat Detection & Response" {
+  link: "/#security-threats"
+  style: { fill: "#ffca28" }
+}
+ThreatDetection.style.font-size: 18
+
+SIEM: "Security Information & Event Management" {
+  style: { fill: "#ffc107" }
+  
+  Splunk: "Splunk\n(SIEM platform)" { link: "/#tech-splunk" }
+  ELK: "ELK Stack\n(Log analysis)" { link: "/#tech-elk" }
+  QRadar: "IBM QRadar\n(SIEM platform)" { link: "/#tech-qradar" }
+}
+SIEM.style.font-size: 16
+
+ThreatIntelligence: "Threat Intelligence" {
+  style: { fill: "#ffb300" }
+  
+  ThreatFeeds: "Threat Feeds\n(Security updates)" { link: "/#tech-threat-feeds" }
+  IOC: "Indicators of Compromise\n(Threat detection)" { link: "/#tech-ioc" }
+  Behavioral: "Behavioral Analysis\n(Anomaly detection)" { link: "/#tech-behavioral" }
+}
+ThreatIntelligence.style.font-size: 16
+
+Compliance: "Compliance & Governance" {
+  link: "/#security-compliance"
+  style: { fill: "#ffc107" }
+}
+Compliance.style.font-size: 18
+
+Standards: "Security Standards" {
+  style: { fill: "#ffb300" }
+  
+  ISO27001: "ISO 27001\n(Information security)" { link: "/#tech-iso27001" }
+  SOC2: "SOC 2\n(Security controls)" { link: "/#tech-soc2" }
+  PCI: "PCI DSS\n(Payment security)" { link: "/#tech-pci" }
+  NIST: "NIST Framework\n(Cybersecurity)" { link: "/#tech-nist" }
+}
+Standards.style.font-size: 16
+
+Auditing: "Auditing & Monitoring" {
+  style: { fill: "#ffa000" }
+  
+  AuditLogs: "Audit Logs\n(Security events)" { link: "/#tech-audit-logs" }
+  Compliance: "Compliance Monitoring\n(Regulatory adherence)" { link: "/#tech-compliance" }
+  RiskAssessment: "Risk Assessment\n(Security evaluation)" { link: "/#tech-risk-assessment" }
+}
+Auditing.style.font-size: 16
+
+Security -> IdentityManagement
+Security -> DataProtection
+Security -> NetworkSecurity
+Security -> ThreatDetection
+Security -> Compliance
+
+IdentityManagement -> Authentication
+IdentityManagement -> Authorization
+
+DataProtection -> Encryption
+DataProtection -> Privacy
+
+NetworkSecurity -> Firewalls
+NetworkSecurity -> NetworkSegmentation
+
+ThreatDetection -> SIEM
+ThreatDetection -> ThreatIntelligence
+
+Compliance -> Standards
+Compliance -> Auditing
+
+Note: "Click on any technology to see detailed comparison, pros/cons, and implementation guidance"
+Note.style: { fill: "#f8f9fa" }
+Note.style.italic: true

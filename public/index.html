@@ -1,0 +1,458 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Data Platform Architecture Reference</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    * { box-sizing: border-box; }
+    
+    body { 
+      margin: 0; 
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      color: #333;
+    }
+    
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+    
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+      color: white;
+    }
+    
+    .header h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin: 0 0 10px 0;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    .header p {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      margin: 0;
+    }
+    
+    .architecture-table {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      overflow: hidden;
+      margin-bottom: 30px;
+    }
+    
+    .table-header {
+      background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    
+    .table-header h2 {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+    
+    .table-content {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0;
+    }
+    
+    .column {
+      border-right: 1px solid #e1e8ed;
+      min-height: 400px;
+    }
+    
+    .column:last-child {
+      border-right: none;
+    }
+    
+    .column-header {
+      background: #f8f9fa;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #e1e8ed;
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #2c3e50;
+    }
+    
+    .column-content {
+      padding: 20px;
+    }
+    
+    .section {
+      margin-bottom: 25px;
+    }
+    
+    .section-title {
+      font-weight: 600;
+      color: #2c3e50;
+      margin-bottom: 12px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    
+    .item {
+      background: #f8f9fa;
+      border: 1px solid #e1e8ed;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+      transition: all 0.2s ease;
+    }
+    
+    .item:hover {
+      background: #e3f2fd;
+      border-color: #2196f3;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 8px rgba(33, 150, 243, 0.2);
+    }
+    
+    .item.tech {
+      background: linear-gradient(135deg, #e8f5e8 0%, #c8e6c9 100%);
+      border-color: #4caf50;
+    }
+    
+    .item.process {
+      background: linear-gradient(135deg, #fff3e0 0%, #ffcc80 100%);
+      border-color: #ff9800;
+    }
+    
+    .item.data {
+      background: linear-gradient(135deg, #f3e5f5 0%, #ce93d8 100%);
+      border-color: #9c27b0;
+    }
+    
+    .item.analytics {
+      background: linear-gradient(135deg, #e0f2f1 0%, #80cbc4 100%);
+      border-color: #009688;
+    }
+    
+    .item.reporting {
+      background: linear-gradient(135deg, #fce4ec 0%, #f8bbd9 100%);
+      border-color: #e91e63;
+    }
+    
+    .tech-stack {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      padding: 30px;
+      margin-bottom: 30px;
+    }
+    
+    .tech-stack h3 {
+      color: #2c3e50;
+      margin: 0 0 20px 0;
+      font-size: 1.3rem;
+      text-align: center;
+    }
+    
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    
+    .tech-card {
+      background: #f8f9fa;
+      border: 1px solid #e1e8ed;
+      border-radius: 12px;
+      padding: 20px;
+      transition: all 0.2s ease;
+    }
+    
+    .tech-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+    
+    .tech-card h4 {
+      margin: 0 0 10px 0;
+      color: #2c3e50;
+      font-size: 1.1rem;
+    }
+    
+    .tech-card p {
+      margin: 0;
+      color: #666;
+      font-size: 0.9rem;
+      line-height: 1.4;
+    }
+    
+    .footer {
+      text-align: center;
+      color: white;
+      opacity: 0.8;
+      margin-top: 40px;
+    }
+    
+    @media (max-width: 1200px) {
+      .table-content {
+        grid-template-columns: 1fr;
+      }
+      
+      .column {
+        border-right: none;
+        border-bottom: 1px solid #e1e8ed;
+      }
+      
+      .column:last-child {
+        border-bottom: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Data Platform Architecture Reference</h1>
+      <p>Comprehensive navigation cheat sheet for data-centric platform architects</p>
+    </div>
+    
+    <div class="architecture-table">
+      <div class="table-header">
+        <h2>Modern Data Platform Architecture</h2>
+      </div>
+      
+      <div class="table-content">
+        <!-- Enablers Column -->
+        <div class="column">
+          <div class="column-header">Enablers</div>
+          <div class="column-content">
+            <div class="section">
+              <div class="section-title">Infrastructure</div>
+              <div class="item tech">Cloud Platforms</div>
+              <div class="item tech">Containerization</div>
+              <div class="item tech">DevOps & CI/CD</div>
+              <div class="item tech">Networking</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Security</div>
+              <div class="item tech">Identity & Access</div>
+              <div class="item tech">Data Protection</div>
+              <div class="item tech">Network Security</div>
+              <div class="item tech">Compliance</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Governance</div>
+              <div class="item tech">Data Lineage</div>
+              <div class="item tech">Data Catalog</div>
+              <div class="item tech">Data Quality</div>
+              <div class="item tech">Metadata Management</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Orchestration</div>
+              <div class="item tech">Workflow Management</div>
+              <div class="item tech">Monitoring</div>
+              <div class="item tech">Scheduling</div>
+              <div class="item tech">Observability</div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- ETL Column -->
+        <div class="column">
+          <div class="column-header">ETL</div>
+          <div class="column-content">
+            <div class="section">
+              <div class="section-title">Sources</div>
+              <div class="item data">Raw Files</div>
+              <div class="item data">Big Data (Parquet, ORC)</div>
+              <div class="item data">OLAP Systems</div>
+              <div class="item data">APIs & Streams</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Cleansing</div>
+              <div class="item process">Data Validation</div>
+              <div class="item process">Data Profiling</div>
+              <div class="item process">Data Standardization</div>
+              <div class="item process">Quality Checks</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Ingestion</div>
+              <div class="item process">Batch Processing</div>
+              <div class="item process">Stream Processing</div>
+              <div class="item process">CDC (Change Data Capture)</div>
+              <div class="item process">Real-time Ingestion</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Enrichment</div>
+              <div class="item process">Data Transformation</div>
+              <div class="item process">Feature Engineering</div>
+              <div class="item process">Data Aggregation</div>
+              <div class="item process">Business Logic</div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Storage Column -->
+        <div class="column">
+          <div class="column-header">Storage</div>
+          <div class="column-content">
+            <div class="section">
+              <div class="section-title">Data Lake</div>
+              <div class="item tech">Object Storage</div>
+              <div class="item tech">File Systems</div>
+              <div class="item tech">Distributed Storage</div>
+              <div class="item tech">Schema Evolution</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Data Warehouse</div>
+              <div class="item tech">OLAP Cubes</div>
+              <div class="item tech">Columnar Storage</div>
+              <div class="item tech">Indexing</div>
+              <div class="item tech">Partitioning</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Real-time</div>
+              <div class="item tech">In-Memory DB</div>
+              <div class="item tech">Stream Storage</div>
+              <div class="item tech">Cache Layers</div>
+              <div class="item tech">Message Queues</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Metadata</div>
+              <div class="item tech">Schema Registry</div>
+              <div class="item tech">Data Dictionary</div>
+              <div class="item tech">Lineage Tracking</div>
+              <div class="item tech">Version Control</div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Analysis Column -->
+        <div class="column">
+          <div class="column-header">Analysis</div>
+          <div class="column-content">
+            <div class="section">
+              <div class="section-title">Statistics</div>
+              <div class="item analytics">Descriptive Analytics</div>
+              <div class="item analytics">Statistical Testing</div>
+              <div class="item analytics">Correlation Analysis</div>
+              <div class="item analytics">Trend Analysis</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Insights</div>
+              <div class="item analytics">Pattern Recognition</div>
+              <div class="item analytics">Anomaly Detection</div>
+              <div class="item analytics">Root Cause Analysis</div>
+              <div class="item analytics">Business Intelligence</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Predictions</div>
+              <div class="item analytics">Forecasting Models</div>
+              <div class="item analytics">Predictive Analytics</div>
+              <div class="item analytics">Risk Assessment</div>
+              <div class="item analytics">Scenario Planning</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">AI Models</div>
+              <div class="item analytics">Machine Learning</div>
+              <div class="item analytics">Deep Learning</div>
+              <div class="item analytics">NLP & Computer Vision</div>
+              <div class="item analytics">AutoML</div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Reporting Column -->
+        <div class="column">
+          <div class="column-header">Reporting</div>
+          <div class="column-content">
+            <div class="section">
+              <div class="section-title">Dashboards</div>
+              <div class="item reporting">Real-time Metrics</div>
+              <div class="item reporting">KPI Tracking</div>
+              <div class="item reporting">Interactive Charts</div>
+              <div class="item reporting">Custom Widgets</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Reports</div>
+              <div class="item reporting">Scheduled Reports</div>
+              <div class="item reporting">Ad-hoc Analysis</div>
+              <div class="item reporting">Executive Summaries</div>
+              <div class="item reporting">Detailed Analytics</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Visualizations</div>
+              <div class="item reporting">Charts & Graphs</div>
+              <div class="item reporting">Geospatial Maps</div>
+              <div class="item reporting">Network Diagrams</div>
+              <div class="item reporting">3D Visualizations</div>
+            </div>
+            
+            <div class="section">
+              <div class="section-title">Delivery</div>
+              <div class="item reporting">Email Alerts</div>
+              <div class="item reporting">Mobile Apps</div>
+              <div class="item reporting">API Endpoints</div>
+              <div class="item reporting">Embedded Analytics</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="tech-stack">
+      <h3>Technology Stack Examples</h3>
+      <div class="tech-grid">
+        <div class="tech-card">
+          <h4>Data Sources</h4>
+          <p>PostgreSQL, MongoDB, Kafka, REST APIs, CSV/JSON files, S3 buckets, and real-time streaming sources.</p>
+        </div>
+        <div class="tech-card">
+          <h4>Processing</h4>
+          <p>Apache Spark, Apache Flink, dbt, Apache Airflow, and custom ETL pipelines for data transformation.</p>
+        </div>
+        <div class="tech-card">
+          <h4>Storage</h4>
+          <p>Amazon S3, Snowflake, BigQuery, Delta Lake, and hybrid storage solutions for different data types.</p>
+        </div>
+        <div class="tech-card">
+          <h4>Analytics</h4>
+          <p>Python, R, Jupyter notebooks, MLflow, TensorFlow, and business intelligence tools like Tableau.</p>
+        </div>
+        <div class="tech-card">
+          <h4>Infrastructure</h4>
+          <p>Kubernetes, Docker, AWS/GCP/Azure, Terraform, and monitoring tools like Prometheus and Grafana.</p>
+        </div>
+        <div class="tech-card">
+          <h4>Security</h4>
+          <p>OAuth 2.0, encryption at rest/transit, RBAC, audit logging, and compliance frameworks like GDPR.</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <p>Data Platform Architecture Reference v2.0 - Built with modern web technologies</p>
+    </div>
+  </div>
+</body>
+</html>

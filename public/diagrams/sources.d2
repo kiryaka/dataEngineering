@@ -1,0 +1,168 @@
+direction: right
+
+DataSources: "Data Sources & Connectors" {
+  link: "/#main"
+  style: { fill: "#e3f2fd" }
+}
+DataSources.style.font-size: 20
+DataSources.style.bold: true
+
+Relational: "Relational Databases" {
+  link: "/#sources-relational"
+  style: { fill: "#bbdefb" }
+}
+Relational.style.font-size: 18
+
+Traditional: "Traditional RDBMS" {
+  style: { fill: "#90caf9" }
+  
+  PostgreSQL: "PostgreSQL\n(Open source, ACID, JSON support)" { link: "/#tech-postgresql" }
+  MySQL: "MySQL\n(Widely adopted, performance)" { link: "/#tech-mysql" }
+  Oracle: "Oracle\n(Enterprise, advanced features)" { link: "/#tech-oracle" }
+  SQLServer: "SQL Server\n(Microsoft ecosystem)" { link: "/#tech-sqlserver" }
+}
+Traditional.style.font-size: 16
+
+Cloud: "Cloud-Native RDBMS" {
+  style: { fill: "#64b5f6" }
+  
+  Aurora: "Amazon Aurora\n(MySQL/PostgreSQL compatible)" { link: "/#tech-aurora" }
+  CloudSQL: "Google Cloud SQL\n(Managed MySQL/PostgreSQL)" { link: "/#tech-cloudsql" }
+  AzureSQL: "Azure SQL Database\n(Managed SQL Server)" { link: "/#tech-azuresql" }
+}
+Cloud.style.font-size: 16
+
+NoSQL: "NoSQL Databases" {
+  link: "/#sources-nosql"
+  style: { fill: "#f3e5f5" }
+}
+NoSQL.style.font-size: 18
+
+Document: "Document Stores" {
+  style: { fill: "#e1bee7" }
+  
+  MongoDB: "MongoDB\n(Document-oriented, flexible schema)" { link: "/#tech-mongodb" }
+  CouchDB: "Apache CouchDB\n(JSON document store)" { link: "/#tech-couchdb" }
+}
+Document.style.font-size: 16
+
+KeyValue: "Key-Value Stores" {
+  style: { fill: "#ce93d8" }
+  
+  Redis: "Redis\n(In-memory, caching, pub/sub)" { link: "/#tech-redis" }
+  DynamoDB: "Amazon DynamoDB\n(Managed NoSQL)" { link: "/#tech-dynamodb" }
+}
+KeyValue.style.font-size: 16
+
+Column: "Column Stores" {
+  style: { fill: "#ba68c8" }
+  
+  Cassandra: "Apache Cassandra\n(Linear scalability)" { link: "/#tech-cassandra" }
+  HBase: "Apache HBase\n(Hadoop ecosystem)" { link: "/#tech-hbase" }
+}
+Column.style.font-size: 16
+
+SaaS: "SaaS Applications" {
+  link: "/#sources-saas"
+  style: { fill: "#e8f5e8" }
+}
+SaaS.style.font-size: 18
+
+CRM: "CRM & Sales" {
+  style: { fill: "#c8e6c9" }
+  
+  Salesforce: "Salesforce\n(CRM, Marketing Cloud)" { link: "/#tech-salesforce" }
+  HubSpot: "HubSpot\n(Marketing, Sales, Service)" { link: "/#tech-hubspot" }
+}
+CRM.style.font-size: 16
+
+Marketing: "Marketing & Analytics" {
+  style: { fill: "#a5d6a7" }
+  
+  GoogleAnalytics: "Google Analytics 4\n(Web analytics)" { link: "/#tech-ga4" }
+  Mixpanel: "Mixpanel\n(Product analytics)" { link: "/#tech-mixpanel" }
+  Amplitude: "Amplitude\n(User behavior analytics)" { link: "/#tech-amplitude" }
+}
+Marketing.style.font-size: 16
+
+Finance: "Finance & Payments" {
+  style: { fill: "#81c784" }
+  
+  Stripe: "Stripe\n(Payment processing)" { link: "/#tech-stripe" }
+  Plaid: "Plaid\n(Financial data APIs)" { link: "/#tech-plaid" }
+}
+Finance.style.font-size: 16
+
+Files: "File & Object Storage" {
+  link: "/#sources-files"
+  style: { fill: "#fff3e0" }
+}
+Files.style.font-size: 18
+
+CloudStorage: "Cloud Storage" {
+  style: { fill: "#ffe0b2" }
+  
+  S3: "Amazon S3\n(Object storage, data lake)" { link: "/#tech-s3" }
+  GCS: "Google Cloud Storage\n(Object storage)" { link: "/#tech-gcs" }
+  AzureBlob: "Azure Blob Storage\n(Object storage)" { link: "/#tech-azureblob" }
+}
+CloudStorage.style.font-size: 16
+
+Formats: "File Formats" {
+  style: { fill: "#ffcc80" }
+  
+  CSV: "CSV\n(Simple, universal)" { link: "/#tech-csv" }
+  Parquet: "Apache Parquet\n(Columnar, compressed)" { link: "/#tech-parquet" }
+  JSON: "JSON\n(Semi-structured, flexible)" { link: "/#tech-json" }
+  Avro: "Apache Avro\n(Schema evolution)" { link: "/#tech-avro" }
+}
+Formats.style.font-size: 16
+
+Streaming: "Real-time Sources" {
+  link: "/#sources-streaming"
+  style: { fill: "#fce4ec" }
+}
+Streaming.style.font-size: 18
+
+IoT: "IoT & Devices" {
+  style: { fill: "#f8bbd9" }
+  
+  MQTT: "MQTT\n(Lightweight messaging)" { link: "/#tech-mqtt" }
+  Kafka: "Apache Kafka\n(Stream processing)" { link: "/#tech-kafka" }
+}
+IoT.style.font-size: 16
+
+APIs: "Real-time APIs" {
+  style: { fill: "#f48fb1" }
+  
+  Webhooks: "Webhooks\n(Event-driven integration)" { link: "/#tech-webhooks" }
+  GraphQL: "GraphQL\n(Flexible data querying)" { link: "/#tech-graphql" }
+}
+APIs.style.font-size: 16
+
+DataSources -> Relational
+DataSources -> NoSQL
+DataSources -> SaaS
+DataSources -> Files
+DataSources -> Streaming
+
+Relational -> Traditional
+Relational -> Cloud
+
+NoSQL -> Document
+NoSQL -> KeyValue
+NoSQL -> Column
+
+SaaS -> CRM
+SaaS -> Marketing
+SaaS -> Finance
+
+Files -> CloudStorage
+Files -> Formats
+
+Streaming -> IoT
+Streaming -> APIs
+
+Note: "Click on any technology to see detailed comparison, pros/cons, and implementation guidance"
+Note.style: { fill: "#f8f9fa" }
+Note.style.italic: true

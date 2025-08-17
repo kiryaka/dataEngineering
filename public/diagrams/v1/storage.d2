@@ -1,0 +1,125 @@
+direction: right
+
+DataStorage: "Data Storage & Lake" {
+  link: "/#main"
+  style: { fill: "#e8f5e8" }
+}
+DataStorage.style.font-size: 20
+DataStorage.style.bold: true
+
+DataLake: "Data Lake" {
+  link: "/#storage-lake"
+  style: { fill: "#c8e6c9" }
+}
+DataLake.style.font-size: 18
+
+ObjectStorage: "Object Storage" {
+  style: { fill: "#a5d6a7" }
+  
+  S3: "Amazon S3\n(Object storage)" { link: "/#tech-s3" }
+  GCS: "Google Cloud Storage\n(Object storage)" { link: "/#tech-gcs" }
+  AzureBlob: "Azure Blob Storage\n(Object storage)" { link: "/#tech-azureblob" }
+}
+ObjectStorage.style.font-size: 16
+
+DataFormats: "Data Formats" {
+  style: { fill: "#81c784" }
+  
+  Parquet: "Apache Parquet\n(Columnar format)" { link: "/#tech-parquet" }
+  Avro: "Apache Avro\n(Row format)" { link: "/#tech-avro" }
+  ORC: "Apache ORC\n(Optimized format)" { link: "/#tech-orc" }
+}
+DataFormats.style.font-size: 16
+
+DataWarehouse: "Data Warehouse" {
+  link: "/#storage-warehouse"
+  style: { fill: "#fff3e0" }
+}
+DataWarehouse.style.font-size: 18
+
+CloudWarehouse: "Cloud Data Warehouse" {
+  style: { fill: "#ffe0b2" }
+  
+  Snowflake: "Snowflake\n(Cloud-native warehouse)" { link: "/#tech-snowflake" }
+  BigQuery: "Google BigQuery\n(Serverless warehouse)" { link: "/#tech-bigquery" }
+  Redshift: "Amazon Redshift\n(Columnar warehouse)" { link: "/#tech-redshift" }
+}
+CloudWarehouse.style.font-size: 16
+
+OnPremWarehouse: "On-Premises Warehouse" {
+  style: { fill: "#ffcc80" }
+  
+  Teradata: "Teradata\n(Enterprise warehouse)" { link: "/#tech-teradata" }
+  Netezza: "IBM Netezza\n(Appliance warehouse)" { link: "/#tech-netezza" }
+  Exadata: "Oracle Exadata\n(Engineered system)" { link: "/#tech-exadata" }
+}
+OnPremWarehouse.style.font-size: 16
+
+OLAP: "OLAP & Analytics" {
+  link: "/#storage-olap"
+  style: { fill: "#f3e5f5" }
+}
+OLAP.style.font-size: 18
+
+OLAPEngines: "OLAP Engines" {
+  style: { fill: "#e1bee7" }
+  
+  Druid: "Apache Druid\n(Real-time analytics)" { link: "/#tech-druid" }
+  Kylin: "Apache Kylin\n(OLAP engine)" { link: "/#tech-kylin" }
+  Pinot: "Apache Pinot\n(Real-time analytics)" { link: "/#tech-pinot" }
+}
+OLAPEngines.style.font-size: 16
+
+Caching: "Caching Layer" {
+  style: { fill: "#ce93d8" }
+  
+  Redis: "Redis\n(In-memory cache)" { link: "/#tech-redis" }
+  Memcached: "Memcached\n(Distributed cache)" { link: "/#tech-memcached" }
+  Hazelcast: "Hazelcast\n(In-memory grid)" { link: "/#tech-hazelcast" }
+}
+Caching.style.font-size: 16
+
+RealTimeStorage: "Real-time Storage" {
+  link: "/#storage-realtime"
+  style: { fill: "#fce4ec" }
+}
+RealTimeStorage.style.font-size: 18
+
+TimeSeries: "Time Series Databases" {
+  style: { fill: "#f8bbd9" }
+  
+  InfluxDB: "InfluxDB\n(Time series DB)" { link: "/#tech-influxdb" }
+  TimescaleDB: "TimescaleDB\n(Time series extension)" { link: "/#tech-timescaledb" }
+  ClickHouse: "ClickHouse\n(Columnar DB)" { link: "/#tech-clickhouse" }
+}
+TimeSeries.style.font-size: 16
+
+StreamingStorage: "Streaming Storage" {
+  style: { fill: "#f48fb1" }
+  
+  Kafka: "Apache Kafka\n(Stream storage)" { link: "/#tech-kafka" }
+  Pulsar: "Apache Pulsar\n(Streaming platform)" { link: "/#tech-pulsar" }
+  Kinesis: "Amazon Kinesis\n(Stream storage)" { link: "/#tech-kinesis" }
+}
+StreamingStorage.style.font-size: 16
+
+DataStorage -> DataLake
+DataStorage -> DataWarehouse
+DataStorage -> OLAP
+DataStorage -> RealTimeStorage
+
+DataLake -> ObjectStorage
+DataLake -> DataFormats
+
+DataWarehouse -> CloudWarehouse
+DataWarehouse -> OnPremWarehouse
+
+OLAP -> OLAPEngines
+OLAP -> Caching
+
+RealTimeStorage -> TimeSeries
+RealTimeStorage -> StreamingStorage
+
+Note: "Click on any technology to see detailed comparison, pros/cons, and implementation guidance"
+Note.style: { fill: "#f8f9fa" }
+Note.style.italic: true

@@ -1,0 +1,153 @@
+direction: right
+
+DataProcessing: "Data Processing & Transformation" {
+  link: "/#main"
+  style: { fill: "#fff3e0" }
+}
+DataProcessing.style.font-size: 20
+DataProcessing.style.bold: true
+
+BatchProcessing: "Batch Processing" {
+  link: "/#processing-batch"
+  style: { fill: "#ffe0b2" }
+}
+BatchProcessing.style.font-size: 18
+
+Hadoop: "Hadoop Ecosystem" {
+  style: { fill: "#ffcc80" }
+  
+  MapReduce: "MapReduce\n(Batch processing)" { link: "/#tech-mapreduce" }
+  Hive: "Apache Hive\n(SQL on Hadoop)" { link: "/#tech-hive" }
+  Pig: "Apache Pig\n(Data flow language)" { link: "/#tech-pig" }
+}
+Hadoop.style.font-size: 16
+
+Spark: "Apache Spark" {
+  style: { fill: "#ffb74d" }
+  
+  SparkCore: "Spark Core\n(Processing engine)" { link: "/#tech-spark-core" }
+  SparkSQL: "Spark SQL\n(SQL processing)" { link: "/#tech-spark-sql" }
+  SparkML: "Spark ML\n(Machine learning)" { link: "/#tech-spark-ml" }
+}
+Spark.style.font-size: 16
+
+StreamProcessing: "Stream Processing" {
+  link: "/#processing-streaming"
+  style: { fill: "#e8f5e8" }
+}
+StreamProcessing.style.font-size: 18
+
+RealTimeEngines: "Real-time Engines" {
+  style: { fill: "#c8e6c9" }
+  
+  Flink: "Apache Flink\n(Stream processing)" { link: "/#tech-flink" }
+  Storm: "Apache Storm\n(Real-time processing)" { link: "/#tech-storm" }
+  Samza: "Apache Samza\n(Stream processing)" { link: "/#tech-samza" }
+}
+RealTimeEngines.style.font-size: 16
+
+StreamingFrameworks: "Streaming Frameworks" {
+  style: { fill: "#a5d6a7" }
+  
+  KafkaStreams: "Kafka Streams\n(Stream processing)" { link: "/#tech-kafka-streams" }
+  PulsarFunctions: "Pulsar Functions\n(Serverless processing)" { link: "/#tech-pulsar-functions" }
+  KinesisAnalytics: "Kinesis Analytics\n(Managed streaming)" { link: "/#tech-kinesis-analytics" }
+}
+StreamingFrameworks.style.font-size: 16
+
+DataTransformation: "Data Transformation" {
+  link: "/#processing-transformation"
+  style: { fill: "#f3e5f5" }
+}
+DataTransformation.style.font-size: 18
+
+ETLTools: "ETL Tools" {
+  style: { fill: "#e1bee7" }
+  
+  Informatica: "Informatica\n(Enterprise ETL)" { link: "/#tech-informatica" }
+  Talend: "Talend\n(Open source ETL)" { link: "/#tech-talend" }
+  DataStage: "IBM DataStage\n(Enterprise ETL)" { link: "/#tech-datastage" }
+}
+ETLTools.style.font-size: 16
+
+DataPrep: "Data Preparation" {
+  style: { fill: "#ce93d8" }
+  
+  Trifacta: "Trifacta\n(Data wrangling)" { link: "/#tech-trifacta" }
+  Alteryx: "Alteryx\n(Data preparation)" { link: "/#tech-alteryx" }
+  Dataiku: "Dataiku\n(Data science platform)" { link: "/#tech-dataiku" }
+}
+DataPrep.style.font-size: 16
+
+FeatureEngineering: "Feature Engineering" {
+  link: "/#processing-features"
+  style: { fill: "#fce4ec" }
+}
+FeatureEngineering.style.font-size: 18
+
+FeatureStores: "Feature Stores" {
+  style: { fill: "#f8bbd9" }
+  
+  Feast: "Feast\n(Feature store)" { link: "/#tech-feast" }
+  Hopsworks: "Hopsworks\n(Feature store)" { link: "/#tech-hopsworks" }
+  Tecton: "Tecton\n(Feature platform)" { link: "/#tech-tecton" }
+}
+FeatureStores.style.font-size: 16
+
+MLPipelines: "ML Pipelines" {
+  style: { fill: "#f48fb1" }
+  
+  Kubeflow: "Kubeflow\n(ML on Kubernetes)" { link: "/#tech-kubeflow" }
+  MLflow: "MLflow\n(ML lifecycle)" { link: "/#tech-mlflow" }
+  Airflow: "Apache Airflow\n(ML workflows)" { link: "/#tech-airflow" }
+}
+MLPipelines.style.font-size: 16
+
+DataQuality: "Data Quality & Testing" {
+  link: "/#processing-quality"
+  style: { fill: "#e0f2f1" }
+}
+DataQuality.style.font-size: 18
+
+QualityTools: "Quality Tools" {
+  style: { fill: "#b2dfdb" }
+  
+  GreatExpectations: "Great Expectations\n(Data validation)" { link: "/#tech-great-expectations" }
+  Deequ: "Deequ\n(Data quality)" { link: "/#tech-deequ" }
+  Soda: "Soda\n(Data quality)" { link: "/#tech-soda" }
+}
+QualityTools.style.font-size: 16
+
+Testing: "Data Testing" {
+  style: { fill: "#80cbc4" }
+  
+  dbt: "dbt\n(Data transformation testing)" { link: "/#tech-dbt" }
+  Dataform: "Dataform\n(Data testing)" { link: "/#tech-dataform" }
+  MonteCarlo: "Monte Carlo\n(Data observability)" { link: "/#tech-monte-carlo" }
+}
+Testing.style.font-size: 16
+
+DataProcessing -> BatchProcessing
+DataProcessing -> StreamProcessing
+DataProcessing -> DataTransformation
+DataProcessing -> FeatureEngineering
+DataProcessing -> DataQuality
+
+BatchProcessing -> Hadoop
+BatchProcessing -> Spark
+
+StreamProcessing -> RealTimeEngines
+StreamProcessing -> StreamingFrameworks
+
+DataTransformation -> ETLTools
+DataTransformation -> DataPrep
+
+FeatureEngineering -> FeatureStores
+FeatureEngineering -> MLPipelines
+
+DataQuality -> QualityTools
+DataQuality -> Testing
+
+Note: "Click on any technology to see detailed comparison, pros/cons, and implementation guidance"
+Note.style: { fill: "#f8f9fa" }
+Note.style.italic: true

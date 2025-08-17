@@ -1,0 +1,27 @@
+{
+  "name": "data-platform-architecture-reference",
+  "description": "Comprehensive navigation cheat sheet for data-centric platform architects with detailed technology comparisons and implementation guidance",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "serve": "live-server public --port=5500 --open=index.html",
+    "dev": "live-server public --port=5500 --open=index.html --watch=public"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "keywords": [
+    "data-platform",
+    "architecture",
+    "data-engineering",
+    "technology-comparison",
+    "data-stack",
+    "reference",
+    "decision-making",
+    "html-tables",
+    "modern-design"
+  ],
+  "author": "Data Platform Architecture Team",
+  "license": "MIT"
+}

@@ -1,0 +1,154 @@
+direction: right
+
+DataGovernance: "Data Governance & Security" {
+  link: "/#main"
+  style: { fill: "#ffebee" }
+}
+DataGovernance.style.font-size: 20
+DataGovernance.style.bold: true
+
+DataSecurity: "Data Security" {
+  link: "/#governance-security"
+  style: { fill: "#ffcdd2" }
+}
+DataSecurity.style.font-size: 18
+
+Encryption: "Encryption" {
+  style: { fill: "#ef9a9a" }
+  
+  AtRest: "Encryption at Rest\n(Disk encryption)" { link: "/#tech-encryption-rest" }
+  InTransit: "Encryption in Transit\n(TLS/SSL)" { link: "/#tech-encryption-transit" }
+  FieldLevel: "Field-Level Encryption\n(Column encryption)" { link: "/#tech-encryption-field" }
+}
+Encryption.style.font-size: 16
+
+AccessControl: "Access Control" {
+  style: { fill: "#e57373" }
+  
+  RBAC: "Role-Based Access Control\n(User permissions)" { link: "/#tech-rbac" }
+  ABAC: "Attribute-Based Access Control\n(Contextual permissions)" { link: "/#tech-abac" }
+  RowLevel: "Row-Level Security\n(Data filtering)" { link: "/#tech-row-level" }
+}
+AccessControl.style.font-size: 16
+
+DataPrivacy: "Data Privacy & Compliance" {
+  link: "/#governance-privacy"
+  style: { fill: "#ef9a9a" }
+}
+DataPrivacy.style.font-size: 18
+
+Regulations: "Regulations" {
+  style: { fill: "#e57373" }
+  
+  GDPR: "GDPR\n(European data protection)" { link: "/#tech-gdpr" }
+  CCPA: "CCPA\n(California privacy)" { link: "/#tech-ccpa" }
+  HIPAA: "HIPAA\n(Healthcare data)" { link: "/#tech-hipaa" }
+  SOX: "SOX\n(Financial reporting)" { link: "/#tech-sox" }
+}
+Regulations.style.font-size: 16
+
+PrivacyTools: "Privacy Tools" {
+  style: { fill: "#ef5350" }
+  
+  DataMasking: "Data Masking\n(PII protection)" { link: "/#tech-data-masking" }
+  Anonymization: "Data Anonymization\n(Privacy preservation)" { link: "/#tech-anonymization" }
+  Consent: "Consent Management\n(User preferences)" { link: "/#tech-consent" }
+}
+PrivacyTools.style.font-size: 16
+
+DataLineage: "Data Lineage & Metadata" {
+  link: "/#governance-lineage"
+  style: { fill: "#e57373" }
+}
+DataLineage.style.font-size: 18
+
+LineageTools: "Lineage Tools" {
+  style: { fill: "#ef5350" }
+  
+  OpenLineage: "OpenLineage\n(Open standard)" { link: "/#tech-openlineage" }
+  Spline: "Apache Spline\n(Data lineage)" { link: "/#tech-spline" }
+  Marquez: "Marquez\n(Data lineage)" { link: "/#tech-marquez" }
+}
+LineageTools.style.font-size: 16
+
+Metadata: "Metadata Management" {
+  style: { fill: "#e53935" }
+  
+  Schema: "Schema Registry\n(Data structure)" { link: "/#tech-schema-registry" }
+  Business: "Business Glossary\n(Business terms)" { link: "/#tech-business-glossary" }
+  Technical: "Technical Metadata\n(Technical details)" { link: "/#tech-technical-metadata" }
+}
+Metadata.style.font-size: 16
+
+DataQuality: "Data Quality & Standards" {
+  link: "/#governance-quality"
+  style: { fill: "#ef5350" }
+}
+DataQuality.style.font-size: 18
+
+QualityTools: "Quality Tools" {
+  style: { fill: "#e53935" }
+  
+  GreatExpectations: "Great Expectations\n(Data validation)" { link: "/#tech-great-expectations" }
+  Deequ: "Deequ\n(Data quality)" { link: "/#tech-deequ" }
+  Soda: "Soda\n(Data quality)" { link: "/#tech-soda" }
+}
+QualityTools.style.font-size: 16
+
+Standards: "Data Standards" {
+  style: { fill: "#d32f2f" }
+  
+  Naming: "Naming Conventions\n(Consistent naming)" { link: "/#tech-naming-conventions" }
+  Formats: "Data Formats\n(Standard formats)" { link: "/#tech-data-formats" }
+  Validation: "Validation Rules\n(Data validation)" { link: "/#tech-validation-rules" }
+}
+Standards.style.font-size: 16
+
+DataCatalog: "Data Catalog & Discovery" {
+  link: "/#governance-catalog"
+  style: { fill: "#e53935" }
+}
+DataCatalog.style.font-size: 18
+
+OpenSource: "Open Source" {
+  style: { fill: "#d32f2f" }
+  
+  Amundsen: "Amundsen\n(Data discovery)" { link: "/#tech-amundsen" }
+  DataHub: "DataHub\n(LinkedIn's catalog)" { link: "/#tech-datahub" }
+  Atlas: "Apache Atlas\n(Metadata management)" { link: "/#tech-atlas" }
+}
+OpenSource.style.font-size: 16
+
+Commercial: "Commercial" {
+  style: { fill: "#c62828" }
+  
+  Collibra: "Collibra\n(Data governance)" { link: "/#tech-collibra" }
+  Alation: "Alation\n(Data catalog)" { link: "/#tech-alation" }
+  Informatica: "Informatica\n(Data management)" { link: "/#tech-informatica" }
+}
+Commercial.style.font-size: 16
+
+DataGovernance -> DataSecurity
+DataGovernance -> DataPrivacy
+DataGovernance -> DataLineage
+DataGovernance -> DataQuality
+DataGovernance -> DataCatalog
+
+DataSecurity -> Encryption
+DataSecurity -> AccessControl
+
+DataPrivacy -> Regulations
+DataPrivacy -> PrivacyTools
+
+DataLineage -> LineageTools
+DataLineage -> Metadata
+
+DataQuality -> QualityTools
+DataQuality -> Standards
+
+DataCatalog -> OpenSource
+DataCatalog -> Commercial
+
+Note: "Security for protection, Privacy for compliance, Lineage for traceability"
+Note.style: { fill: "#f8f9fa" }
+Note.style.italic: true

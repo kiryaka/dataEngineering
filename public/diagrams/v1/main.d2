@@ -1,0 +1,59 @@
+direction: down
+
+# Main data platform flow
+DataPlatform: {
+  DataSources: "Data Sources"
+  
+  DataIngestion: "Data Ingestion & Transport"
+  
+  DataStorage: "Data Storage & Lake"
+  
+  DataTransformation: "Data Transformation & Processing"
+  
+  DataAnalytics: "Analytics & ML"
+  
+  DataVisualization: "Visualization & Reporting"
+  
+  DataServing: "Data Serving & APIs"
+}
+
+# Main platform styling
+DataPlatform.DataSources.style.font-size: 16
+DataPlatform.DataIngestion.style.font-size: 16
+DataPlatform.DataStorage.style.font-size: 16
+DataPlatform.DataTransformation.style.font-size: 16
+DataPlatform.DataAnalytics.style.font-size: 16
+DataPlatform.DataVisualization.style.font-size: 16
+DataPlatform.DataServing.style.font-size: 16
+
+# Clean main data flow (only essential connections)
+DataPlatform.DataSources -> DataPlatform.DataIngestion
+DataPlatform.DataIngestion -> DataPlatform.DataStorage
+DataPlatform.DataStorage -> DataPlatform.DataTransformation
+DataPlatform.DataTransformation -> DataPlatform.DataAnalytics
+DataPlatform.DataTransformation -> DataPlatform.DataVisualization
+DataPlatform.DataAnalytics -> DataPlatform.DataVisualization
+DataPlatform.DataVisualization -> DataPlatform.DataServing
+
+# Cross-cutting concerns container (left side, visually cutting through all layers)
+CrossCutting: {
+  DataGovernance: "Data Governance & Security"
+  
+  DataOrchestration: "Orchestration & Monitoring"
+  
+  DataQuality: "Data Quality & Observability"
+  
+  APIs: "APIs & Integration"
+  
+  Infrastructure: "Infrastructure & DevOps"
+}
+
+# Cross-cutting styling
+CrossCutting.DataGovernance.style.font-size: 16
+CrossCutting.DataOrchestration.style.font-size: 16
+CrossCutting.DataQuality.style.font-size: 16
+CrossCutting.APIs.style.font-size: 16
+CrossCutting.Infrastructure.style.font-size: 16
+
+# Position cross-cutting container to visually cut through all layers
+CrossCutting.near: DataPlatform.DataSources
