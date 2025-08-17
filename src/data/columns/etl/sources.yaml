@@ -109,7 +109,7 @@ items:
       - name: "Arrow"
         status: "emerging"
         started: 2016
-        peak_year: 2023
+        peak_year: "*"
         description: "Columnar memory format for analytics"
         pros:
           - "Zero-copy reads for performance"
@@ -201,7 +201,7 @@ items:
       - name: "Apache Pulsar"
         status: "emerging"
         started: 2016
-        peak_year: 2023
+        peak_year: "*"
         description: "Cloud-native messaging and streaming platform"
         pros:
           - "Multi-tenancy and geo-replication"

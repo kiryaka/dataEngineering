@@ -7,7 +7,7 @@ items:
       - name: "PostgreSQL"
         status: "popular"
         started: 1996
-        peak_year: 2023
+        peak_year: "*"
         description: "Advanced open source relational database with excellent performance and features"
         pros:
           - "Excellent performance and scalability"
@@ -111,7 +111,7 @@ items:
       - name: "ClickHouse"
         status: "popular"
         started: 2016
-        peak_year: 2023
+        peak_year: "*"
         description: "High-performance column-oriented database for real-time analytics and data warehousing"
         pros:
           - "Exceptional analytical query performance"
@@ -132,7 +132,7 @@ items:
       - name: "Amazon Redshift"
         status: "popular"
         started: 2012
-        peak_year: 2023
+        peak_year: "*"
         description: "AWS managed data warehouse with columnar storage"
         pros:
           - "Fully managed service"
@@ -152,7 +152,7 @@ items:
       - name: "Snowflake"
         status: "popular"
         started: 2012
-        peak_year: 2023
+        peak_year: "*"
         description: "Cloud-native data warehouse with separation of storage and compute"
         pros:
           - "Excellent performance"
@@ -300,7 +300,7 @@ items:
       - name: "PostgreSQL Indexing"
         status: "popular"
         started: 1996
-        peak_year: 2023
+        peak_year: "*"
         description: "Advanced indexing capabilities in PostgreSQL"
         pros:
           - "Multiple index types (B-tree, Hash, GiST, SP-GiST, GIN, BRIN)"

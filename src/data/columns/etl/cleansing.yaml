@@ -7,7 +7,7 @@ items:
       - name: "Great Expectations"
         status: "popular"
         started: 2018
-        peak_year: 2023
+        peak_year: "*"
         description: "Python-based data validation framework with declarative expectations"
         pros:
           - "Declarative validation rules"
@@ -37,7 +37,7 @@ items:
       - name: "Pydantic"
         status: "popular"
         started: 2017
-        peak_year: 2023
+        peak_year: "*"
         description: "Data validation using Python type annotations"
         pros:
           - "Type-safe validation"
@@ -153,7 +153,7 @@ items:
       - name: "Monte Carlo"
         status: "emerging"
         started: 2019
-        peak_year: 2023
+        peak_year: "*"
         description: "Data observability platform with automated anomaly detection"
         pros:
           - "ML-powered anomaly detection"
@@ -183,7 +183,7 @@ items:
       - name: "Anomalo"
         status: "emerging"
         started: 2020
-        peak_year: 2023
+        peak_year: "*"
         description: "Data quality monitoring with statistical analysis"
         pros:
           - "Statistical approach to quality"

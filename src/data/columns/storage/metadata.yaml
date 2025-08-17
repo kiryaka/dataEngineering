@@ -24,7 +24,7 @@ items:
       - name: "DataHub"
         status: "emerging"
         started: 2019
-        peak_year: 2023
+        peak_year: "*"
         description: "LinkedIn's metadata platform for data discovery and governance"
         pros:
           - "Modern architecture"
@@ -93,7 +93,7 @@ items:
       - name: "DataLineage.io"
         status: "emerging"
         started: 2020
-        peak_year: 2023
+        peak_year: "*"
         description: "Cloud-native data lineage platform"
         pros:
           - "Cloud-native"

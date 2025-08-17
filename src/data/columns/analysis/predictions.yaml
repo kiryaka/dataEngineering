@@ -27,7 +27,7 @@ items:
       - name: "TensorFlow"
         status: "popular"
         started: 2015
-        peak_year: 2023
+        peak_year: "*"
         description: "Open source machine learning framework from Google"
         pros:
           - "Excellent deep learning support"
@@ -47,7 +47,7 @@ items:
       - name: "PyTorch"
         status: "popular"
         started: 2016
-        peak_year: 2023
+        peak_year: "*"
         description: "Deep learning framework with dynamic computational graphs"
         pros:
           - "Dynamic graphs"
@@ -111,7 +111,7 @@ items:
       - name: "TensorFlow"
         status: "popular"
         started: 2015
-        peak_year: 2023
+        peak_year: "*"
         description: "Comprehensive deep learning framework from Google"
         pros:
           - "Excellent deep learning support"
@@ -133,7 +133,7 @@ items:
       - name: "PyTorch"
         status: "popular"
         started: 2016
-        peak_year: 2023
+        peak_year: "*"
         description: "Deep learning framework with dynamic computational graphs"
         pros:
           - "Dynamic graphs"

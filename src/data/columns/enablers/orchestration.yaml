@@ -7,7 +7,7 @@ items:
       - name: "Apache Airflow"
         status: "popular"
         started: 2015
-        peak_year: 2023
+        peak_year: "*"
         description: "Platform to programmatically author, schedule, and monitor workflows"
         pros:
           - "Excellent workflow management"
@@ -48,7 +48,7 @@ items:
       - name: "Prefect"
         status: "emerging"
         started: 2018
-        peak_year: 2023
+        peak_year: "*"
         description: "Modern workflow orchestration platform for Python"
         pros:
           - "Modern architecture"
@@ -68,7 +68,7 @@ items:
       - name: "Dagster"
         status: "emerging"
         started: 2018
-        peak_year: 2023
+        peak_year: "*"
         description: "Data orchestration platform for Python"
         pros:
           - "Modern architecture"
@@ -132,7 +132,7 @@ items:
       - name: "Apache Spark"
         status: "popular"
         started: 2014
-        peak_year: 2023
+        peak_year: "*"
         description: "Unified analytics engine for large-scale data processing"
         pros:
           - "Excellent performance"
@@ -217,7 +217,7 @@ items:
       - name: "Apache Airflow"
         status: "popular"
         started: 2015
-        peak_year: 2023
+        peak_year: "*"
         description: "Platform to programmatically author, schedule, and monitor workflows"
         pros:
           - "Excellent scheduling"
@@ -361,7 +361,7 @@ items:
       - name: "Kubernetes"
         status: "popular"
         started: 2014
-        peak_year: 2023
+        peak_year: "*"
         description: "Open source container orchestration platform"
         pros:
           - "Industry standard"

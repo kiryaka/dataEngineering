@@ -8,28 +8,28 @@ items:
       - name: GPT-4 (OpenAI)
         status: popular
         started: 2023
-        peak_year: 2023
+        peak_year: "*"
         description: Advanced language model with multimodal capabilities
         pros: ["State-of-the-art performance", "Multimodal capabilities", "Excellent reasoning", "Good API", "Wide adoption", "Continuous improvements"]
         cons: ["Very expensive", "OpenAI vendor lock-in", "Limited customization", "Privacy concerns", "API rate limits", "Not open source"]
       - name: Claude (Anthropic)
         status: popular
         started: 2023
-        peak_year: 2023
+        peak_year: "*"
         description: AI assistant focused on safety and helpfulness
         pros: ["Excellent safety features", "Good reasoning", "Helpful responses", "Good API", "Privacy focused", "Constitutional AI"]
         cons: ["Anthropic vendor lock-in", "Expensive", "Limited customization", "Smaller ecosystem", "Not open source", "Limited multimodal"]
       - name: LLaMA (Meta)
         status: active
         started: 2023
-        peak_year: 2023
+        peak_year: "*"
         description: Open source large language model from Meta
         pros: ["Open source", "Good performance", "Multiple sizes", "Active development", "Community support", "Customizable"]
         cons: ["Resource intensive", "Complex deployment", "Limited API", "Requires expertise", "Not production ready", "Limited support"]
       - name: Gemini (Google)
         status: emerging
         started: 2023
-        peak_year: 2023
+        peak_year: "*"
         description: Google's multimodal AI model
         pros: ["Multimodal capabilities", "Google integration", "Good performance", "Multiple sizes", "Good API", "Cloud-native"]
         cons: ["Google vendor lock-in", "Limited availability", "Expensive", "Not open source", "Limited customization", "Newer platform"]
@@ -62,7 +62,7 @@ items:
       - name: Vision Transformer (ViT)
         status: emerging
         started: 2020
-        peak_year: 2023
+        peak_year: "*"
         description: Transformer architecture for computer vision
         pros: ["Modern architecture", "Excellent performance", "Good scalability", "Multiple implementations", "Active development", "Good for large datasets"]
         cons: ["Resource intensive", "Complex architecture", "Limited interpretability", "Steep learning curve", "Not suitable for small datasets", "Limited deployment options"]
@@ -114,35 +114,35 @@ items:
       - name: DALL-E (OpenAI)
         status: popular
         started: 2021
-        peak_year: 2023
+        peak_year: "*"
         description: AI system for generating images from text descriptions
         pros: ["Excellent image quality", "Good text understanding", "Easy to use", "Good API", "Wide adoption", "Continuous improvements"]
         cons: ["OpenAI vendor lock-in", "Very expensive", "Limited customization", "Privacy concerns", "API rate limits", "Not open source"]
       - name: Midjourney
         status: popular
         started: 2021
-        peak_year: 2023
+        peak_year: "*"
         description: AI art generation platform
         pros: ["Excellent artistic quality", "Good user interface", "Active community", "Good documentation", "Continuous improvements", "Good for artists"]
         cons: ["Discord dependency", "Limited API", "Expensive", "Limited customization", "Not suitable for production", "Vendor lock-in"]
       - name: Stable Diffusion
         status: popular
         started: 2022
-        peak_year: 2023
+        peak_year: "*"
         description: Open source image generation model
         pros: ["Open source", "Good image quality", "Customizable", "Multiple implementations", "Active development", "Community support"]
         cons: ["Resource intensive", "Complex deployment", "Limited support", "Not suitable for production", "Steep learning curve", "Limited API"]
       - name: ChatGPT (OpenAI)
         status: popular
         started: 2022
-        peak_year: 2023
+        peak_year: "*"
         description: AI chatbot for conversational interactions
         pros: ["Excellent conversational ability", "Good API", "Wide adoption", "Continuous improvements", "Good documentation", "Multiple integrations"]
         cons: ["OpenAI vendor lock-in", "Expensive", "Limited customization", "Privacy concerns", "API rate limits", "Not open source"]
       - name: GitHub Copilot
         status: popular
         started: 2021
-        peak_year: 2023
+        peak_year: "*"
         description: AI-powered code completion tool
         pros: ["Excellent code completion", "Good IDE integration", "Multiple languages", "Good documentation", "Active development", "Productivity boost"]
         cons: ["Microsoft vendor lock-in", "Expensive", "Limited customization", "Privacy concerns", "Not suitable for all code", "Limited offline use"]
@@ -154,35 +154,35 @@ items:
       - name: Databricks ML
         status: popular
         started: 2018
-        peak_year: 2023
+        peak_year: "*"
         description: Unified analytics platform with integrated ML capabilities
         pros: ["Unified platform", "Good ML integration", "Enterprise features", "Professional support", "Good documentation", "Active development"]
         cons: ["Expensive", "Databricks vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Complex pricing"]
       - name: SageMaker
         status: popular
         started: 2017
-        peak_year: 2023
+        peak_year: "*"
         description: AWS managed machine learning platform
         pros: ["Fully managed", "Good AWS integration", "Good performance", "Good documentation", "Professional support", "Good for AWS ecosystem"]
         cons: ["AWS vendor lock-in", "Expensive", "Limited customization", "Complex setup", "Not suitable for small teams", "Complex pricing"]
       - name: Vertex AI
         status: emerging
         started: 2021
-        peak_year: 2023
+        peak_year: "*"
         description: Google's managed machine learning platform
         pros: ["Fully managed", "Good Google integration", "Good performance", "Good documentation", "Professional support", "Good for Google ecosystem"]
         cons: ["Google vendor lock-in", "Expensive", "Limited customization", "Complex setup", "Not suitable for small teams", "Complex pricing"]
       - name: MLflow
         status: emerging
         started: 2018
-        peak_year: 2023
+        peak_year: "*"
         description: Open source platform for managing ML lifecycle
         pros: ["Open source", "Good ML lifecycle management", "Multiple integrations", "Good documentation", "Active development", "No vendor lock-in"]
         cons: ["Newer platform", "Limited enterprise features", "Complex setup", "Steep learning curve", "Limited professional support", "Not suitable for simple use cases"]
       - name: Kubeflow
         status: emerging
         started: 2017
-        peak_year: 2023
+        peak_year: "*"
         description: Kubernetes-based machine learning toolkit
         pros: ["Kubernetes integration", "Good scalability", "Multiple ML frameworks", "Good documentation", "Active development", "No vendor lock-in"]
         cons: ["Newer platform", "Complex setup", "Steep learning curve", "Limited enterprise features", "Not suitable for simple use cases", "Resource intensive"]

@@ -22,7 +22,7 @@ items:
       - name: DataHub
         status: emerging
         started: 2019
-        peak_year: 2023
+        peak_year: "*"
         description: LinkedIn's metadata platform for data discovery and governance
         pros: ["Modern architecture", "Good search capabilities", "Active development", "Good documentation", "LinkedIn backing", "Open source", "Good for modern data stacks"]
         cons: ["Newer platform", "Limited enterprise features", "Smaller community", "Complex deployment", "Limited professional support", "Unproven long-term"]
@@ -48,28 +48,28 @@ items:
       - name: Data.world
         status: emerging
         started: 2015
-        peak_year: 2023
+        peak_year: "*"
         description: Collaborative data catalog and governance platform
         pros: ["Collaborative features", "Modern interface", "Good integration", "Good documentation", "Active development", "Good for data teams"]
         cons: ["Newer platform", "Limited enterprise features", "Smaller community", "Complex setup", "Limited customization", "Unproven long-term"]
       - name: Amundsen
         status: emerging
         started: 2019
-        peak_year: 2023
+        peak_year: "*"
         description: Lyft's open source data discovery and metadata platform
         pros: ["Open source", "Modern architecture", "Good search capabilities", "Active development", "Good documentation", "No vendor lock-in"]
         cons: ["Newer platform", "Limited enterprise features", "Smaller community", "Complex deployment", "Limited professional support", "Unproven long-term"]
       - name: Monte Carlo
         status: emerging
         started: 2019
-        peak_year: 2023
+        peak_year: "*"
         description: Data observability platform with automated anomaly detection
         pros: ["ML-powered detection", "Real-time monitoring", "Good integration options", "Modern architecture", "Enterprise features"]
         cons: ["Newer company", "Expensive for small teams", "Limited customization", "Vendor lock-in", "Unproven long-term"]
       - name: Anomalo
         status: emerging
         started: 2020
-        peak_year: 2023
+        peak_year: "*"
         description: Data quality monitoring with statistical analysis
         pros: ["Statistical approach to quality", "Good for time-series data", "Modern UI/UX", "Fast setup"]
         cons: ["Very new platform", "Limited track record", "May lack advanced features"]
@@ -81,7 +81,7 @@ items:
       - name: Great Expectations
         status: popular
         started: 2018
-        peak_year: 2023
+        peak_year: "*"
         description: Open source data quality and validation framework
         pros: ["Open source", "Python integration", "Good documentation", "Active community", "No vendor lock-in", "Good for data teams", "Modern architecture"]
         cons: ["Newer platform", "Limited enterprise features", "Complex setup", "Steep learning curve", "Limited professional support", "Not suitable for simple use cases"]
@@ -168,7 +168,7 @@ items:
       - name: DataLineage.io
         status: emerging
         started: 2020
-        peak_year: 2023
+        peak_year: "*"
         description: Cloud-native data lineage platform
         pros: ["Cloud-native", "Good visualization", "Modern architecture", "Easy setup", "Good for modern data stacks", "No vendor lock-in"]
         cons: ["Newer platform", "Limited features", "Smaller community", "Unproven long-term", "Limited enterprise features", "Limited professional support"]

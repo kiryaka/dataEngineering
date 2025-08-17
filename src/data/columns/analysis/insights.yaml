@@ -231,7 +231,7 @@ items:
       - name: "Monte Carlo"
         status: "emerging"
         started: 2019
-        peak_year: 2023
+        peak_year: "*"
         description: "Data observability platform with automated anomaly detection"
         pros:
           - "ML-powered detection"

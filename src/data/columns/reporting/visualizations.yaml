@@ -90,7 +90,7 @@ items:
       - name: "Apache ECharts"
         status: "emerging"
         started: 2013
-        peak_year: 2023
+        peak_year: "*"
         description: "Open source JavaScript visualization library from Apache"
         pros:
           - "Open source"

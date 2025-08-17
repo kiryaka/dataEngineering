@@ -8,7 +8,7 @@ items:
       - name: AWS (Amazon Web Services)
         status: popular
         started: 2006
-        peak_year: 2023
+        peak_year: "*"
         description: Comprehensive cloud computing platform with extensive data services
         pros: ["Extensive service portfolio", "Excellent scalability", "Global presence", "Good documentation", "Professional support", "Mature platform", "Rich ecosystem"]
         cons: ["AWS vendor lock-in", "Complex pricing", "Expensive for large scale", "Complex setup", "Steep learning curve", "Limited on-premise option"]
@@ -81,7 +81,7 @@ items:
       - name: Kubernetes
         status: popular
         started: 2014
-        peak_year: 2023
+        peak_year: "*"
         description: Open source container orchestration platform
         pros: ["Industry standard", "Excellent scalability", "Rich ecosystem", "Good documentation", "Active community", "No vendor lock-in", "Multi-cloud support"]
         cons: ["Complex setup and management", "Steep learning curve", "Resource intensive", "Limited enterprise features", "Not suitable for simple deployments", "Limited automation"]
@@ -121,7 +121,7 @@ items:
       - name: Terraform
         status: popular
         started: 2014
-        peak_year: 2023
+        peak_year: "*"
         description: Open source infrastructure as code tool
         pros: ["Multi-cloud support", "Excellent documentation", "Rich ecosystem", "Active community", "No vendor lock-in", "Good for complex infrastructure", "State management"]
         cons: ["Steep learning curve", "Complex for simple infrastructure", "Limited enterprise features", "Not suitable for simple deployments", "Limited automation", "Resource intensive"]
@@ -161,14 +161,14 @@ items:
       - name: Prometheus
         status: popular
         started: 2012
-        peak_year: 2023
+        peak_year: "*"
         description: Open source monitoring and alerting toolkit
         pros: ["Excellent metrics collection", "Good alerting", "Rich ecosystem", "Active community", "No vendor lock-in", "Good for cloud-native", "Time-series database"]
         cons: ["Complex setup", "Steep learning curve", "Limited enterprise features", "Not suitable for simple monitoring", "Limited automation", "Resource intensive"]
       - name: Grafana
         status: popular
         started: 2014
-        peak_year: 2023
+        peak_year: "*"
         description: Open source analytics and monitoring solution
         pros: ["Excellent visualization", "Multiple data sources", "Good alerting", "Active community", "No vendor lock-in", "Good for time series"]
         cons: ["Complex setup", "Steep learning curve", "Limited enterprise features", "Not suitable for simple monitoring", "Limited automation", "Resource intensive"]
@@ -201,21 +201,21 @@ items:
       - name: HashiCorp Terraform
         status: popular
         started: 2014
-        peak_year: 2023
+        peak_year: "*"
         description: Open source infrastructure as code tool
         pros: ["Multi-cloud support", "Excellent documentation", "Rich ecosystem", "Active community", "No vendor lock-in", "Good for complex infrastructure", "State management"]
         cons: ["Steep learning curve", "Complex for simple infrastructure", "Limited enterprise features", "Not suitable for simple deployments", "Limited automation", "Resource intensive"]
       - name: Pulumi
         status: emerging
         started: 2017
-        peak_year: 2023
+        peak_year: "*"
         description: Modern infrastructure as code platform with multiple languages
         pros: ["Multiple language support", "Modern architecture", "Good performance", "Good documentation", "Active development", "No vendor lock-in"]
         cons: ["Newer platform", "Limited ecosystem", "Complex setup", "Steep learning curve", "Limited enterprise features", "Not suitable for simple deployments"]
       - name: GitLab CI/CD
         status: popular
         started: 2011
-        peak_year: 2023
+        peak_year: "*"
         description: Integrated CI/CD platform with Git repository management
         pros: ["Integrated platform", "Good CI/CD features", "Good Git integration", "Good documentation", "Active development", "Good for DevOps"]
         cons: ["GitLab vendor lock-in", "Complex setup", "Limited customization", "Not suitable for simple deployments", "Limited enterprise features", "Resource intensive"]

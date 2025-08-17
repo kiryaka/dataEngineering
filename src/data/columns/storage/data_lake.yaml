@@ -8,7 +8,7 @@ items:
       - name: Amazon S3
         status: popular
         started: 2006
-        peak_year: 2023
+        peak_year: "*"
         description: Object storage service with industry-leading scalability and availability
         pros: ["99.99% availability SLA", "Unlimited scalability", "Rich ecosystem integration", "Cost-effective for large data"]
         cons: ["AWS vendor lock-in", "Complex pricing model", "Limited query capabilities"]
@@ -34,28 +34,28 @@ items:
       - name: Databricks
         status: popular
         started: 2013
-        peak_year: 2023
+        peak_year: "*"
         description: Unified analytics platform with data lake capabilities
         pros: ["Unified platform", "Good ML integration", "Enterprise features", "Professional support", "Good documentation", "Active development"]
         cons: ["Expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Complex pricing"]
       - name: Confluent
         status: popular
         started: 2014
-        peak_year: 2023
+        peak_year: "*"
         description: Enterprise streaming platform built on Apache Kafka
         pros: ["Enterprise Kafka", "Good performance", "Professional support", "Good documentation", "Active development", "Good for streaming"]
         cons: ["Expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Complex pricing"]
       - name: MongoDB Atlas
         status: popular
         started: 2016
-        peak_year: 2023
+        peak_year: "*"
         description: MongoDB's cloud database service
         pros: ["Fully managed", "Good performance", "Good scalability", "Good documentation", "Professional support", "Good for document data"]
         cons: ["MongoDB vendor lock-in", "Expensive", "Limited customization", "Complex setup", "Not suitable for small teams", "Complex pricing"]
       - name: Snowflake
         status: popular
         started: 2012
-        peak_year: 2023
+        peak_year: "*"
         description: Cloud-native data warehouse with separation of storage and compute
         pros: ["Excellent performance", "Good scalability", "Separation of storage and compute", "Multiple cloud support", "Good for large datasets", "Modern architecture"]
         cons: ["Very expensive", "Vendor lock-in", "Limited on-premise option", "Complex pricing", "Not suitable for OLTP", "Limited customization"]
@@ -67,14 +67,14 @@ items:
       - name: Apache Parquet
         status: popular
         started: 2013
-        peak_year: 2023
+        peak_year: "*"
         description: Columnar storage format for efficient analytical queries
         pros: ["Excellent compression", "Fast analytical queries", "Schema evolution support", "Wide ecosystem support"]
         cons: ["Not good for row-based access", "Limited streaming support", "Complex for simple use cases"]
       - name: Apache Iceberg
         status: emerging
         started: 2018
-        peak_year: 2023
+        peak_year: "*"
         description: Table format for large analytic datasets with ACID properties
         pros: ["ACID transactions", "Schema evolution", "Time travel capabilities", "Good performance"]
         cons: ["Newer technology", "Limited tooling", "Complex setup"]
@@ -133,7 +133,7 @@ items:
       - name: Trino
         status: emerging
         started: 2020
-        peak_year: 2023
+        peak_year: "*"
         description: Fast distributed SQL query engine for big data analytics
         pros: ["Fork of Presto with improvements", "Better performance", "Active development", "Good community"]
         cons: ["Newer fork", "Limited enterprise support", "Complex deployment"]

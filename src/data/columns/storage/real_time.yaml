@@ -7,7 +7,7 @@ items:
       - name: "ClickHouse"
         status: "popular"
         started: 2016
-        peak_year: 2023
+        peak_year: "*"
         description: "Column-oriented database with exceptional real-time ingestion and analytical query performance"
         pros:
           - "Real-time data ingestion (millions of rows per second)"
@@ -28,7 +28,7 @@ items:
       - name: "Apache Kafka"
         status: "popular"
         started: 2011
-        peak_year: 2023
+        peak_year: "*"
         description: "Distributed streaming platform for real-time data pipelines"
         pros:
           - "Excellent throughput and scalability"
@@ -48,7 +48,7 @@ items:
       - name: "Apache Pulsar"
         status: "emerging"
         started: 2016
-        peak_year: 2023
+        peak_year: "*"
         description: "Cloud-native distributed messaging and streaming platform"
         pros:
           - "Cloud-native architecture"
@@ -112,7 +112,7 @@ items:
       - name: "Redis"
         status: "popular"
         started: 2009
-        peak_year: 2023
+        peak_year: "*"
         description: "In-memory data structure store used as database, cache, and message broker"
         pros:
           - "Extremely fast"
@@ -231,7 +231,7 @@ items:
       - name: "QuestDB"
         status: "emerging"
         started: 2019
-        peak_year: 2023
+        peak_year: "*"
         description: "High-performance time-series database with SQL support"
         pros:
           - "Excellent performance"
@@ -267,7 +267,7 @@ items:
       - name: "Apache Pulsar"
         status: "emerging"
         started: 2016
-        peak_year: 2023
+        peak_year: "*"
         description: "Cloud-native distributed messaging and streaming platform"
         pros:
           - "Cloud-native architecture"
@@ -283,7 +283,7 @@ items:
       - name: "Apache Kafka"
         status: "popular"
         started: 2011
-        peak_year: 2023
+        peak_year: "*"
         description: "Distributed streaming platform for building real-time data pipelines"
         pros:
           - "High throughput"
