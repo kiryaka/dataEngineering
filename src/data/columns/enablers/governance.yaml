@@ -1,421 +1,195 @@
-section_name: "Governance"
+# Data governance and management components
+section_name: Governance
 items:
-  - name: "Data Governance Platforms"
-    description: "Comprehensive platforms for managing data governance policies and processes"
-    category: "platforms"
+  - name: Data Governance Platforms
+    description: Enterprise data governance and catalog platforms
+    category: governance
     tools:
-      - name: "Collibra"
-        status: "popular"
+      - name: Collibra
+        status: popular
         started: 2008
         peak_year: 2022
-        description: "Enterprise data governance and catalog platform"
-        pros:
-          - "Comprehensive governance features"
-          - "Good workflow management"
-          - "Compliance features"
-          - "Professional support"
-          - "Mature platform"
-          - "Good for large enterprises"
-          - "Rich metadata management"
-        cons:
-          - "Very expensive"
-          - "Vendor lock-in"
-          - "Complex setup"
-          - "Limited customization"
-          - "Not suitable for small teams"
-          - "Limited modern integration"
-      
-      - name: "Alation"
-        status: "popular"
+        description: Enterprise data governance and catalog platform
+        pros: ["Comprehensive governance features", "Good workflow management", "Compliance features", "Professional support", "Mature platform", "Good for large enterprises", "Rich metadata management"]
+        cons: ["Very expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Limited modern integration"]
+      - name: Alation
+        status: popular
         started: 2012
         peak_year: 2022
-        description: "Data intelligence platform with active data governance"
-        pros:
-          - "Active data governance"
-          - "Good search capabilities"
-          - "Collaborative features"
-          - "Good integration"
-          - "Professional support"
-          - "Good for data teams"
-          - "Modern architecture"
-        cons:
-          - "Expensive"
-          - "Vendor lock-in"
-          - "Complex setup"
-          - "Limited customization"
-          - "Not suitable for small teams"
-          - "Limited open source option"
-      
-      - name: "DataHub"
-        status: "emerging"
+        description: Data intelligence platform with active data governance
+        pros: ["Active data governance", "Good search capabilities", "Collaborative features", "Good integration", "Professional support", "Good for data teams", "Modern architecture"]
+        cons: ["Expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Limited open source option"]
+      - name: DataHub
+        status: emerging
         started: 2019
         peak_year: 2023
-        description: "LinkedIn's metadata platform for data discovery and governance"
-        pros:
-          - "Modern architecture"
-          - "Good search capabilities"
-          - "Active development"
-          - "Good documentation"
-          - "LinkedIn backing"
-          - "Open source"
-          - "Good for modern data stacks"
-        cons:
-          - "Newer platform"
-          - "Limited enterprise features"
-          - "Smaller community"
-          - "Complex deployment"
-          - "Limited professional support"
-          - "Unproven long-term"
-      
-      - name: "Apache Atlas"
-        status: "active"
+        description: LinkedIn's metadata platform for data discovery and governance
+        pros: ["Modern architecture", "Good search capabilities", "Active development", "Good documentation", "LinkedIn backing", "Open source", "Good for modern data stacks"]
+        cons: ["Newer platform", "Limited enterprise features", "Smaller community", "Complex deployment", "Limited professional support", "Unproven long-term"]
+      - name: Apache Atlas
+        status: active
         started: 2015
         peak_year: 2020
-        description: "Metadata management and governance platform for Hadoop ecosystem"
-        pros:
-          - "Open source"
-          - "Good lineage tracking"
-          - "Hadoop integration"
-          - "REST API"
-          - "Extensible architecture"
-          - "No vendor lock-in"
-        cons:
-          - "Hadoop-centric"
-          - "Complex setup"
-          - "Limited modern data stack support"
-          - "Steep learning curve"
-          - "Limited enterprise features"
-          - "Not actively developed"
-      
-      - name: "IBM InfoSphere Information Governance Catalog"
-        status: "active"
+        description: Metadata management and governance platform for Hadoop ecosystem
+        pros: ["Open source", "Good lineage tracking", "Hadoop integration", "REST API", "Extensible architecture", "No vendor lock-in"]
+        cons: ["Hadoop-centric", "Complex setup", "Limited modern data stack support", "Steep learning curve", "Limited enterprise features", "Not actively developed"]
+      - name: IBM InfoSphere Information Governance Catalog
+        status: active
         started: 2005
         peak_year: 2015
-        description: "IBM's enterprise data governance platform"
-        pros:
-          - "Enterprise features"
-          - "Good compliance features"
-          - "Professional support"
-          - "Mature platform"
-          - "Good for large enterprises"
-          - "Rich metadata management"
-        cons:
-          - "Very expensive"
-          - "IBM vendor lock-in"
-          - "Complex setup"
-          - "Limited customization"
-          - "Outdated architecture"
-          - "Limited modern integration"
+        description: IBM's enterprise data governance platform
+        pros: ["Enterprise features", "Good compliance features", "Professional support", "Mature platform", "Good for large enterprises", "Rich metadata management"]
+        cons: ["Very expensive", "IBM vendor lock-in", "Complex setup", "Limited customization", "Outdated architecture", "Limited modern integration"]
 
-  - name: "Data Quality Management"
-    description: "Tools for ensuring data quality, accuracy, and consistency"
-    category: "quality"
+  - name: Data Observability
+    description: Modern data observability and monitoring platforms
+    category: governance
     tools:
-      - name: "Great Expectations"
-        status: "popular"
-        started: 2018
+      - name: Data.world
+        status: emerging
+        started: 2015
         peak_year: 2023
-        description: "Open source data quality and validation framework"
-        pros:
-          - "Open source"
-          - "Python integration"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
-          - "Good for data teams"
-          - "Modern architecture"
-        cons:
-          - "Newer platform"
-          - "Limited enterprise features"
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Limited professional support"
-          - "Not suitable for simple use cases"
-      
-      - name: "Apache Griffin"
-        status: "active"
-        started: 2016
-        peak_year: 2020
-        description: "Open source data quality solution for big data"
-        pros:
-          - "Open source"
-          - "Big data support"
-          - "Good performance"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
-        cons:
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Limited enterprise features"
-          - "Not suitable for simple use cases"
-          - "Limited professional support"
-          - "Not actively developed"
-      
-      - name: "Talend Data Quality"
-        status: "active"
-        started: 2005
-        peak_year: 2018
-        description: "Enterprise data quality and profiling platform"
-        pros:
-          - "Enterprise features"
-          - "Good profiling capabilities"
-          - "Professional support"
-          - "Good documentation"
-          - "Mature platform"
-          - "Good for large enterprises"
-        cons:
-          - "Expensive"
-          - "Vendor lock-in"
-          - "Complex setup"
-          - "Limited customization"
-          - "Not suitable for small teams"
-          - "Limited modern integration"
-      
-      - name: "Informatica Data Quality"
-        status: "active"
-        started: 1993
-        peak_year: 2015
-        description: "Enterprise data quality and profiling platform"
-        pros:
-          - "Enterprise features"
-          - "Good profiling capabilities"
-          - "Professional support"
-          - "Good documentation"
-          - "Mature platform"
-          - "Good for large enterprises"
-        cons:
-          - "Very expensive"
-          - "Vendor lock-in"
-          - "Complex setup"
-          - "Limited customization"
-          - "Outdated architecture"
-          - "Limited modern integration"
-      
-      - name: "Microsoft Data Quality Services"
-        status: "active"
-        started: 2012
-        peak_year: 2018
-        description: "Microsoft's data quality solution for SQL Server"
-        pros:
-          - "Good Microsoft integration"
-          - "Reasonable pricing"
-          - "Good profiling capabilities"
-          - "Good documentation"
-          - "Professional support"
-          - "Good for Microsoft environments"
-        cons:
-          - "Microsoft vendor lock-in"
-          - "Limited cross-platform support"
-          - "Complex setup"
-          - "Limited customization"
-          - "Not suitable for non-Microsoft environments"
-          - "Limited enterprise features"
-
-  - name: "Compliance & Auditing"
-    description: "Systems for ensuring regulatory compliance and audit trails"
-    category: "compliance"
-    tools:
-      - name: "Collibra Privacy & Risk"
-        status: "active"
-        started: 2018
-        peak_year: 2022
-        description: "Privacy and risk management module for Collibra platform"
-        pros:
-          - "Comprehensive compliance features"
-          - "Good risk assessment"
-          - "Professional support"
-          - "Good documentation"
-          - "Mature platform"
-          - "Good for large enterprises"
-        cons:
-          - "Very expensive"
-          - "Collibra vendor lock-in"
-          - "Complex setup"
-          - "Limited customization"
-          - "Not suitable for small teams"
-          - "Limited modern integration"
-      
-      - name: "OneTrust"
-        status: "popular"
-        started: 2016
-        peak_year: 2022
-        description: "Privacy management and compliance platform"
-        pros:
-          - "Comprehensive privacy features"
-          - "Good compliance tools"
-          - "Professional support"
-          - "Good documentation"
-          - "Modern platform"
-          - "Good for enterprises"
-        cons:
-          - "Expensive"
-          - "Vendor lock-in"
-          - "Complex setup"
-          - "Limited customization"
-          - "Not suitable for small teams"
-          - "Limited open source option"
-      
-      - name: "TrustArc"
-        status: "active"
-        started: 1997
-        peak_year: 2015
-        description: "Privacy compliance and risk management platform"
-        pros:
-          - "Comprehensive compliance features"
-          - "Good risk assessment"
-          - "Professional support"
-          - "Good documentation"
-          - "Mature platform"
-          - "Good for enterprises"
-        cons:
-          - "Expensive"
-          - "Vendor lock-in"
-          - "Complex setup"
-          - "Limited customization"
-          - "Not suitable for small teams"
-          - "Limited modern integration"
-      
-      - name: "BigID"
-        status: "emerging"
-        started: 2016
-        peak_year: 2022
-        description: "Data intelligence platform for privacy and protection"
-        pros:
-          - "Modern architecture"
-          - "Good privacy features"
-          - "Good compliance tools"
-          - "Professional support"
-          - "Good documentation"
-          - "Good for modern data stacks"
-        cons:
-          - "Newer platform"
-          - "Expensive"
-          - "Vendor lock-in"
-          - "Complex setup"
-          - "Limited customization"
-          - "Not suitable for small teams"
-      
-      - name: "Apache Ranger"
-        status: "active"
-        started: 2014
-        peak_year: 2020
-        description: "Open source security framework for Hadoop ecosystem"
-        pros:
-          - "Open source"
-          - "Good security features"
-          - "Hadoop integration"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
-        cons:
-          - "Hadoop-centric"
-          - "Complex setup"
-          - "Limited modern data stack support"
-          - "Steep learning curve"
-          - "Limited enterprise features"
-          - "Not actively developed"
-
-  - name: "Data Lineage & Cataloging"
-    description: "Tools for tracking data flow and maintaining data catalogs"
-    category: "lineage"
-    tools:
-      - name: "Apache Atlas"
-        status: "active"
-        started: 2015
-        peak_year: 2020
-        description: "Metadata management and governance platform for Hadoop ecosystem"
-        pros:
-          - "Open source"
-          - "Good lineage tracking"
-          - "Hadoop integration"
-          - "REST API"
-          - "Extensible architecture"
-          - "No vendor lock-in"
-        cons:
-          - "Hadoop-centric"
-          - "Complex setup"
-          - "Limited modern data stack support"
-          - "Steep learning curve"
-          - "Limited enterprise features"
-          - "Not actively developed"
-      
-      - name: "DataLineage.io"
-        status: "emerging"
+        description: Collaborative data catalog and governance platform
+        pros: ["Collaborative features", "Modern interface", "Good integration", "Good documentation", "Active development", "Good for data teams"]
+        cons: ["Newer platform", "Limited enterprise features", "Smaller community", "Complex setup", "Limited customization", "Unproven long-term"]
+      - name: Amundsen
+        status: emerging
+        started: 2019
+        peak_year: 2023
+        description: Lyft's open source data discovery and metadata platform
+        pros: ["Open source", "Modern architecture", "Good search capabilities", "Active development", "Good documentation", "No vendor lock-in"]
+        cons: ["Newer platform", "Limited enterprise features", "Smaller community", "Complex deployment", "Limited professional support", "Unproven long-term"]
+      - name: Monte Carlo
+        status: emerging
+        started: 2019
+        peak_year: 2023
+        description: Data observability platform with automated anomaly detection
+        pros: ["ML-powered detection", "Real-time monitoring", "Good integration options", "Modern architecture", "Enterprise features"]
+        cons: ["Newer company", "Expensive for small teams", "Limited customization", "Vendor lock-in", "Unproven long-term"]
+      - name: Anomalo
+        status: emerging
         started: 2020
         peak_year: 2023
-        description: "Cloud-native data lineage platform"
-        pros:
-          - "Cloud-native"
-          - "Good visualization"
-          - "Modern architecture"
-          - "Easy setup"
-          - "Good for modern data stacks"
-          - "No vendor lock-in"
-        cons:
-          - "Newer platform"
-          - "Limited features"
-          - "Smaller community"
-          - "Unproven long-term"
-          - "Limited enterprise features"
-          - "Limited professional support"
-      
-      - name: "Manta"
-        status: "active"
-        started: 2015
-        peak_year: 2021
-        description: "Data lineage platform for data operations"
-        pros:
-          - "Good lineage tracking"
-          - "Visual interface"
-          - "Multiple data source support"
-          - "Good documentation"
-          - "Professional support"
-          - "Good for data operations"
-        cons:
-          - "Expensive"
-          - "Vendor lock-in"
-          - "Limited ecosystem"
-          - "Complex setup"
-          - "Not suitable for small teams"
-          - "Limited modern integration"
-      
-      - name: "Octopai"
-        status: "active"
+        description: Data quality monitoring with statistical analysis
+        pros: ["Statistical approach to quality", "Good for time-series data", "Modern UI/UX", "Fast setup"]
+        cons: ["Very new platform", "Limited track record", "May lack advanced features"]
+
+  - name: Data Quality Management
+    description: Tools for ensuring data quality and validation
+    category: governance
+    tools:
+      - name: Great Expectations
+        status: popular
+        started: 2018
+        peak_year: 2023
+        description: Open source data quality and validation framework
+        pros: ["Open source", "Python integration", "Good documentation", "Active community", "No vendor lock-in", "Good for data teams", "Modern architecture"]
+        cons: ["Newer platform", "Limited enterprise features", "Complex setup", "Steep learning curve", "Limited professional support", "Not suitable for simple use cases"]
+      - name: Apache Griffin
+        status: active
+        started: 2016
+        peak_year: 2020
+        description: Open source data quality solution for big data
+        pros: ["Open source", "Big data support", "Good performance", "Good documentation", "Active community", "No vendor lock-in"]
+        cons: ["Complex setup", "Steep learning curve", "Limited enterprise features", "Not suitable for simple use cases", "Limited professional support", "Not actively developed"]
+      - name: Talend Data Quality
+        status: active
+        started: 2005
+        peak_year: 2018
+        description: Enterprise data quality and profiling platform
+        pros: ["Enterprise features", "Good profiling capabilities", "Professional support", "Good documentation", "Mature platform", "Good for large enterprises"]
+        cons: ["Expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Limited modern integration"]
+      - name: Informatica Data Quality
+        status: active
+        started: 1993
+        peak_year: 2015
+        description: Enterprise data quality and profiling platform
+        pros: ["Enterprise features", "Good profiling capabilities", "Professional support", "Good documentation", "Mature platform", "Good for large enterprises"]
+        cons: ["Very expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Outdated architecture", "Limited modern integration"]
+      - name: Microsoft Data Quality Services
+        status: active
+        started: 2012
+        peak_year: 2018
+        description: Microsoft's data quality solution for SQL Server
+        pros: ["Good Microsoft integration", "Reasonable pricing", "Good profiling capabilities", "Good documentation", "Professional support", "Good for Microsoft environments"]
+        cons: ["Microsoft vendor lock-in", "Limited cross-platform support", "Complex setup", "Limited customization", "Not suitable for non-Microsoft environments", "Limited enterprise features"]
+
+  - name: Compliance & Auditing
+    description: Tools for compliance and risk management
+    category: governance
+    tools:
+      - name: Collibra Privacy & Risk
+        status: active
+        started: 2018
+        peak_year: 2022
+        description: Privacy and risk management module for Collibra platform
+        pros: ["Comprehensive compliance features", "Good risk assessment", "Professional support", "Good documentation", "Mature platform", "Good for large enterprises"]
+        cons: ["Very expensive", "Collibra vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Limited modern integration"]
+      - name: OneTrust
+        status: popular
+        started: 2016
+        peak_year: 2022
+        description: Privacy management and compliance platform
+        pros: ["Comprehensive privacy features", "Good compliance tools", "Professional support", "Good documentation", "Modern platform", "Good for enterprises"]
+        cons: ["Expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Limited open source option"]
+      - name: TrustArc
+        status: active
+        started: 1997
+        peak_year: 2015
+        description: Privacy compliance and risk management platform
+        pros: ["Comprehensive compliance features", "Good risk assessment", "Professional support", "Good documentation", "Mature platform", "Good for enterprises"]
+        cons: ["Expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Limited modern integration"]
+      - name: BigID
+        status: emerging
+        started: 2016
+        peak_year: 2022
+        description: Data intelligence platform for privacy and protection
+        pros: ["Modern architecture", "Good privacy features", "Good compliance tools", "Professional support", "Good documentation", "Good for modern data stacks"]
+        cons: ["Newer platform", "Expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams"]
+      - name: Apache Ranger
+        status: active
         started: 2014
         peak_year: 2020
-        description: "Automated data lineage and metadata management"
-        pros:
-          - "Automated lineage"
-          - "Good BI integration"
-          - "Visual interface"
-          - "Good support"
-          - "Good for BI environments"
-          - "Professional support"
-        cons:
-          - "Expensive"
-          - "Limited data source support"
-          - "Vendor lock-in"
-          - "Not suitable for big data"
-          - "Limited customization"
-          - "Limited modern integration"
-      
-      - name: "Collibra Data Lineage"
-        status: "active"
+        description: Open source security framework for Hadoop ecosystem
+        pros: ["Open source", "Good security features", "Hadoop integration", "Good documentation", "Active community", "No vendor lock-in"]
+        cons: ["Hadoop-centric", "Complex setup", "Limited modern data stack support", "Steep learning curve", "Limited enterprise features", "Not actively developed"]
+
+  - name: Data Lineage & Cataloging
+    description: Tools for tracking data lineage and cataloging
+    category: governance
+    tools:
+      - name: Apache Atlas
+        status: active
+        started: 2015
+        peak_year: 2020
+        description: Metadata management and governance platform for Hadoop ecosystem
+        pros: ["Open source", "Good lineage tracking", "Hadoop integration", "REST API", "Extensible architecture", "No vendor lock-in"]
+        cons: ["Hadoop-centric", "Complex setup", "Limited modern data stack support", "Steep learning curve", "Limited enterprise features", "Not actively developed"]
+      - name: DataLineage.io
+        status: emerging
+        started: 2020
+        peak_year: 2023
+        description: Cloud-native data lineage platform
+        pros: ["Cloud-native", "Good visualization", "Modern architecture", "Easy setup", "Good for modern data stacks", "No vendor lock-in"]
+        cons: ["Newer platform", "Limited features", "Smaller community", "Unproven long-term", "Limited enterprise features", "Limited professional support"]
+      - name: Manta
+        status: active
+        started: 2015
+        peak_year: 2021
+        description: Data lineage platform for data operations
+        pros: ["Good lineage tracking", "Visual interface", "Multiple data source support", "Good documentation", "Professional support", "Good for data operations"]
+        cons: ["Expensive", "Vendor lock-in", "Limited ecosystem", "Complex setup", "Not suitable for small teams", "Limited modern integration"]
+      - name: Octopai
+        status: active
+        started: 2014
+        peak_year: 2020
+        description: Automated data lineage and metadata management
+        pros: ["Automated lineage", "Good BI integration", "Visual interface", "Good support", "Good for BI environments", "Professional support"]
+        cons: ["Expensive", "Limited data source support", "Vendor lock-in", "Not suitable for big data", "Limited customization", "Limited modern integration"]
+      - name: Collibra Data Lineage
+        status: active
         started: 2015
         peak_year: 2022
-        description: "Data lineage module for Collibra platform"
-        pros:
-          - "Comprehensive lineage features"
-          - "Good visualization"
-          - "Professional support"
-          - "Good documentation"
-          - "Mature platform"
-          - "Good for large enterprises"
-        cons:
-          - "Very expensive"
-          - "Collibra vendor lock-in"
-          - "Complex setup"
-          - "Limited customization"
-          - "Not suitable for small teams"
-          - "Limited modern integration"
+        description: Data lineage module for Collibra platform
+        pros: ["Comprehensive lineage features", "Good visualization", "Professional support", "Good documentation", "Mature platform", "Good for large enterprises"]
+        cons: ["Very expensive", "Collibra vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Limited modern integration"]

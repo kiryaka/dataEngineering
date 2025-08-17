@@ -58,7 +58,7 @@ function processYamlFile(filePath, columnName) {
 
 // Function to generate the overview content
 function generateOverview(columnsData) {
-  let overview = `# Modern Data Platform Architecture - Complete Overview\n\n`;
+  let overview = `# Modern Data Platform Architecture - Concise Overview\n\n`;
   
   // Add generation timestamp
   overview += `*Generated on: ${new Date().toISOString()}*\n\n`;
@@ -79,13 +79,6 @@ function generateOverview(columnsData) {
             item.tools.forEach(tool => {
               const statusIcon = getStatusIcon(tool.status);
               overview += `  - ${statusIcon} **${tool.name}** (${tool.started} → ${tool.peak_year})\n`;
-              overview += `    - Description: ${tool.description}\n`;
-              if (tool.pros.length > 0) {
-                overview += `    - Pros: ${tool.pros.join(', ')}\n`;
-              }
-              if (tool.cons.length > 0) {
-                overview += `    - Cons: ${tool.cons.join(', ')}\n`;
-              }
             });
           }
         }
@@ -97,11 +90,11 @@ function generateOverview(columnsData) {
     overview += '\n';
   });
   
-  // Add technical features section
+  // Add technical features section (much shorter)
   overview += `## KEY TECHNICAL FEATURES\n\n`;
   overview += `### EXPANDABLE ROWS\n`;
   overview += `- Each major item can expand to show detailed tools\n`;
-  overview += `- Tools include: status (🔥✅🚀⚠️), years (start→peak), description, pros/cons\n`;
+  overview += `- Tools include: status (🔥✅🚀⚠️), years (start→peak)\n`;
   overview += `- Click to expand/collapse tool details\n\n`;
   
   overview += `### SCROLLING SYSTEM\n`;
