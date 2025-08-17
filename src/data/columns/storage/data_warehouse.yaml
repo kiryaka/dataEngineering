@@ -1,0 +1,378 @@
+section_name: "Data Warehouse"
+items:
+  - name: "Relational Databases"
+    description: "Traditional relational database management systems for structured data"
+    category: "rdbms"
+    tools:
+      - name: "PostgreSQL"
+        status: "popular"
+        started: 1996
+        peak_year: 2023
+        description: "Advanced open source relational database with excellent performance and features"
+        pros:
+          - "Excellent performance and scalability"
+          - "Advanced features (JSON, arrays, custom types)"
+          - "Strong ACID compliance"
+          - "Excellent community support"
+          - "No vendor lock-in"
+          - "Good for both OLTP and OLAP"
+          - "Excellent extensions ecosystem"
+        cons:
+          - "Complex setup for large scale"
+          - "Limited enterprise support"
+          - "Steep learning curve for advanced features"
+          - "Not as mature as commercial alternatives"
+          - "Limited cloud-native features"
+      
+      - name: "Oracle Database"
+        status: "popular"
+        started: 1979
+        peak_year: 2010
+        description: "Enterprise-grade relational database with advanced features"
+        pros:
+          - "Excellent performance and scalability"
+          - "Advanced enterprise features"
+          - "Professional support"
+          - "Mature platform"
+          - "Good for large enterprises"
+          - "Advanced security features"
+        cons:
+          - "Very expensive licensing"
+          - "Oracle vendor lock-in"
+          - "Complex setup and management"
+          - "Resource intensive"
+          - "Limited modern features"
+          - "Outdated architecture"
+      
+      - name: "Microsoft SQL Server"
+        status: "popular"
+        started: 1989
+        peak_year: 2015
+        description: "Microsoft's enterprise relational database platform"
+        pros:
+          - "Good Microsoft integration"
+          - "Reasonable pricing"
+          - "Good performance"
+          - "Good documentation"
+          - "Professional support"
+          - "Good for Windows environments"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited cross-platform support"
+          - "Complex licensing"
+          - "Limited modern features"
+          - "Not suitable for big data"
+          - "Outdated architecture"
+      
+      - name: "MySQL"
+        status: "popular"
+        started: 1995
+        peak_year: 2010
+        description: "Open source relational database with wide adoption"
+        pros:
+          - "Easy to use and set up"
+          - "Wide adoption and community"
+          - "Good performance for web applications"
+          - "Multiple storage engines"
+          - "Good documentation"
+          - "No vendor lock-in"
+        cons:
+          - "Limited advanced features"
+          - "Not suitable for large data warehouses"
+          - "Limited scalability"
+          - "Inconsistent behavior across engines"
+          - "Limited enterprise features"
+          - "Not suitable for complex analytics"
+      
+      - name: "IBM Db2"
+        status: "active"
+        started: 1983
+        peak_year: 2000
+        description: "IBM's enterprise relational database platform"
+        pros:
+          - "Excellent performance"
+          - "Advanced enterprise features"
+          - "Professional support"
+          - "Mature platform"
+          - "Good for large enterprises"
+          - "Advanced security features"
+        cons:
+          - "Very expensive"
+          - "IBM vendor lock-in"
+          - "Complex setup and management"
+          - "Resource intensive"
+          - "Limited modern features"
+          - "Outdated architecture"
+
+  - name: "Columnar Storage"
+    description: "Column-oriented storage systems optimized for analytical workloads"
+    category: "columnar"
+    tools:
+      - name: "ClickHouse"
+        status: "popular"
+        started: 2016
+        peak_year: 2023
+        description: "High-performance column-oriented database for real-time analytics and data warehousing"
+        pros:
+          - "Exceptional analytical query performance"
+          - "Real-time data ingestion capabilities"
+          - "Excellent compression ratios"
+          - "Horizontal scalability"
+          - "Open source with active development"
+          - "Good for both batch and streaming workloads"
+          - "Excellent for time-series and analytical queries"
+        cons:
+          - "Complex setup and tuning"
+          - "Steep learning curve"
+          - "Limited ecosystem compared to commercial alternatives"
+          - "Resource intensive for large deployments"
+          - "Not suitable for OLTP workloads"
+          - "Limited enterprise support"
+      
+      - name: "Amazon Redshift"
+        status: "popular"
+        started: 2012
+        peak_year: 2023
+        description: "AWS managed data warehouse with columnar storage"
+        pros:
+          - "Fully managed service"
+          - "Excellent performance for analytics"
+          - "Good scalability"
+          - "AWS integration"
+          - "Good for large datasets"
+          - "Columnar storage"
+        cons:
+          - "AWS vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for OLTP"
+          - "Limited on-premise option"
+          - "Complex pricing"
+      
+      - name: "Snowflake"
+        status: "popular"
+        started: 2012
+        peak_year: 2023
+        description: "Cloud-native data warehouse with separation of storage and compute"
+        pros:
+          - "Excellent performance"
+          - "Good scalability"
+          - "Separation of storage and compute"
+          - "Multiple cloud support"
+          - "Good for large datasets"
+          - "Modern architecture"
+        cons:
+          - "Very expensive"
+          - "Vendor lock-in"
+          - "Limited on-premise option"
+          - "Complex pricing"
+          - "Not suitable for OLTP"
+          - "Limited customization"
+      
+      - name: "Google BigQuery"
+        status: "popular"
+        started: 2010
+        peak_year: 2022
+        description: "Google's serverless data warehouse with columnar storage"
+        pros:
+          - "Serverless architecture"
+          - "Excellent performance"
+          - "Good scalability"
+          - "Google integration"
+          - "Good for large datasets"
+          - "Columnar storage"
+        cons:
+          - "Google vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for OLTP"
+          - "Limited on-premise option"
+          - "Complex pricing"
+      
+      - name: "Apache Druid"
+        status: "active"
+        started: 2011
+        peak_year: 2020
+        description: "Real-time analytics database with columnar storage"
+        pros:
+          - "Real-time analytics"
+          - "Good performance"
+          - "Columnar storage"
+          - "Open source"
+          - "Good for time series"
+          - "No vendor lock-in"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited ecosystem"
+          - "Not suitable for OLTP"
+          - "Limited enterprise features"
+          - "Resource intensive"
+
+  - name: "OLAP Cubes"
+    description: "Online analytical processing systems for multidimensional analysis"
+    category: "olap"
+    tools:
+      - name: "Microsoft Analysis Services"
+        status: "active"
+        started: 1998
+        peak_year: 2015
+        description: "Microsoft's OLAP and data mining platform"
+        pros:
+          - "Good Microsoft integration"
+          - "Reasonable pricing"
+          - "Good performance"
+          - "Good documentation"
+          - "Professional support"
+          - "Good for Windows environments"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited cross-platform support"
+          - "Complex setup"
+          - "Limited modern features"
+          - "Not suitable for big data"
+          - "Outdated architecture"
+      
+      - name: "Oracle Essbase"
+        status: "active"
+        started: 1991
+        peak_year: 2005
+        description: "Oracle's multidimensional OLAP server"
+        pros:
+          - "Excellent performance"
+          - "Advanced OLAP features"
+          - "Professional support"
+          - "Mature platform"
+          - "Good for large enterprises"
+          - "Advanced analytics"
+        cons:
+          - "Very expensive"
+          - "Oracle vendor lock-in"
+          - "Complex setup and management"
+          - "Resource intensive"
+          - "Limited modern features"
+          - "Outdated architecture"
+      
+      - name: "IBM Cognos TM1"
+        status: "active"
+        started: 1989
+        peak_year: 2000
+        description: "IBM's enterprise planning and analytics platform"
+        pros:
+          - "Excellent planning features"
+          - "Advanced analytics"
+          - "Professional support"
+          - "Mature platform"
+          - "Good for large enterprises"
+          - "Advanced modeling"
+        cons:
+          - "Very expensive"
+          - "IBM vendor lock-in"
+          - "Complex setup and management"
+          - "Resource intensive"
+          - "Limited modern features"
+          - "Outdated architecture"
+      
+      - name: "Apache Kylin"
+        status: "active"
+        started: 2015
+        peak_year: 2020
+        description: "Distributed analytical data warehouse for big data"
+        pros:
+          - "Big data support"
+          - "Good performance"
+          - "Open source"
+          - "Good for large datasets"
+          - "No vendor lock-in"
+          - "Active development"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited ecosystem"
+          - "Not suitable for OLTP"
+          - "Limited enterprise features"
+          - "Resource intensive"
+
+  - name: "Indexing & Partitioning"
+    description: "Techniques and tools for optimizing data warehouse performance"
+    category: "optimization"
+    tools:
+      - name: "PostgreSQL Indexing"
+        status: "popular"
+        started: 1996
+        peak_year: 2023
+        description: "Advanced indexing capabilities in PostgreSQL"
+        pros:
+          - "Multiple index types (B-tree, Hash, GiST, SP-GiST, GIN, BRIN)"
+          - "Partial indexes"
+          - "Expression indexes"
+          - "Concurrent index creation"
+          - "Excellent documentation"
+          - "No vendor lock-in"
+        cons:
+          - "Complex for beginners"
+          - "Requires expertise"
+          - "Limited automation"
+          - "Not suitable for all use cases"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+      
+      - name: "Oracle Partitioning"
+        status: "active"
+        started: 1997
+        peak_year: 2010
+        description: "Advanced partitioning features in Oracle Database"
+        pros:
+          - "Multiple partitioning strategies"
+          - "Automatic partition pruning"
+          - "Partition maintenance"
+          - "Professional support"
+          - "Good performance"
+          - "Mature platform"
+        cons:
+          - "Oracle vendor lock-in"
+          - "Very expensive"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for all use cases"
+          - "Steep learning curve"
+      
+      - name: "SQL Server Partitioning"
+        status: "active"
+        started: 2005
+        peak_year: 2015
+        description: "Partitioning capabilities in Microsoft SQL Server"
+        pros:
+          - "Good Microsoft integration"
+          - "Reasonable pricing"
+          - "Good performance"
+          - "Good documentation"
+          - "Professional support"
+          - "Good for Windows environments"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited partitioning strategies"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for all use cases"
+          - "Steep learning curve"
+      
+      - name: "MySQL Partitioning"
+        status: "active"
+        started: 2005
+        peak_year: 2015
+        description: "Partitioning features in MySQL"
+        pros:
+          - "Easy to use"
+          - "Multiple partitioning types"
+          - "Good performance"
+          - "Good documentation"
+          - "No vendor lock-in"
+          - "Wide adoption"
+        cons:
+          - "Limited partitioning strategies"
+          - "Limited automation"
+          - "Not suitable for all use cases"
+          - "Limited enterprise features"
+          - "Steep learning curve"
+          - "Limited customization"

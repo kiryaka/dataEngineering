@@ -1,0 +1,321 @@
+section_name: "Ingestion"
+items:
+  - name: "Batch Processing"
+    description: "Tools for processing large volumes of data in scheduled batches"
+    category: "processing"
+    tools:
+      - name: "Apache Spark"
+        status: "popular"
+        started: 2014
+        peak_year: 2023
+        description: "Unified analytics engine for large-scale data processing and ingestion"
+        pros:
+          - "High performance and scalability"
+          - "Multiple language support (Python, Java, Scala, R)"
+          - "Rich ecosystem and connectors"
+          - "Excellent for large-scale data ingestion"
+          - "Good integration with data lakes"
+        cons:
+          - "Complex setup and tuning"
+          - "Resource intensive"
+          - "Steep learning curve"
+          - "Memory management challenges"
+      
+      - name: "Apache Airflow"
+        status: "popular"
+        started: 2015
+        peak_year: 2023
+        description: "Platform to programmatically author, schedule, and monitor data pipelines"
+        pros:
+          - "Rich ecosystem of operators"
+          - "Excellent monitoring and alerting"
+          - "Python-based DAGs"
+          - "Great community support"
+          - "Good for orchestrating complex ingestion workflows"
+        cons:
+          - "Complex setup and configuration"
+          - "Resource overhead for small pipelines"
+          - "Steep learning curve"
+          - "Limited real-time capabilities"
+      
+      - name: "Apache NiFi"
+        status: "active"
+        started: 2014
+        peak_year: 2020
+        description: "Real-time data ingestion and distribution system"
+        pros:
+          - "Visual pipeline design"
+          - "Real-time streaming capabilities"
+          - "Built-in monitoring"
+          - "Good for data flow orchestration"
+          - "Excellent for IoT and streaming ingestion"
+        cons:
+          - "Java-based, resource intensive"
+          - "Complex UI for large pipelines"
+          - "Limited Python integration"
+          - "Not ideal for batch processing"
+      
+      - name: "Talend"
+        status: "active"
+        started: 2005
+        peak_year: 2018
+        description: "Enterprise data integration and ETL platform"
+        pros:
+          - "Visual development environment"
+          - "Enterprise-grade features"
+          - "Good documentation"
+          - "Multiple deployment options"
+          - "Comprehensive data quality features"
+        cons:
+          - "Expensive licensing"
+          - "Vendor lock-in"
+          - "Limited open source version"
+          - "Complex for simple use cases"
+      
+      - name: "Informatica PowerCenter"
+        status: "active"
+        started: 1993
+        peak_year: 2015
+        description: "Enterprise data integration platform with extensive connectivity"
+        pros:
+          - "Mature and stable platform"
+          - "Extensive connector library"
+          - "Enterprise-grade security"
+          - "Good performance optimization"
+          - "Comprehensive metadata management"
+        cons:
+          - "Very expensive"
+          - "Complex licensing model"
+          - "Vendor lock-in"
+          - "Limited modern data stack integration"
+
+  - name: "Stream Processing"
+    description: "Real-time data processing and streaming analytics platforms"
+    category: "streaming"
+    tools:
+      - name: "Apache Kafka"
+        status: "popular"
+        started: 2011
+        peak_year: 2023
+        description: "Distributed streaming platform for building real-time data pipelines"
+        pros:
+          - "High throughput and scalability"
+          - "Excellent durability and fault tolerance"
+          - "Rich ecosystem"
+          - "Industry standard"
+          - "Great for real-time ingestion"
+        cons:
+          - "Complex operational overhead"
+          - "Steep learning curve"
+          - "Resource intensive"
+          - "Not designed for batch processing"
+      
+      - name: "Apache Flink"
+        status: "popular"
+        started: 2014
+        peak_year: 2022
+        description: "Stream processing framework with exactly-once semantics"
+        pros:
+          - "Exactly-once processing"
+          - "Excellent performance"
+          - "Rich windowing operations"
+          - "Good for complex streaming logic"
+          - "Unified batch and streaming"
+        cons:
+          - "Complex deployment"
+          - "Limited SQL support"
+          - "Resource intensive"
+          - "Steep learning curve"
+      
+      - name: "Apache Pulsar"
+        status: "emerging"
+        started: 2016
+        peak_year: 2023
+        description: "Cloud-native distributed messaging and streaming platform"
+        pros:
+          - "Cloud-native architecture"
+          - "Multi-tenancy support"
+          - "Good performance"
+          - "Flexible messaging models"
+          - "Built-in functions framework"
+        cons:
+          - "Newer platform"
+          - "Smaller community"
+          - "Complex setup"
+          - "Limited ecosystem"
+      
+      - name: "Apache Storm"
+        status: "deprecated"
+        started: 2011
+        peak_year: 2016
+        description: "Distributed real-time computation system"
+        pros:
+          - "Real-time processing"
+          - "Fault tolerance"
+          - "Horizontal scalability"
+        cons:
+          - "No longer actively developed"
+          - "Limited modern features"
+          - "Complex topology management"
+          - "Poor performance compared to modern alternatives"
+
+  - name: "Change Data Capture"
+    description: "Tools for capturing and replicating database changes in real-time"
+    category: "replication"
+    tools:
+      - name: "Debezium"
+        status: "popular"
+        started: 2017
+        peak_year: 2023
+        description: "Distributed platform for change data capture"
+        pros:
+          - "Open source"
+          - "Multiple database support"
+          - "Kafka integration"
+          - "Excellent documentation"
+          - "Active community"
+        cons:
+          - "JVM-based, resource overhead"
+          - "Complex setup for production"
+          - "Limited cloud-native features"
+          - "Not suitable for batch processing"
+      
+      - name: "AWS DMS"
+        status: "active"
+        started: 2015
+        peak_year: 2022
+        description: "Managed database migration and replication service"
+        pros:
+          - "Fully managed service"
+          - "Multiple database support"
+          - "Good monitoring"
+          - "AWS integration"
+          - "Reliable and scalable"
+        cons:
+          - "AWS vendor lock-in"
+          - "Limited customization"
+          - "Cost for large datasets"
+          - "Not suitable for real-time streaming"
+      
+      - name: "Confluent Connect"
+        status: "active"
+        started: 2016
+        peak_year: 2021
+        description: "Kafka Connect ecosystem for data streaming"
+        pros:
+          - "Rich connector ecosystem"
+          - "Kafka-native"
+          - "Good performance"
+          - "Enterprise support available"
+          - "Excellent for streaming ingestion"
+        cons:
+          - "Kafka dependency"
+          - "Complex configuration"
+          - "Limited non-Kafka targets"
+          - "Resource intensive"
+      
+      - name: "Oracle GoldenGate"
+        status: "active"
+        started: 1995
+        peak_year: 2015
+        description: "Real-time data integration and replication platform"
+        pros:
+          - "Mature and stable"
+          - "Excellent Oracle integration"
+          - "High performance"
+          - "Enterprise-grade features"
+          - "Good for legacy systems"
+        cons:
+          - "Very expensive"
+          - "Oracle-centric"
+          - "Complex licensing"
+          - "Limited modern data stack integration"
+
+  - name: "API Integration"
+    description: "Platforms for integrating with external APIs and data sources"
+    category: "integration"
+    tools:
+      - name: "Apache Camel"
+        status: "active"
+        started: 2007
+        peak_year: 2018
+        description: "Integration framework with enterprise integration patterns"
+        pros:
+          - "Rich component library"
+          - "Enterprise integration patterns"
+          - "Multiple language support"
+          - "Mature and stable"
+          - "Good for complex integrations"
+        cons:
+          - "Java-centric"
+          - "Complex for simple use cases"
+          - "Steep learning curve"
+          - "Not designed for big data"
+      
+      - name: "Zapier"
+        status: "popular"
+        started: 2011
+        peak_year: 2022
+        description: "No-code automation platform for connecting apps and services"
+        pros:
+          - "Easy to use"
+          - "Hundreds of integrations"
+          - "No coding required"
+          - "Good for business users"
+          - "Reliable service"
+        cons:
+          - "Limited customization"
+          - "Expensive for high volume"
+          - "Vendor lock-in"
+          - "Not suitable for enterprise data"
+      
+      - name: "n8n"
+        status: "emerging"
+        started: 2019
+        peak_year: 2023
+        description: "Open source workflow automation tool"
+        pros:
+          - "Open source"
+          - "Self-hosted option"
+          - "Good visual editor"
+          - "Active development"
+          - "Free for self-hosting"
+        cons:
+          - "Newer platform"
+          - "Smaller community"
+          - "Limited enterprise features"
+          - "Requires technical expertise"
+      
+      - name: "MuleSoft Anypoint"
+        status: "active"
+        started: 2006
+        peak_year: 2018
+        description: "Enterprise integration platform for APIs and data"
+        pros:
+          - "Enterprise-grade features"
+          - "Good API management"
+          - "Visual development"
+          - "Comprehensive tooling"
+          - "Good for complex integrations"
+        cons:
+          - "Very expensive"
+          - "Salesforce vendor lock-in"
+          - "Complex setup"
+          - "Overkill for simple use cases"
+      
+      - name: "Boomi"
+        status: "active"
+        started: 2000
+        peak_year: 2018
+        description: "Cloud-native integration platform as a service"
+        pros:
+          - "Cloud-native"
+          - "Good for hybrid environments"
+          - "Visual development"
+          - "Good performance"
+          - "Enterprise features"
+        cons:
+          - "Expensive"
+          - "Dell vendor lock-in"
+          - "Limited customization"
+          - "Complex pricing model"

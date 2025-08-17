@@ -1,0 +1,399 @@
+section_name: "Predictions"
+items:
+  - name: "Machine Learning"
+    description: "Platforms and frameworks for building predictive models"
+    category: "ml"
+    tools:
+      - name: "Scikit-learn"
+        status: "popular"
+        started: 2007
+        peak_year: 2020
+        description: "Machine learning library for Python with comprehensive algorithms"
+        pros:
+          - "Excellent documentation"
+          - "Rich algorithm library"
+          - "Easy to use"
+          - "Good performance"
+          - "Active development"
+          - "Wide ecosystem support"
+        cons:
+          - "Not suitable for big data"
+          - "Limited deep learning"
+          - "Single-threaded"
+          - "Memory limitations"
+          - "Limited enterprise features"
+          - "No distributed computing"
+      
+      - name: "TensorFlow"
+        status: "popular"
+        started: 2015
+        peak_year: 2023
+        description: "Open source machine learning framework from Google"
+        pros:
+          - "Excellent deep learning support"
+          - "Good performance"
+          - "Multiple language support"
+          - "Rich ecosystem"
+          - "Google backing"
+          - "Production deployment"
+        cons:
+          - "Complex API"
+          - "Steep learning curve"
+          - "Resource intensive"
+          - "Limited traditional ML"
+          - "Complex setup"
+          - "Not suitable for simple models"
+      
+      - name: "PyTorch"
+        status: "popular"
+        started: 2016
+        peak_year: 2023
+        description: "Deep learning framework with dynamic computational graphs"
+        pros:
+          - "Dynamic graphs"
+          - "Python-first design"
+          - "Good performance"
+          - "Active development"
+          - "Facebook backing"
+          - "Excellent research support"
+        cons:
+          - "Limited production features"
+          - "Smaller ecosystem"
+          - "Steep learning curve"
+          - "Resource intensive"
+          - "Limited traditional ML"
+          - "Complex deployment"
+      
+      - name: "Apache Spark MLlib"
+        status: "active"
+        started: 2014
+        peak_year: 2020
+        description: "Machine learning library for Apache Spark"
+        pros:
+          - "Big data support"
+          - "Distributed computing"
+          - "Good performance"
+          - "Multiple algorithms"
+          - "Scalable"
+          - "Open source"
+        cons:
+          - "Complex setup"
+          - "Limited deep learning"
+          - "Steep learning curve"
+          - "Resource intensive"
+          - "Limited ecosystem"
+          - "Not suitable for small data"
+      
+      - name: "H2O.ai"
+        status: "active"
+        started: 2011
+        peak_year: 2019
+        description: "Open source machine learning platform"
+        pros:
+          - "Open source"
+          - "Good performance"
+          - "Multiple language support"
+          - "AutoML features"
+          - "Good documentation"
+          - "Enterprise support"
+        cons:
+          - "Limited deep learning"
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited ecosystem"
+          - "Not suitable for big data"
+          - "Vendor lock-in concerns"
+
+  - name: "Deep Learning"
+    description: "Specialized frameworks for neural networks and deep learning models"
+    category: "deep_learning"
+    tools:
+      - name: "TensorFlow"
+        status: "popular"
+        started: 2015
+        peak_year: 2023
+        description: "Comprehensive deep learning framework from Google"
+        pros:
+          - "Excellent deep learning support"
+          - "Good performance"
+          - "Multiple language support"
+          - "Rich ecosystem"
+          - "Google backing"
+          - "Production deployment"
+          - "Good visualization tools"
+        cons:
+          - "Complex API"
+          - "Steep learning curve"
+          - "Resource intensive"
+          - "Limited traditional ML"
+          - "Complex setup"
+          - "Not suitable for simple models"
+          - "Frequent API changes"
+      
+      - name: "PyTorch"
+        status: "popular"
+        started: 2016
+        peak_year: 2023
+        description: "Deep learning framework with dynamic computational graphs"
+        pros:
+          - "Dynamic graphs"
+          - "Python-first design"
+          - "Good performance"
+          - "Active development"
+          - "Facebook backing"
+          - "Excellent research support"
+          - "Easy debugging"
+        cons:
+          - "Limited production features"
+          - "Smaller ecosystem"
+          - "Steep learning curve"
+          - "Resource intensive"
+          - "Limited traditional ML"
+          - "Complex deployment"
+          - "Less mature than TensorFlow"
+      
+      - name: "Keras"
+        status: "popular"
+        started: 2015
+        peak_year: 2020
+        description: "High-level neural network API for Python"
+        pros:
+          - "Easy to use"
+          - "Good for beginners"
+          - "Multiple backend support"
+          - "Good documentation"
+          - "Rapid prototyping"
+          - "Clean API"
+        cons:
+          - "Limited customization"
+          - "Performance overhead"
+          - "Not suitable for research"
+          - "Limited advanced features"
+          - "Backend dependency"
+          - "Not suitable for production"
+      
+      - name: "Fast.ai"
+        status: "emerging"
+        started: 2016
+        peak_year: 2022
+        description: "Deep learning library built on PyTorch"
+        pros:
+          - "Easy to use"
+          - "Good for education"
+          - "PyTorch backend"
+          - "Good documentation"
+          - "Active development"
+          - "Free courses"
+        cons:
+          - "Limited customization"
+          - "PyTorch dependency"
+          - "Smaller ecosystem"
+          - "Not suitable for research"
+          - "Limited enterprise features"
+          - "Newer platform"
+      
+      - name: "Caffe"
+        status: "deprecated"
+        started: 2013
+        peak_year: 2017
+        description: "Deep learning framework for computer vision"
+        pros:
+          - "Good for computer vision"
+          - "C++ implementation"
+          - "Good performance"
+          - "Pre-trained models"
+        cons:
+          - "No longer actively developed"
+          - "Limited modern features"
+          - "Complex setup"
+          - "Limited language support"
+          - "Outdated architecture"
+          - "Not suitable for modern use"
+
+  - name: "AutoML"
+    description: "Automated machine learning platforms for model development"
+    category: "automation"
+    tools:
+      - name: "Google AutoML"
+        status: "active"
+        started: 2018
+        peak_year: 2022
+        description: "Google's automated machine learning platform"
+        pros:
+          - "Easy to use"
+          - "Good performance"
+          - "Google integration"
+          - "Good documentation"
+          - "Multiple data types"
+          - "Cloud-native"
+        cons:
+          - "Google vendor lock-in"
+          - "Expensive"
+          - "Limited customization"
+          - "Black box approach"
+          - "Limited control"
+          - "Not suitable for research"
+      
+      - name: "DataRobot"
+        status: "active"
+        started: 2012
+        peak_year: 2021
+        description: "Enterprise automated machine learning platform"
+        pros:
+          - "Enterprise features"
+          - "Good performance"
+          - "Professional support"
+          - "Good documentation"
+          - "Multiple algorithms"
+          - "Good visualization"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Black box approach"
+          - "Limited customization"
+          - "Complex licensing"
+          - "Not suitable for research"
+      
+      - name: "H2O AutoML"
+        status: "active"
+        started: 2017
+        peak_year: 2021
+        description: "Open source automated machine learning"
+        pros:
+          - "Open source"
+          - "Good performance"
+          - "Multiple language support"
+          - "Good documentation"
+          - "Free to use"
+          - "Active development"
+        cons:
+          - "Limited features"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for big data"
+          - "Limited enterprise features"
+          - "Steep learning curve"
+      
+      - name: "Azure AutoML"
+        status: "active"
+        started: 2019
+        peak_year: 2022
+        description: "Microsoft's automated machine learning service"
+        pros:
+          - "Easy to use"
+          - "Good Azure integration"
+          - "Good performance"
+          - "Good documentation"
+          - "Multiple algorithms"
+          - "Cloud-native"
+        cons:
+          - "Azure vendor lock-in"
+          - "Expensive"
+          - "Limited customization"
+          - "Black box approach"
+          - "Limited control"
+          - "Not suitable for research"
+
+  - name: "Time Series Forecasting"
+    description: "Specialized tools for predicting future values in time series data"
+    category: "forecasting"
+    tools:
+      - name: "Prophet"
+        status: "popular"
+        started: 2017
+        peak_year: 2022
+        description: "Facebook's forecasting tool for time series data"
+        pros:
+          - "Easy to use"
+          - "Good for seasonal data"
+          - "Automatic trend detection"
+          - "Python and R support"
+          - "Good documentation"
+          - "Handles missing data"
+        cons:
+          - "Limited customization"
+          - "Not suitable for all time series"
+          - "Facebook dependency"
+          - "Limited enterprise features"
+          - "Not suitable for big data"
+          - "Limited advanced features"
+      
+      - name: "ARIMA (statsmodels)"
+        status: "active"
+        started: 2006
+        peak_year: 2015
+        description: "Autoregressive integrated moving average models"
+        pros:
+          - "Classical time series method"
+          - "Good for linear trends"
+          - "Python integration"
+          - "Open source"
+          - "Well documented"
+          - "Good for research"
+        cons:
+          - "Complex parameter tuning"
+          - "Limited for non-linear trends"
+          - "Not suitable for big data"
+          - "Steep learning curve"
+          - "Limited automation"
+          - "Not suitable for production"
+      
+      - name: "LSTM (Keras/TensorFlow)"
+        status: "popular"
+        started: 2015
+        peak_year: 2020
+        description: "Long short-term memory networks for time series"
+        pros:
+          - "Good for non-linear trends"
+          - "Handles long sequences"
+          - "Multiple implementations"
+          - "Good performance"
+          - "Flexible architecture"
+          - "Good for complex patterns"
+        cons:
+          - "Complex setup"
+          - "Resource intensive"
+          - "Requires large datasets"
+          - "Steep learning curve"
+          - "Limited interpretability"
+          - "Not suitable for simple patterns"
+      
+      - name: "R (forecast package)"
+        status: "popular"
+        started: 2003
+        peak_year: 2015
+        description: "Comprehensive forecasting functions for time series analysis"
+        pros:
+          - "Comprehensive methods"
+          - "Excellent documentation"
+          - "Academic standard"
+          - "Rich functionality"
+          - "Good for research"
+          - "Multiple algorithms"
+        cons:
+          - "R language dependency"
+          - "Memory limitations"
+          - "Not suitable for big data"
+          - "Steep learning curve"
+          - "Limited automation"
+          - "Not suitable for production"
+      
+      - name: "Amazon Forecast"
+        status: "emerging"
+        started: 2018
+        peak_year: 2022
+        description: "AWS managed time series forecasting service"
+        pros:
+          - "Fully managed"
+          - "Good performance"
+          - "AWS integration"
+          - "Easy setup"
+          - "Good for production"
+          - "Multiple algorithms"
+        cons:
+          - "AWS vendor lock-in"
+          - "Expensive"
+          - "Limited customization"
+          - "Black box approach"
+          - "Limited control"
+          - "Not suitable for research"

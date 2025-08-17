@@ -1,0 +1,417 @@
+section_name: "Dashboards"
+items:
+  - name: "Business Intelligence Dashboards"
+    description: "Platforms for creating interactive business intelligence dashboards"
+    category: "bi"
+    tools:
+      - name: "Tableau"
+        status: "popular"
+        started: 2003
+        peak_year: 2020
+        description: "Data visualization and business intelligence platform"
+        pros:
+          - "Excellent visualization capabilities"
+          - "Intuitive user interface"
+          - "Multiple data source support"
+          - "Good community"
+          - "Rich feature set"
+          - "Professional support"
+        cons:
+          - "Salesforce vendor lock-in"
+          - "Expensive licensing"
+          - "Limited automation"
+          - "Not suitable for big data"
+          - "Complex for simple use cases"
+          - "Resource intensive"
+      
+      - name: "Power BI"
+        status: "popular"
+        started: 2013
+        peak_year: 2022
+        description: "Microsoft's business analytics service"
+        pros:
+          - "Good Microsoft integration"
+          - "Reasonable pricing"
+          - "Good user interface"
+          - "Excel integration"
+          - "Cloud and on-premise options"
+          - "Good for small teams"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited advanced features"
+          - "Not suitable for big data"
+          - "Limited customization"
+          - "Basic visualization options"
+          - "Limited enterprise features"
+      
+      - name: "QlikView/Qlik Sense"
+        status: "active"
+        started: 1993
+        peak_year: 2015
+        description: "Business intelligence and data visualization platform"
+        pros:
+          - "Good in-memory processing"
+          - "Rich visualization options"
+          - "Good performance"
+          - "Multiple deployment options"
+          - "Good for complex analytics"
+          - "Enterprise features"
+        cons:
+          - "Expensive licensing"
+          - "Vendor lock-in"
+          - "Complex setup"
+          - "Limited modern features"
+          - "Steep learning curve"
+          - "Outdated architecture"
+      
+      - name: "Looker"
+        status: "active"
+        started: 2012
+        peak_year: 2020
+        description: "Modern business intelligence platform with data modeling"
+        pros:
+          - "Modern architecture"
+          - "Good data modeling"
+          - "SQL-based approach"
+          - "Good integration options"
+          - "Cloud-native"
+          - "Good for data teams"
+        cons:
+          - "Google vendor lock-in"
+          - "Expensive"
+          - "Limited visualization options"
+          - "Complex for simple use cases"
+          - "SQL knowledge required"
+          - "Limited customization"
+      
+      - name: "MicroStrategy"
+        status: "active"
+        started: 1989
+        peak_year: 2005
+        description: "Enterprise business intelligence platform"
+        pros:
+          - "Enterprise features"
+          - "Good performance"
+          - "Multiple deployment options"
+          - "Professional support"
+          - "Mature platform"
+          - "Good for large organizations"
+        cons:
+          - "Very expensive"
+          - "Vendor lock-in"
+          - "Outdated interface"
+          - "Complex setup"
+          - "Limited modern features"
+          - "Steep learning curve"
+
+  - name: "Real-time Dashboards"
+    description: "Platforms for monitoring and displaying real-time data and metrics"
+    category: "realtime"
+    tools:
+      - name: "Grafana"
+        status: "popular"
+        started: 2014
+        peak_year: 2023
+        description: "Open source analytics and monitoring solution"
+        pros:
+          - "Open source"
+          - "Excellent for time series"
+          - "Multiple data sources"
+          - "Good visualization"
+          - "Active community"
+          - "Good for monitoring"
+        cons:
+          - "Limited business features"
+          - "Complex setup"
+          - "Not suitable for business users"
+          - "Limited enterprise features"
+          - "Steep learning curve"
+          - "Not suitable for big data"
+      
+      - name: "Kibana"
+        status: "popular"
+        started: 2013
+        peak_year: 2020
+        description: "Data visualization and exploration platform for Elasticsearch"
+        pros:
+          - "Excellent Elasticsearch integration"
+          - "Good search capabilities"
+          - "Multiple visualization types"
+          - "Good for logs"
+          - "Open source"
+          - "Good performance"
+        cons:
+          - "Elasticsearch dependency"
+          - "Limited data source support"
+          - "Complex setup"
+          - "Not suitable for business users"
+          - "Limited enterprise features"
+          - "Steep learning curve"
+      
+      - name: "Datadog"
+        status: "popular"
+        started: 2010
+        peak_year: 2022
+        description: "Monitoring and analytics platform for cloud applications"
+        pros:
+          - "Excellent monitoring"
+          - "Good visualization"
+          - "Multiple integrations"
+          - "Good performance"
+          - "Cloud-native"
+          - "Good for DevOps"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Limited customization"
+          - "Complex pricing"
+          - "Not suitable for business users"
+          - "Limited data source support"
+      
+      - name: "New Relic"
+        status: "active"
+        started: 2008
+        peak_year: 2018
+        description: "Application performance monitoring platform"
+        pros:
+          - "Good APM features"
+          - "Good visualization"
+          - "Multiple integrations"
+          - "Good performance"
+          - "Cloud-native"
+          - "Good for developers"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Limited customization"
+          - "Complex setup"
+          - "Not suitable for business users"
+          - "Limited data source support"
+      
+      - name: "Splunk"
+        status: "active"
+        started: 2003
+        peak_year: 2015
+        description: "Platform for searching, monitoring, and analyzing machine data"
+        pros:
+          - "Excellent search capabilities"
+          - "Good visualization"
+          - "Multiple data sources"
+          - "Good performance"
+          - "Enterprise features"
+          - "Good for logs"
+        cons:
+          - "Very expensive"
+          - "Vendor lock-in"
+          - "Complex setup"
+          - "Not suitable for business users"
+          - "Limited customization"
+          - "Steep learning curve"
+
+  - name: "Custom Dashboard Frameworks"
+    description: "Development frameworks for building custom dashboard applications"
+    category: "custom"
+    tools:
+      - name: "D3.js"
+        status: "popular"
+        started: 2011
+        peak_year: 2018
+        description: "JavaScript library for data visualization"
+        pros:
+          - "Extremely flexible"
+          - "Excellent performance"
+          - "Multiple visualization types"
+          - "Active community"
+          - "Good documentation"
+          - "No vendor lock-in"
+        cons:
+          - "Steep learning curve"
+          - "Complex for simple charts"
+          - "Requires JavaScript expertise"
+          - "Limited built-in features"
+          - "Not suitable for business users"
+          - "Time-consuming development"
+      
+      - name: "Chart.js"
+        status: "popular"
+        started: 2013
+        peak_year: 2020
+        description: "Simple HTML5 charts for designers and developers"
+        pros:
+          - "Easy to use"
+          - "Good performance"
+          - "Multiple chart types"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Limited customization"
+          - "Basic features only"
+          - "Not suitable for complex dashboards"
+          - "Limited interactivity"
+          - "Not suitable for business users"
+          - "Limited enterprise features"
+      
+      - name: "Plotly"
+        status: "active"
+        started: 2012
+        peak_year: 2020
+        description: "Interactive plotting library for Python, R, and JavaScript"
+        pros:
+          - "Multiple language support"
+          - "Interactive charts"
+          - "Good performance"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Limited customization"
+          - "Complex for simple charts"
+          - "Not suitable for business users"
+          - "Limited enterprise features"
+          - "Steep learning curve"
+          - "Not suitable for big data"
+      
+      - name: "Apache Superset"
+        status: "emerging"
+        started: 2017
+        peak_year: 2023
+        description: "Open source business intelligence platform"
+        pros:
+          - "Open source"
+          - "Good visualization"
+          - "Multiple data sources"
+          - "Good performance"
+          - "Active development"
+          - "No vendor lock-in"
+        cons:
+          - "Newer platform"
+          - "Limited features"
+          - "Complex setup"
+          - "Limited enterprise features"
+          - "Steep learning curve"
+          - "Not suitable for business users"
+      
+      - name: "Metabase"
+        status: "active"
+        started: 2015
+        peak_year: 2020
+        description: "Open source business intelligence platform"
+        pros:
+          - "Open source"
+          - "Easy to use"
+          - "Good visualization"
+          - "Multiple data sources"
+          - "Good for small teams"
+          - "No vendor lock-in"
+        cons:
+          - "Limited features"
+          - "Not suitable for big data"
+          - "Limited enterprise features"
+          - "Limited customization"
+          - "Not suitable for complex dashboards"
+          - "Limited performance"
+
+  - name: "Embedded Dashboards"
+    description: "Solutions for embedding dashboards into applications and websites"
+    category: "embedded"
+    tools:
+      - name: "Tableau Embedded"
+        status: "active"
+        started: 2015
+        peak_year: 2022
+        description: "Embedded analytics from Tableau"
+        pros:
+          - "Excellent visualization"
+          - "Good integration"
+          - "Professional support"
+          - "Good performance"
+          - "Enterprise features"
+          - "Good documentation"
+        cons:
+          - "Tableau vendor lock-in"
+          - "Expensive"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for simple use cases"
+          - "Resource intensive"
+      
+      - name: "Power BI Embedded"
+        status: "active"
+        started: 2016
+        peak_year: 2022
+        description: "Microsoft's embedded analytics solution"
+        pros:
+          - "Good Microsoft integration"
+          - "Reasonable pricing"
+          - "Good performance"
+          - "Good documentation"
+          - "Cloud-native"
+          - "Good for Microsoft stack"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited customization"
+          - "Limited features"
+          - "Not suitable for complex dashboards"
+          - "Limited enterprise features"
+          - "Complex licensing"
+      
+      - name: "Looker Embedded"
+        status: "active"
+        started: 2017
+        peak_year: 2021
+        description: "Embedded analytics from Looker"
+        pros:
+          - "Modern architecture"
+          - "Good integration"
+          - "Good performance"
+          - "Good documentation"
+          - "Cloud-native"
+          - "Good for data teams"
+        cons:
+          - "Google vendor lock-in"
+          - "Expensive"
+          - "Limited customization"
+          - "Complex setup"
+          - "Limited features"
+          - "Not suitable for simple use cases"
+      
+      - name: "Chart.js Embedded"
+        status: "active"
+        started: 2013
+        peak_year: 2020
+        description: "Embedded charts using Chart.js"
+        pros:
+          - "Easy to use"
+          - "Good performance"
+          - "No vendor lock-in"
+          - "Good documentation"
+          - "Active community"
+          - "Free to use"
+        cons:
+          - "Limited features"
+          - "Basic charts only"
+          - "Not suitable for complex dashboards"
+          - "Limited customization"
+          - "Not suitable for business users"
+          - "Limited enterprise features"
+      
+      - name: "D3.js Embedded"
+        status: "active"
+        started: 2011
+        peak_year: 2018
+        description: "Embedded visualizations using D3.js"
+        pros:
+          - "Extremely flexible"
+          - "Excellent performance"
+          - "No vendor lock-in"
+          - "Multiple visualization types"
+          - "Active community"
+          - "Free to use"
+        cons:
+          - "Steep learning curve"
+          - "Complex development"
+          - "Not suitable for business users"
+          - "Time-consuming"
+          - "Limited built-in features"
+          - "Requires expertise"

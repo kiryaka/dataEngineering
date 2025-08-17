@@ -1,0 +1,275 @@
+section_name: "Metadata Management"
+items:
+  - name: "Data Catalogs"
+    description: "Centralized platforms for discovering, organizing, and governing data assets"
+    category: "governance"
+    tools:
+      - name: "Apache Atlas"
+        status: "active"
+        started: 2015
+        peak_year: 2020
+        description: "Metadata management and governance platform for Hadoop ecosystem"
+        pros:
+          - "Open source"
+          - "Good lineage tracking"
+          - "Hadoop integration"
+          - "REST API"
+          - "Extensible architecture"
+        cons:
+          - "Hadoop-centric"
+          - "Complex setup"
+          - "Limited modern data stack support"
+          - "Steep learning curve"
+      
+      - name: "DataHub"
+        status: "emerging"
+        started: 2019
+        peak_year: 2023
+        description: "LinkedIn's metadata platform for data discovery and governance"
+        pros:
+          - "Modern architecture"
+          - "Good search capabilities"
+          - "Active development"
+          - "Good documentation"
+          - "LinkedIn backing"
+        cons:
+          - "Newer platform"
+          - "Limited enterprise features"
+          - "Smaller community"
+          - "Complex deployment"
+      
+      - name: "Collibra"
+        status: "active"
+        started: 2008
+        peak_year: 2019
+        description: "Enterprise data governance and catalog platform"
+        pros:
+          - "Enterprise features"
+          - "Good workflow management"
+          - "Compliance features"
+          - "Professional support"
+          - "Mature platform"
+        cons:
+          - "Very expensive"
+          - "Complex setup"
+          - "Vendor lock-in"
+          - "Limited modern integration"
+      
+      - name: "Alation"
+        status: "active"
+        started: 2012
+        peak_year: 2021
+        description: "Data intelligence platform with active data governance"
+        pros:
+          - "Active data governance"
+          - "Good search capabilities"
+          - "Collaborative features"
+          - "Good integration"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Complex setup"
+          - "Limited open source option"
+
+  - name: "Data Lineage"
+    description: "Tools for tracking data flow and transformations across systems"
+    category: "tracking"
+    tools:
+      - name: "Apache Atlas"
+        status: "active"
+        started: 2015
+        peak_year: 2020
+        description: "Metadata management with lineage tracking capabilities"
+        pros:
+          - "Open source"
+          - "Good lineage tracking"
+          - "Hadoop integration"
+          - "REST API"
+        cons:
+          - "Hadoop-centric"
+          - "Complex setup"
+          - "Limited modern data stack support"
+      
+      - name: "DataLineage.io"
+        status: "emerging"
+        started: 2020
+        peak_year: 2023
+        description: "Cloud-native data lineage platform"
+        pros:
+          - "Cloud-native"
+          - "Good visualization"
+          - "Modern architecture"
+          - "Easy setup"
+        cons:
+          - "Newer platform"
+          - "Limited features"
+          - "Smaller community"
+          - "Unproven long-term"
+      
+      - name: "Manta"
+        status: "active"
+        started: 2015
+        peak_year: 2021
+        description: "Data lineage platform for data operations"
+        pros:
+          - "Good lineage tracking"
+          - "Visual interface"
+          - "Multiple data source support"
+          - "Good documentation"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Limited ecosystem"
+          - "Complex setup"
+      
+      - name: "Octopai"
+        status: "active"
+        started: 2014
+        peak_year: 2020
+        description: "Automated data lineage and metadata management"
+        pros:
+          - "Automated lineage"
+          - "Good BI integration"
+          - "Visual interface"
+          - "Good support"
+        cons:
+          - "Expensive"
+          - "Limited data source support"
+          - "Vendor lock-in"
+          - "Not suitable for big data"
+
+  - name: "Data Dictionaries"
+    description: "Systems for defining and managing data definitions and business glossaries"
+    category: "definitions"
+    tools:
+      - name: "Collibra Data Dictionary"
+        status: "active"
+        started: 2008
+        peak_year: 2019
+        description: "Enterprise data dictionary and business glossary"
+        pros:
+          - "Enterprise features"
+          - "Good workflow management"
+          - "Compliance support"
+          - "Professional support"
+        cons:
+          - "Very expensive"
+          - "Complex setup"
+          - "Vendor lock-in"
+          - "Limited modern integration"
+      
+      - name: "IBM InfoSphere Business Glossary"
+        status: "active"
+        started: 2005
+        peak_year: 2015
+        description: "Enterprise business glossary and data governance"
+        pros:
+          - "Mature platform"
+          - "Enterprise features"
+          - "Good integration"
+          - "Professional support"
+        cons:
+          - "IBM vendor lock-in"
+          - "Expensive"
+          - "Outdated architecture"
+          - "Limited modern features"
+      
+      - name: "Dataedo"
+        status: "active"
+        started: 2012
+        peak_year: 2020
+        description: "Data documentation and data dictionary platform"
+        pros:
+          - "Good documentation features"
+          - "Multiple database support"
+          - "Visual interface"
+          - "Reasonable pricing"
+        cons:
+          - "Limited enterprise features"
+          - "Smaller company"
+          - "Limited integration"
+          - "Not suitable for big data"
+      
+      - name: "SAP Data Dictionary"
+        status: "active"
+        started: 1992
+        peak_year: 2005
+        description: "Data dictionary for SAP systems"
+        pros:
+          - "SAP integration"
+          - "Mature platform"
+          - "Good performance"
+          - "Enterprise support"
+        cons:
+          - "SAP vendor lock-in"
+          - "Outdated architecture"
+          - "Limited modern features"
+          - "Not suitable for non-SAP systems"
+
+  - name: "Schema Management"
+    description: "Tools for managing and evolving data schemas across systems"
+    category: "schemas"
+    tools:
+      - name: "Apache Avro"
+        status: "popular"
+        started: 2009
+        peak_year: 2018
+        description: "Data serialization system with schema evolution"
+        pros:
+          - "Schema evolution support"
+          - "Good compression"
+          - "Multiple language support"
+          - "Open source"
+        cons:
+          - "Limited tooling"
+          - "Complex for simple use cases"
+          - "Not suitable for all data types"
+          - "Limited ecosystem"
+      
+      - name: "Apache Schema Registry"
+        status: "active"
+        started: 2015
+        peak_year: 2021
+        description: "Schema registry for Kafka ecosystem"
+        pros:
+          - "Kafka integration"
+          - "Schema validation"
+          - "Version management"
+          - "Good performance"
+        cons:
+          - "Kafka dependency"
+          - "Limited ecosystem"
+          - "Complex setup"
+          - "Not suitable for non-Kafka systems"
+      
+      - name: "Confluent Schema Registry"
+        status: "active"
+        started: 2016
+        peak_year: 2021
+        description: "Enterprise schema registry for Kafka"
+        pros:
+          - "Enterprise features"
+          - "Good Kafka integration"
+          - "Professional support"
+          - "Good performance"
+        cons:
+          - "Confluent vendor lock-in"
+          - "Expensive"
+          - "Kafka dependency"
+          - "Limited ecosystem"
+      
+      - name: "AWS Glue Schema Registry"
+        status: "active"
+        started: 2019
+        peak_year: 2022
+        description: "Managed schema registry for AWS services"
+        pros:
+          - "Fully managed"
+          - "AWS integration"
+          - "Good performance"
+          - "Easy setup"
+        cons:
+          - "AWS vendor lock-in"
+          - "Limited customization"
+          - "Not suitable for on-premise"
+          - "Limited ecosystem support"

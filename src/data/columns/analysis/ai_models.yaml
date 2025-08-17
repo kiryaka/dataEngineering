@@ -1,0 +1,377 @@
+section_name: "AI Models"
+items:
+  - name: "Large Language Models"
+    description: "Advanced AI models for natural language processing and generation"
+    category: "nlp"
+    tools:
+      - name: "GPT-4 (OpenAI)"
+        status: "popular"
+        started: 2023
+        peak_year: 2023
+        description: "Advanced language model with multimodal capabilities"
+        pros:
+          - "State-of-the-art performance"
+          - "Multimodal capabilities"
+          - "Excellent reasoning"
+          - "Good API"
+          - "Wide adoption"
+          - "Continuous improvements"
+        cons:
+          - "Very expensive"
+          - "OpenAI vendor lock-in"
+          - "Limited customization"
+          - "Privacy concerns"
+          - "API rate limits"
+          - "Not open source"
+      
+      - name: "Claude (Anthropic)"
+        status: "popular"
+        started: 2023
+        peak_year: 2023
+        description: "AI assistant focused on safety and helpfulness"
+        pros:
+          - "Excellent safety features"
+          - "Good reasoning"
+          - "Helpful responses"
+          - "Good API"
+          - "Privacy focused"
+          - "Constitutional AI"
+        cons:
+          - "Anthropic vendor lock-in"
+          - "Expensive"
+          - "Limited customization"
+          - "Smaller ecosystem"
+          - "Not open source"
+          - "Limited multimodal"
+      
+      - name: "LLaMA (Meta)"
+        status: "active"
+        started: 2023
+        peak_year: 2023
+        description: "Open source large language model from Meta"
+        pros:
+          - "Open source"
+          - "Good performance"
+          - "Multiple sizes"
+          - "Active development"
+          - "Community support"
+          - "Customizable"
+        cons:
+          - "Resource intensive"
+          - "Complex deployment"
+          - "Limited API"
+          - "Requires expertise"
+          - "Not production ready"
+          - "Limited support"
+      
+      - name: "Gemini (Google)"
+        status: "emerging"
+        started: 2023
+        peak_year: 2023
+        description: "Google's multimodal AI model"
+        pros:
+          - "Multimodal capabilities"
+          - "Google integration"
+          - "Good performance"
+          - "Multiple sizes"
+          - "Good API"
+          - "Cloud-native"
+        cons:
+          - "Google vendor lock-in"
+          - "Limited availability"
+          - "Expensive"
+          - "Not open source"
+          - "Limited customization"
+          - "Newer platform"
+      
+      - name: "BERT (Google)"
+        status: "active"
+        started: 2018
+        peak_year: 2020
+        description: "Bidirectional transformer for language understanding"
+        pros:
+          - "Excellent for NLP tasks"
+          - "Pre-trained models"
+          - "Good documentation"
+          - "Wide adoption"
+          - "Multiple implementations"
+          - "Good performance"
+        cons:
+          - "Not generative"
+          - "Limited context"
+          - "Resource intensive"
+          - "Complex fine-tuning"
+          - "Not suitable for chat"
+          - "Outdated architecture"
+
+  - name: "Computer Vision"
+    description: "AI models for image and video analysis and understanding"
+    category: "vision"
+    tools:
+      - name: "ResNet"
+        status: "popular"
+        started: 2015
+        peak_year: 2018
+        description: "Deep residual learning for image recognition"
+        pros:
+          - "Excellent performance"
+          - "Good architecture"
+          - "Wide adoption"
+          - "Multiple implementations"
+          - "Good documentation"
+          - "Proven track record"
+        cons:
+          - "Outdated architecture"
+          - "Resource intensive"
+          - "Limited modern features"
+          - "Not suitable for real-time"
+          - "Complex deployment"
+          - "Limited customization"
+      
+      - name: "YOLO"
+        status: "popular"
+        started: 2015
+        peak_year: 2022
+        description: "Real-time object detection system"
+        pros:
+          - "Real-time performance"
+          - "Good accuracy"
+          - "Multiple versions"
+          - "Wide adoption"
+          - "Good documentation"
+          - "Active development"
+        cons:
+          - "Limited accuracy vs. slower models"
+          - "Resource intensive"
+          - "Complex deployment"
+          - "Limited customization"
+          - "Not suitable for all tasks"
+          - "Steep learning curve"
+      
+      - name: "Vision Transformer (ViT)"
+        status: "emerging"
+        started: 2020
+        peak_year: 2023
+        description: "Transformer architecture for computer vision"
+        pros:
+          - "Modern architecture"
+          - "Excellent performance"
+          - "Good scalability"
+          - "Multiple implementations"
+          - "Active development"
+          - "Good for large datasets"
+        cons:
+          - "Resource intensive"
+          - "Complex architecture"
+          - "Limited interpretability"
+          - "Steep learning curve"
+          - "Not suitable for small datasets"
+          - "Limited deployment options"
+      
+      - name: "EfficientNet"
+        status: "active"
+        started: 2019
+        peak_year: 2021
+        description: "Compound scaling for efficient neural networks"
+        pros:
+          - "Efficient architecture"
+          - "Good performance"
+          - "Multiple sizes"
+          - "Good documentation"
+          - "Wide adoption"
+          - "Resource efficient"
+        cons:
+          - "Limited customization"
+          - "Complex architecture"
+          - "Not suitable for all tasks"
+          - "Limited deployment options"
+          - "Steep learning curve"
+          - "Limited ecosystem"
+
+  - name: "Reinforcement Learning"
+    description: "AI models that learn through interaction and feedback"
+    category: "rl"
+    tools:
+      - name: "OpenAI Gym"
+        status: "popular"
+        started: 2016
+        peak_year: 2020
+        description: "Toolkit for developing reinforcement learning algorithms"
+        pros:
+          - "Excellent environments"
+          - "Good documentation"
+          - "Wide adoption"
+          - "Multiple algorithms"
+          - "Active community"
+          - "Easy to use"
+        cons:
+          - "Limited modern environments"
+          - "Not actively developed"
+          - "Limited customization"
+          - "Not suitable for production"
+          - "Limited support"
+          - "Outdated architecture"
+      
+      - name: "Stable Baselines3"
+        status: "active"
+        started: 2019
+        peak_year: 2022
+        description: "Reliable reinforcement learning implementations"
+        pros:
+          - "Reliable implementations"
+          - "Good documentation"
+          - "Multiple algorithms"
+          - "Active development"
+          - "Good performance"
+          - "Easy to use"
+        cons:
+          - "Limited algorithms"
+          - "Not suitable for production"
+          - "Limited customization"
+          - "Steep learning curve"
+          - "Limited support"
+          - "Not enterprise-ready"
+      
+      - name: "RLlib"
+        status: "active"
+        started: 2017
+        peak_year: 2021
+        description: "Scalable reinforcement learning library"
+        pros:
+          - "Scalable architecture"
+          - "Multiple algorithms"
+          - "Good performance"
+          - "Ray integration"
+          - "Good documentation"
+          - "Active development"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited customization"
+          - "Not suitable for beginners"
+          - "Limited support"
+          - "Not enterprise-ready"
+      
+      - name: "Unity ML-Agents"
+        status: "active"
+        started: 2017
+        peak_year: 2021
+        description: "Reinforcement learning toolkit for Unity games"
+        pros:
+          - "Unity integration"
+          - "Good environments"
+          - "Visual interface"
+          - "Good documentation"
+          - "Active development"
+          - "Good for games"
+        cons:
+          - "Unity dependency"
+          - "Limited algorithms"
+          - "Not suitable for production"
+          - "Limited customization"
+          - "Steep learning curve"
+          - "Not enterprise-ready"
+
+  - name: "Generative AI"
+    description: "AI models for creating new content including text, images, and audio"
+    category: "generative"
+    tools:
+      - name: "DALL-E (OpenAI)"
+        status: "popular"
+        started: 2021
+        peak_year: 2023
+        description: "AI system for generating images from text descriptions"
+        pros:
+          - "Excellent image quality"
+          - "Good text understanding"
+          - "Easy to use"
+          - "Good API"
+          - "Wide adoption"
+          - "Continuous improvements"
+        cons:
+          - "OpenAI vendor lock-in"
+          - "Very expensive"
+          - "Limited customization"
+          - "Privacy concerns"
+          - "API rate limits"
+          - "Not open source"
+      
+      - name: "Midjourney"
+        status: "popular"
+        started: 2021
+        peak_year: 2023
+        description: "AI art generation platform"
+        pros:
+          - "Excellent artistic quality"
+          - "Good user interface"
+          - "Active community"
+          - "Good documentation"
+          - "Continuous improvements"
+          - "Good for artists"
+        cons:
+          - "Discord dependency"
+          - "Limited API"
+          - "Expensive"
+          - "Limited customization"
+          - "Not suitable for production"
+          - "Vendor lock-in"
+      
+      - name: "Stable Diffusion"
+        status: "popular"
+        started: 2022
+        peak_year: 2023
+        description: "Open source image generation model"
+        pros:
+          - "Open source"
+          - "Good image quality"
+          - "Customizable"
+          - "Multiple implementations"
+          - "Active development"
+          - "Community support"
+        cons:
+          - "Resource intensive"
+          - "Complex deployment"
+          - "Limited support"
+          - "Not suitable for production"
+          - "Steep learning curve"
+          - "Limited API"
+      
+      - name: "ChatGPT (OpenAI)"
+        status: "popular"
+        started: 2022
+        peak_year: 2023
+        description: "AI chatbot for conversational interactions"
+        pros:
+          - "Excellent conversational ability"
+          - "Good API"
+          - "Wide adoption"
+          - "Continuous improvements"
+          - "Good documentation"
+          - "Multiple integrations"
+        cons:
+          - "OpenAI vendor lock-in"
+          - "Expensive"
+          - "Limited customization"
+          - "Privacy concerns"
+          - "API rate limits"
+          - "Not open source"
+      
+      - name: "GitHub Copilot"
+        status: "popular"
+        started: 2021
+        peak_year: 2023
+        description: "AI-powered code completion tool"
+        pros:
+          - "Excellent code completion"
+          - "Good IDE integration"
+          - "Multiple languages"
+          - "Good documentation"
+          - "Active development"
+          - "Productivity boost"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Expensive"
+          - "Limited customization"
+          - "Privacy concerns"
+          - "Not suitable for all code"
+          - "Limited offline use"

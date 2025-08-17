@@ -1,0 +1,241 @@
+section_name: "Sources"
+items:
+  - name: "Raw Files"
+    description: "File-based data sources and formats"
+    category: "data"
+    tools:
+      - name: "CSV"
+        status: "popular"
+        started: 1990
+        peak_year: 2010
+        description: "Comma-separated values format for tabular data"
+        pros:
+          - "Universal compatibility across all platforms"
+          - "Human readable and editable"
+          - "Lightweight and simple structure"
+        cons:
+          - "No schema enforcement"
+          - "Limited data types (everything is text)"
+          - "No compression or optimization"
+      
+      - name: "JSON"
+        status: "popular"
+        started: 2001
+        peak_year: 2015
+        description: "JavaScript Object Notation for structured data"
+        pros:
+          - "Rich data structure support (nested objects, arrays)"
+          - "Native web technology integration"
+          - "Human readable format"
+        cons:
+          - "Verbose compared to binary formats"
+          - "No schema validation by default"
+          - "Limited numeric precision"
+      
+      - name: "XML"
+        status: "deprecated"
+        started: 1998
+        peak_year: 2005
+        description: "Extensible Markup Language for structured documents"
+        pros:
+          - "Rich metadata and schema support"
+          - "Industry standard for enterprise systems"
+          - "Strong validation capabilities"
+        cons:
+          - "Very verbose and heavy"
+          - "Complex parsing requirements"
+          - "Largely replaced by JSON in modern systems"
+      
+      - name: "Excel (.xlsx)"
+        status: "active"
+        started: 2007
+        peak_year: 2018
+        description: "Microsoft Excel spreadsheet format"
+        pros:
+          - "Widely used in business environments"
+          - "Rich formatting and multiple sheets"
+          - "Good integration with Office ecosystem"
+        cons:
+          - "Proprietary format"
+          - "Limited to 1M+ rows"
+          - "Complex parsing for automation"
+  
+  - name: "Big Data (Parquet, ORC)"
+    description: "Optimized columnar storage formats for analytics"
+    category: "data"
+    tools:
+      - name: "Apache Parquet"
+        status: "popular"
+        started: 2013
+        peak_year: 2020
+        description: "Columnar storage format optimized for analytics workloads"
+        pros:
+          - "Excellent compression ratios"
+          - "Column-oriented for analytical queries"
+          - "Schema evolution support"
+        cons:
+          - "Not suitable for row-based operations"
+          - "Requires specialized tools to read"
+          - "Limited ecosystem compared to traditional formats"
+      
+      - name: "Apache ORC"
+        status: "active"
+        started: 2013
+        peak_year: 2018
+        description: "Optimized Row Columnar format for Hive"
+        pros:
+          - "Excellent compression and performance"
+          - "Built-in indexing and statistics"
+          - "ACID transaction support"
+        cons:
+          - "Primarily designed for Hive ecosystem"
+          - "Less flexible than Parquet"
+          - "Limited tooling outside Hadoop"
+      
+      - name: "Avro"
+        status: "active"
+        started: 2009
+        peak_year: 2016
+        description: "Schema-based serialization format"
+        pros:
+          - "Schema evolution support"
+          - "Compact binary format"
+          - "Good for streaming applications"
+        cons:
+          - "Schema must be available for reading"
+          - "Less efficient than columnar formats"
+          - "Limited analytical query optimization"
+      
+      - name: "Arrow"
+        status: "emerging"
+        started: 2016
+        peak_year: 2023
+        description: "Columnar memory format for analytics"
+        pros:
+          - "Zero-copy reads for performance"
+          - "Language-agnostic specification"
+          - "Excellent for in-memory analytics"
+        cons:
+          - "Relatively new technology"
+          - "Limited persistence options"
+          - "Smaller ecosystem than established formats"
+  
+  - name: "OLAP Systems"
+    description: "Online analytical processing databases"
+    category: "data"
+    tools:
+      - name: "PostgreSQL"
+        status: "popular"
+        started: 1996
+        peak_year: 2020
+        description: "Advanced open-source relational database"
+        pros:
+          - "Full ACID compliance"
+          - "Rich feature set and extensions"
+          - "Excellent community support"
+        cons:
+          - "Not optimized for analytical workloads"
+          - "Limited parallel processing"
+          - "Scaling challenges for very large datasets"
+      
+      - name: "MySQL"
+        status: "popular"
+        started: 1995
+        peak_year: 2015
+        description: "Widely used open-source relational database"
+        pros:
+          - "Simple to set up and use"
+          - "Excellent performance for read-heavy workloads"
+          - "Large ecosystem and community"
+        cons:
+          - "Limited ACID compliance"
+          - "Poor performance for complex joins"
+          - "Scaling limitations"
+      
+      - name: "Oracle"
+        status: "active"
+        started: 1979
+        peak_year: 2010
+        description: "Enterprise-grade relational database system"
+        pros:
+          - "Enterprise features and support"
+          - "Excellent performance and scalability"
+          - "Comprehensive tooling ecosystem"
+        cons:
+          - "Very expensive licensing"
+          - "Complex administration requirements"
+          - "Vendor lock-in concerns"
+      
+      - name: "SQL Server"
+        status: "active"
+        started: 1989
+        peak_year: 2015
+        description: "Microsoft's enterprise database platform"
+        pros:
+          - "Excellent Windows integration"
+          - "Good performance and scalability"
+          - "Rich BI and analytics features"
+        cons:
+          - "Windows-centric platform"
+          - "Expensive licensing"
+          - "Limited open-source community"
+  
+  - name: "APIs & Streams"
+    description: "Real-time data sources and streaming platforms"
+    category: "data"
+    tools:
+      - name: "Apache Kafka"
+        status: "popular"
+        started: 2011
+        peak_year: 2020
+        description: "Distributed streaming platform for real-time data"
+        pros:
+          - "High throughput and low latency"
+          - "Excellent scalability and fault tolerance"
+          - "Rich ecosystem of connectors"
+        cons:
+          - "Complex operational requirements"
+          - "Steep learning curve"
+          - "Resource intensive for small deployments"
+      
+      - name: "Apache Pulsar"
+        status: "emerging"
+        started: 2016
+        peak_year: 2023
+        description: "Cloud-native messaging and streaming platform"
+        pros:
+          - "Multi-tenancy and geo-replication"
+          - "Unified messaging and streaming"
+          - "Better resource isolation than Kafka"
+        cons:
+          - "Newer technology with smaller ecosystem"
+          - "Less community support"
+          - "Fewer production deployments"
+      
+      - name: "REST APIs"
+        status: "popular"
+        started: 2000
+        peak_year: 2015
+        description: "Representational state transfer web services"
+        pros:
+          - "Simple and widely understood"
+          - "Language and platform agnostic"
+          - "Excellent tooling and documentation"
+        cons:
+          - "Stateless nature limits complex operations"
+          - "No built-in streaming support"
+          - "Overhead of HTTP protocol"
+      
+      - name: "gRPC"
+        status: "active"
+        started: 2015
+        peak_year: 2022
+        description: "High-performance RPC framework using HTTP/2"
+        pros:
+          - "Excellent performance and efficiency"
+          - "Strong typing with Protocol Buffers"
+          - "Built-in streaming support"
+        cons:
+          - "Limited browser support"
+          - "Steeper learning curve than REST"
+          - "Less human-readable than JSON APIs"

@@ -1,0 +1,299 @@
+section_name: "Statistics"
+items:
+  - name: "Descriptive Analytics"
+    description: "Tools for summarizing and describing data characteristics and patterns"
+    category: "analytics"
+    tools:
+      - name: "Pandas"
+        status: "popular"
+        started: 2008
+        peak_year: 2020
+        description: "Python library for data manipulation and analysis"
+        pros:
+          - "Easy to use and learn"
+          - "Excellent documentation"
+          - "Rich functionality"
+          - "Great for data exploration"
+          - "Wide ecosystem support"
+        cons:
+          - "Memory limitations for large data"
+          - "Single-threaded by default"
+          - "Not designed for distributed processing"
+          - "Limited statistical depth"
+      
+      - name: "NumPy"
+        status: "popular"
+        started: 2005
+        peak_year: 2015
+        description: "Fundamental package for scientific computing in Python"
+        pros:
+          - "Fast array operations"
+          - "Excellent performance"
+          - "Wide ecosystem support"
+          - "Good mathematical functions"
+          - "Foundation for other libraries"
+        cons:
+          - "Limited statistical functions"
+          - "Not designed for data analysis"
+          - "Complex for beginners"
+          - "Limited data structures"
+      
+      - name: "R (Base)"
+        status: "popular"
+        started: 1993
+        peak_year: 2010
+        description: "Statistical computing and graphics language"
+        pros:
+          - "Excellent statistical functions"
+          - "Rich visualization capabilities"
+          - "Large package ecosystem"
+          - "Academic standard"
+          - "Good for research"
+        cons:
+          - "Steep learning curve"
+          - "Memory limitations"
+          - "Not suitable for big data"
+          - "Limited enterprise adoption"
+      
+      - name: "SAS"
+        status: "active"
+        started: 1976
+        peak_year: 2005
+        description: "Statistical analysis system for enterprise analytics"
+        pros:
+          - "Enterprise-grade features"
+          - "Excellent statistical functions"
+          - "Good documentation"
+          - "Professional support"
+          - "Compliance features"
+        cons:
+          - "Very expensive"
+          - "Vendor lock-in"
+          - "Outdated interface"
+          - "Limited modern integration"
+          - "Not suitable for big data"
+
+  - name: "Statistical Testing"
+    description: "Tools for hypothesis testing and statistical inference"
+    category: "testing"
+    tools:
+      - name: "SciPy"
+        status: "popular"
+        started: 2001
+        peak_year: 2018
+        description: "Scientific computing library for Python"
+        pros:
+          - "Comprehensive statistical tests"
+          - "Good performance"
+          - "Python integration"
+          - "Open source"
+          - "Active development"
+        cons:
+          - "Complex API"
+          - "Limited documentation"
+          - "Not suitable for big data"
+          - "Steep learning curve"
+      
+      - name: "R (stats package)"
+        status: "popular"
+        started: 1993
+        peak_year: 2010
+        description: "Statistical functions and tests in R"
+        pros:
+          - "Comprehensive statistical tests"
+          - "Excellent documentation"
+          - "Academic standard"
+          - "Rich functionality"
+          - "Good for research"
+        cons:
+          - "R language dependency"
+          - "Memory limitations"
+          - "Not suitable for big data"
+          - "Limited enterprise adoption"
+      
+      - name: "JMP"
+        status: "active"
+        started: 1989
+        peak_year: 2015
+        description: "Statistical discovery software from SAS"
+        pros:
+          - "Visual interface"
+          - "Good statistical functions"
+          - "Excellent documentation"
+          - "Professional support"
+        cons:
+          - "SAS vendor lock-in"
+          - "Expensive"
+          - "Limited automation"
+          - "Not suitable for big data"
+      
+      - name: "Minitab"
+        status: "active"
+        started: 1972
+        peak_year: 2000
+        description: "Statistical software for quality improvement"
+        pros:
+          - "Easy to use"
+          - "Good for quality control"
+          - "Excellent documentation"
+          - "Professional support"
+        cons:
+          - "Limited advanced features"
+          - "Expensive"
+          - "Not suitable for big data"
+          - "Limited modern integration"
+
+  - name: "Correlation Analysis"
+    description: "Tools for analyzing relationships and dependencies between variables"
+    category: "correlation"
+    tools:
+      - name: "Pandas corr()"
+        status: "popular"
+        started: 2008
+        peak_year: 2020
+        description: "Built-in correlation analysis in pandas"
+        pros:
+          - "Easy to use"
+          - "Good performance"
+          - "Python integration"
+          - "Multiple correlation methods"
+          - "Good visualization"
+        cons:
+          - "Limited statistical depth"
+          - "Not suitable for big data"
+          - "Limited customization"
+          - "Basic functionality only"
+      
+      - name: "R (cor package)"
+        status: "popular"
+        started: 1993
+        peak_year: 2010
+        description: "Correlation analysis functions in R"
+        pros:
+          - "Comprehensive correlation methods"
+          - "Excellent documentation"
+          - "Rich functionality"
+          - "Academic standard"
+          - "Good visualization"
+        cons:
+          - "R language dependency"
+          - "Memory limitations"
+          - "Not suitable for big data"
+          - "Complex for beginners"
+      
+      - name: "SPSS"
+        status: "active"
+        started: 1968
+        peak_year: 2000
+        description: "Statistical software for social sciences"
+        pros:
+          - "Easy to use"
+          - "Good correlation analysis"
+          - "Excellent documentation"
+          - "Professional support"
+        cons:
+          - "IBM vendor lock-in"
+          - "Expensive"
+          - "Not suitable for big data"
+          - "Limited modern features"
+      
+      - name: "Stata"
+        status: "active"
+        started: 1985
+        peak_year: 2010
+        description: "Statistical software for data science"
+        pros:
+          - "Good statistical functions"
+          - "Excellent documentation"
+          - "Professional support"
+          - "Academic standard"
+        cons:
+          - "Expensive"
+          - "Limited automation"
+          - "Not suitable for big data"
+          - "Limited modern integration"
+
+  - name: "Trend Analysis"
+    description: "Tools for identifying patterns and trends in time-series data"
+    category: "trends"
+    tools:
+      - name: "Prophet"
+        status: "popular"
+        started: 2017
+        peak_year: 2022
+        description: "Facebook's forecasting tool for time series data"
+        pros:
+          - "Easy to use"
+          - "Good for seasonal data"
+          - "Automatic trend detection"
+          - "Python and R support"
+          - "Good documentation"
+        cons:
+          - "Limited customization"
+          - "Not suitable for all time series"
+          - "Facebook dependency"
+          - "Limited enterprise features"
+      
+      - name: "ARIMA (statsmodels)"
+        status: "active"
+        started: 2006
+        peak_year: 2015
+        description: "Autoregressive integrated moving average models"
+        pros:
+          - "Classical time series method"
+          - "Good for linear trends"
+          - "Python integration"
+          - "Open source"
+        cons:
+          - "Complex parameter tuning"
+          - "Limited for non-linear trends"
+          - "Not suitable for big data"
+          - "Steep learning curve"
+      
+      - name: "R (forecast package)"
+        status: "popular"
+        started: 2003
+        peak_year: 2015
+        description: "Forecasting functions for time series analysis"
+        pros:
+          - "Comprehensive forecasting methods"
+          - "Excellent documentation"
+          - "Academic standard"
+          - "Rich functionality"
+        cons:
+          - "R language dependency"
+          - "Memory limitations"
+          - "Not suitable for big data"
+          - "Complex for beginners"
+      
+      - name: "Tableau"
+        status: "popular"
+        started: 2003
+        peak_year: 2020
+        description: "Data visualization and analytics platform"
+        pros:
+          - "Excellent visualization"
+          - "Easy trend detection"
+          - "Good user interface"
+          - "Multiple data source support"
+        cons:
+          - "Salesforce vendor lock-in"
+          - "Expensive"
+          - "Limited statistical depth"
+          - "Not suitable for big data"
+      
+      - name: "Power BI"
+        status: "popular"
+        started: 2013
+        peak_year: 2022
+        description: "Microsoft's business analytics service"
+        pros:
+          - "Good Microsoft integration"
+          - "Easy trend analysis"
+          - "Reasonable pricing"
+          - "Good user interface"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited statistical depth"
+          - "Not suitable for big data"
+          - "Limited advanced features"

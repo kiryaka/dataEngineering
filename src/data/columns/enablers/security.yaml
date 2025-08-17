@@ -1,0 +1,418 @@
+section_name: "Security"
+items:
+  - name: "Identity & Access Management"
+    description: "Systems for managing user identities and controlling access to resources"
+    category: "iam"
+    tools:
+      - name: "Okta"
+        status: "popular"
+        started: 2009
+        peak_year: 2022
+        description: "Cloud-based identity and access management platform"
+        pros:
+          - "Excellent SSO capabilities"
+          - "Multiple integrations"
+          - "Good security features"
+          - "Good documentation"
+          - "Professional support"
+          - "Good for enterprises"
+          - "Cloud-native"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for small teams"
+          - "Limited on-premise option"
+      
+      - name: "Microsoft Azure AD"
+        status: "popular"
+        started: 2000
+        peak_year: 2022
+        description: "Microsoft's cloud-based identity and access management service"
+        pros:
+          - "Good Microsoft integration"
+          - "Reasonable pricing"
+          - "Good security features"
+          - "Good documentation"
+          - "Professional support"
+          - "Good for Windows environments"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited cross-platform support"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for non-Microsoft environments"
+          - "Limited enterprise features"
+      
+      - name: "AWS IAM"
+        status: "popular"
+        started: 2006
+        peak_year: 2020
+        description: "AWS service for managing access to AWS resources"
+        pros:
+          - "Excellent AWS integration"
+          - "Good security features"
+          - "Good documentation"
+          - "Good for AWS ecosystem"
+          - "Good for cloud-native"
+          - "Good scalability"
+        cons:
+          - "AWS vendor lock-in"
+          - "Limited cross-platform support"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for non-AWS environments"
+          - "Limited enterprise features"
+      
+      - name: "Google Cloud IAM"
+        status: "active"
+        started: 2008
+        peak_year: 2020
+        description: "Google's cloud-based identity and access management service"
+        pros:
+          - "Good Google integration"
+          - "Good security features"
+          - "Good documentation"
+          - "Good for Google ecosystem"
+          - "Good for cloud-native"
+          - "Good scalability"
+        cons:
+          - "Google vendor lock-in"
+          - "Limited cross-platform support"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for non-Google environments"
+          - "Limited enterprise features"
+      
+      - name: "Keycloak"
+        status: "active"
+        started: 2014
+        peak_year: 2020
+        description: "Open source identity and access management platform"
+        pros:
+          - "Open source"
+          - "Multiple protocols"
+          - "Good security features"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+          - "Not suitable for simple deployments"
+          - "Limited support"
+          - "Resource intensive"
+
+  - name: "Data Encryption"
+    description: "Tools for encrypting data at rest and in transit"
+    category: "encryption"
+    tools:
+      - name: "AWS KMS"
+        status: "popular"
+        started: 2014
+        peak_year: 2022
+        description: "AWS managed key management service"
+        pros:
+          - "Fully managed service"
+          - "Excellent AWS integration"
+          - "Good security features"
+          - "Good documentation"
+          - "Good for AWS ecosystem"
+          - "Good scalability"
+        cons:
+          - "AWS vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for non-AWS environments"
+          - "Limited enterprise features"
+          - "Complex pricing"
+      
+      - name: "Azure Key Vault"
+        status: "active"
+        started: 2015
+        peak_year: 2022
+        description: "Microsoft's managed key management service"
+        pros:
+          - "Fully managed service"
+          - "Good Azure integration"
+          - "Good security features"
+          - "Good documentation"
+          - "Good for Azure ecosystem"
+          - "Good scalability"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for non-Azure environments"
+          - "Limited enterprise features"
+          - "Complex pricing"
+      
+      - name: "Google Cloud KMS"
+        status: "active"
+        started: 2017
+        peak_year: 2022
+        description: "Google's managed key management service"
+        pros:
+          - "Fully managed service"
+          - "Good Google integration"
+          - "Good security features"
+          - "Good documentation"
+          - "Good for Google ecosystem"
+          - "Good scalability"
+        cons:
+          - "Google vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for non-Google environments"
+          - "Limited enterprise features"
+          - "Complex pricing"
+      
+      - name: "HashiCorp Vault"
+        status: "popular"
+        started: 2015
+        peak_year: 2022
+        description: "Open source secrets management and encryption platform"
+        pros:
+          - "Open source"
+          - "Multiple backends"
+          - "Good security features"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+          - "Not suitable for simple deployments"
+          - "Limited support"
+          - "Resource intensive"
+      
+      - name: "OpenSSL"
+        status: "popular"
+        started: 1998
+        peak_year: 2010
+        description: "Open source cryptography and SSL/TLS toolkit"
+        pros:
+          - "Open source"
+          - "Wide adoption"
+          - "Good security features"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+          - "Not suitable for simple deployments"
+          - "Limited support"
+          - "Resource intensive"
+
+  - name: "Network Security"
+    description: "Tools for securing network communications and infrastructure"
+    category: "network"
+    tools:
+      - name: "AWS WAF"
+        status: "popular"
+        started: 2015
+        peak_year: 2022
+        description: "AWS managed web application firewall"
+        pros:
+          - "Fully managed service"
+          - "Excellent AWS integration"
+          - "Good security features"
+          - "Good documentation"
+          - "Good for AWS ecosystem"
+          - "Good scalability"
+        cons:
+          - "AWS vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for non-AWS environments"
+          - "Limited enterprise features"
+          - "Complex pricing"
+      
+      - name: "Azure Application Gateway"
+        status: "active"
+        started: 2016
+        peak_year: 2022
+        description: "Microsoft's managed application delivery controller"
+        pros:
+          - "Fully managed service"
+          - "Good Azure integration"
+          - "Good security features"
+          - "Good documentation"
+          - "Good for Azure ecosystem"
+          - "Good scalability"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for non-Azure environments"
+          - "Limited enterprise features"
+          - "Complex pricing"
+      
+      - name: "Cloudflare"
+        status: "popular"
+        started: 2009
+        peak_year: 2022
+        description: "Global CDN and security platform"
+        pros:
+          - "Global presence"
+          - "Good security features"
+          - "Reasonable pricing"
+          - "Good documentation"
+          - "Good for web applications"
+          - "Good DDoS protection"
+        cons:
+          - "Cloudflare vendor lock-in"
+          - "Limited customization"
+          - "Not suitable for large applications"
+          - "Limited enterprise features"
+          - "Complex setup"
+          - "Limited analytics"
+      
+      - name: "ModSecurity"
+        status: "active"
+        started: 2002
+        peak_year: 2015
+        description: "Open source web application firewall"
+        pros:
+          - "Open source"
+          - "Good security features"
+          - "Multiple platforms"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+          - "Not suitable for simple deployments"
+          - "Limited support"
+          - "Resource intensive"
+      
+      - name: "pfSense"
+        status: "active"
+        started: 2004
+        peak_year: 2015
+        description: "Open source firewall and routing platform"
+        pros:
+          - "Open source"
+          - "Good security features"
+          - "Multiple platforms"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+          - "Not suitable for simple deployments"
+          - "Limited support"
+          - "Resource intensive"
+
+  - name: "Data Loss Prevention"
+    description: "Systems for preventing unauthorized access and data breaches"
+    category: "dlp"
+    tools:
+      - name: "Symantec DLP"
+        status: "active"
+        started: 2005
+        peak_year: 2015
+        description: "Enterprise data loss prevention platform"
+        pros:
+          - "Enterprise features"
+          - "Good security features"
+          - "Professional support"
+          - "Good documentation"
+          - "Mature platform"
+          - "Good for large organizations"
+        cons:
+          - "Very expensive"
+          - "Broadcom vendor lock-in"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for small teams"
+          - "Outdated architecture"
+      
+      - name: "Microsoft 365 DLP"
+        status: "active"
+        started: 2011
+        peak_year: 2020
+        description: "Microsoft's data loss prevention service"
+        pros:
+          - "Good Microsoft integration"
+          - "Reasonable pricing"
+          - "Good security features"
+          - "Good documentation"
+          - "Professional support"
+          - "Good for Microsoft environments"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited cross-platform support"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for non-Microsoft environments"
+          - "Limited enterprise features"
+      
+      - name: "Google Workspace DLP"
+        status: "active"
+        started: 2012
+        peak_year: 2020
+        description: "Google's data loss prevention service"
+        pros:
+          - "Good Google integration"
+          - "Reasonable pricing"
+          - "Good security features"
+          - "Good documentation"
+          - "Professional support"
+          - "Good for Google environments"
+        cons:
+          - "Google vendor lock-in"
+          - "Limited cross-platform support"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for non-Google environments"
+          - "Limited enterprise features"
+      
+      - name: "AWS Macie"
+        status: "active"
+        started: 2017
+        peak_year: 2022
+        description: "AWS managed data security and privacy service"
+        pros:
+          - "Fully managed service"
+          - "Excellent AWS integration"
+          - "Good security features"
+          - "Good documentation"
+          - "Good for AWS ecosystem"
+          - "Good scalability"
+        cons:
+          - "AWS vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for non-AWS environments"
+          - "Limited enterprise features"
+          - "Complex pricing"
+      
+      - name: "Azure Information Protection"
+        status: "active"
+        started: 2016
+        peak_year: 2022
+        description: "Microsoft's data classification and protection service"
+        pros:
+          - "Fully managed service"
+          - "Good Azure integration"
+          - "Good security features"
+          - "Good documentation"
+          - "Good for Azure ecosystem"
+          - "Good scalability"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for non-Azure environments"
+          - "Limited enterprise features"
+          - "Complex pricing"

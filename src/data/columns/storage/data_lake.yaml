@@ -1,0 +1,197 @@
+section_name: "Data Lake"
+items:
+  - name: "Object Storage"
+    description: "Scalable storage systems for unstructured and semi-structured data"
+    category: "storage"
+    tools:
+      - name: "Amazon S3"
+        status: "popular"
+        started: 2006
+        peak_year: 2023
+        description: "Object storage service with industry-leading scalability and availability"
+        pros:
+          - "99.99% availability SLA"
+          - "Unlimited scalability"
+          - "Rich ecosystem integration"
+          - "Cost-effective for large data"
+        cons:
+          - "AWS vendor lock-in"
+          - "Complex pricing model"
+          - "Limited query capabilities"
+      
+      - name: "Azure Blob Storage"
+        status: "popular"
+        started: 2010
+        peak_year: 2022
+        description: "Microsoft's object storage service for cloud-native applications"
+        pros:
+          - "Good Azure integration"
+          - "Multiple storage tiers"
+          - "Good security features"
+          - "Competitive pricing"
+        cons:
+          - "Azure vendor lock-in"
+          - "Smaller ecosystem than S3"
+          - "Limited advanced features"
+      
+      - name: "Google Cloud Storage"
+        status: "active"
+        started: 2010
+        peak_year: 2021
+        description: "Google's object storage service with global edge locations"
+        pros:
+          - "Global edge network"
+          - "Good performance"
+          - "Simple pricing"
+          - "Good integration with GCP"
+        cons:
+          - "GCP vendor lock-in"
+          - "Smaller market share"
+          - "Limited enterprise features"
+
+  - name: "Data Lake Formats"
+    description: "File formats optimized for analytical workloads and data lakes"
+    category: "format"
+    tools:
+      - name: "Apache Parquet"
+        status: "popular"
+        started: 2013
+        peak_year: 2023
+        description: "Columnar storage format for efficient analytical queries"
+        pros:
+          - "Excellent compression"
+          - "Fast analytical queries"
+          - "Schema evolution support"
+          - "Wide ecosystem support"
+        cons:
+          - "Not good for row-based access"
+          - "Limited streaming support"
+          - "Complex for simple use cases"
+      
+      - name: "Apache Iceberg"
+        status: "emerging"
+        started: 2018
+        peak_year: 2023
+        description: "Table format for large analytic datasets with ACID properties"
+        pros:
+          - "ACID transactions"
+          - "Schema evolution"
+          - "Time travel capabilities"
+          - "Good performance"
+        cons:
+          - "Newer technology"
+          - "Limited tooling"
+          - "Complex setup"
+      
+      - name: "Delta Lake"
+        status: "popular"
+        started: 2019
+        peak_year: 2022
+        description: "Storage layer that brings ACID transactions to data lakes"
+        pros:
+          - "ACID transactions"
+          - "Good Spark integration"
+          - "Schema enforcement"
+          - "Time travel"
+        cons:
+          - "Databricks vendor lock-in"
+          - "Limited ecosystem"
+          - "Complex for non-Spark users"
+
+  - name: "Data Lake Management"
+    description: "Platforms for organizing, cataloging, and governing data lakes"
+    category: "governance"
+    tools:
+      - name: "AWS Lake Formation"
+        status: "active"
+        started: 2019
+        peak_year: 2022
+        description: "Service that makes it easy to set up a secure data lake"
+        pros:
+          - "Easy setup"
+          - "Good security features"
+          - "AWS integration"
+          - "Automated data cataloging"
+        cons:
+          - "AWS vendor lock-in"
+          - "Limited customization"
+          - "Expensive for large scale"
+      
+      - name: "Apache Ranger"
+        status: "active"
+        started: 2014
+        peak_year: 2020
+        description: "Framework for enabling, monitoring and managing comprehensive data security"
+        pros:
+          - "Open source"
+          - "Comprehensive security"
+          - "Good monitoring"
+          - "Multiple data source support"
+        cons:
+          - "Hadoop-centric"
+          - "Complex setup"
+          - "Limited modern data stack support"
+      
+      - name: "Apache Atlas"
+        status: "active"
+        started: 2015
+        peak_year: 2020
+        description: "Metadata management and governance platform for data lakes"
+        pros:
+          - "Open source"
+          - "Good lineage tracking"
+          - "REST API"
+          - "Extensible architecture"
+        cons:
+          - "Hadoop-centric"
+          - "Complex setup"
+          - "Limited modern features"
+
+  - name: "Data Lake Analytics"
+    description: "Query engines and analytics tools for data lake exploration"
+    category: "analytics"
+    tools:
+      - name: "Amazon Athena"
+        status: "popular"
+        started: 2016
+        peak_year: 2022
+        description: "Serverless interactive query service for data lakes"
+        pros:
+          - "Serverless architecture"
+          - "Pay per query"
+          - "Good S3 integration"
+          - "Standard SQL support"
+        cons:
+          - "AWS vendor lock-in"
+          - "Limited performance tuning"
+          - "Cost for complex queries"
+      
+      - name: "Presto"
+        status: "active"
+        started: 2012
+        peak_year: 2019
+        description: "Distributed SQL query engine for big data"
+        pros:
+          - "Fast interactive queries"
+          - "Multiple data source support"
+          - "Good community"
+          - "Flexible deployment"
+        cons:
+          - "Complex setup"
+          - "Resource intensive"
+          - "Limited enterprise support"
+      
+      - name: "Trino"
+        status: "emerging"
+        started: 2020
+        peak_year: 2023
+        description: "Fast distributed SQL query engine for big data analytics"
+        pros:
+          - "Fork of Presto with improvements"
+          - "Better performance"
+          - "Active development"
+          - "Good community"
+        cons:
+          - "Newer fork"
+          - "Limited enterprise support"
+          - "Complex deployment"

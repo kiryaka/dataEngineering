@@ -1,0 +1,417 @@
+section_name: "Reports"
+items:
+  - name: "Business Reports"
+    description: "Platforms for creating and distributing business reports and analytics"
+    category: "business"
+    tools:
+      - name: "Crystal Reports"
+        status: "active"
+        started: 1991
+        peak_year: 2005
+        description: "Business intelligence application for designing and generating reports"
+        pros:
+          - "Mature platform"
+          - "Good for enterprise"
+          - "Multiple data sources"
+          - "Good documentation"
+          - "Professional support"
+          - "Wide adoption"
+        cons:
+          - "SAP vendor lock-in"
+          - "Outdated interface"
+          - "Expensive"
+          - "Limited modern features"
+          - "Complex setup"
+          - "Not suitable for big data"
+      
+      - name: "SSRS (SQL Server Reporting Services)"
+        status: "active"
+        started: 2004
+        peak_year: 2015
+        description: "Microsoft's server-based report generation software"
+        pros:
+          - "Good Microsoft integration"
+          - "Reasonable pricing"
+          - "Good performance"
+          - "Good documentation"
+          - "Enterprise features"
+          - "Good for SQL Server"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited data sources"
+          - "Outdated interface"
+          - "Limited customization"
+          - "Not suitable for big data"
+          - "Limited modern features"
+      
+      - name: "JasperReports"
+        status: "active"
+        started: 2001
+        peak_year: 2015
+        description: "Open source reporting library for Java applications"
+        pros:
+          - "Open source"
+          - "Good performance"
+          - "Multiple data sources"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Java dependency"
+          - "Complex setup"
+          - "Limited modern features"
+          - "Not suitable for big data"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+      
+      - name: "BIRT (Business Intelligence and Reporting Tools)"
+        status: "active"
+        started: 2004
+        peak_year: 2015
+        description: "Open source reporting system for web applications"
+        pros:
+          - "Open source"
+          - "Good for web apps"
+          - "Multiple data sources"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Java dependency"
+          - "Complex setup"
+          - "Limited modern features"
+          - "Not suitable for big data"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+      
+      - name: "Power BI Report Builder"
+        status: "active"
+        started: 2016
+        peak_year: 2022
+        description: "Microsoft's report building tool for Power BI"
+        pros:
+          - "Good Microsoft integration"
+          - "Easy to use"
+          - "Good performance"
+          - "Good documentation"
+          - "Reasonable pricing"
+          - "Good for Power BI"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited data sources"
+          - "Limited customization"
+          - "Not suitable for big data"
+          - "Limited enterprise features"
+          - "Limited modern features"
+
+  - name: "Automated Reports"
+    description: "Tools for scheduling and automating report generation and distribution"
+    category: "automation"
+    tools:
+      - name: "Apache Airflow"
+        status: "popular"
+        started: 2015
+        peak_year: 2023
+        description: "Platform to programmatically author, schedule, and monitor workflows"
+        pros:
+          - "Excellent workflow management"
+          - "Good scheduling"
+          - "Multiple integrations"
+          - "Good monitoring"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Not suitable for simple reports"
+          - "Resource intensive"
+          - "Limited enterprise features"
+          - "Not suitable for business users"
+      
+      - name: "Apache NiFi"
+        status: "active"
+        started: 2014
+        peak_year: 2020
+        description: "Real-time data ingestion and distribution system"
+        pros:
+          - "Real-time processing"
+          - "Visual interface"
+          - "Good monitoring"
+          - "Multiple data sources"
+          - "Good performance"
+          - "No vendor lock-in"
+        cons:
+          - "Java dependency"
+          - "Complex setup"
+          - "Not suitable for simple reports"
+          - "Resource intensive"
+          - "Limited enterprise features"
+          - "Steep learning curve"
+      
+      - name: "Talend"
+        status: "active"
+        started: 2005
+        peak_year: 2018
+        description: "Enterprise data integration and ETL platform"
+        pros:
+          - "Enterprise features"
+          - "Good scheduling"
+          - "Multiple data sources"
+          - "Good monitoring"
+          - "Professional support"
+          - "Good documentation"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Complex setup"
+          - "Not suitable for simple reports"
+          - "Resource intensive"
+          - "Steep learning curve"
+      
+      - name: "Informatica PowerCenter"
+        status: "active"
+        started: 1993
+        peak_year: 2015
+        description: "Enterprise data integration platform with scheduling"
+        pros:
+          - "Enterprise features"
+          - "Good scheduling"
+          - "Multiple data sources"
+          - "Good monitoring"
+          - "Professional support"
+          - "Mature platform"
+        cons:
+          - "Very expensive"
+          - "Vendor lock-in"
+          - "Complex setup"
+          - "Not suitable for simple reports"
+          - "Resource intensive"
+          - "Outdated architecture"
+      
+      - name: "Cron Jobs"
+        status: "active"
+        started: 1975
+        peak_year: 1990
+        description: "Unix-based job scheduler for automated task execution"
+        pros:
+          - "Simple to use"
+          - "No vendor lock-in"
+          - "Good performance"
+          - "Wide adoption"
+          - "No cost"
+          - "Good for simple tasks"
+        cons:
+          - "Limited features"
+          - "No monitoring"
+          - "Not suitable for complex reports"
+          - "Limited error handling"
+          - "Unix dependency"
+          - "Not enterprise-ready"
+
+  - name: "Report Templates"
+    description: "Systems for creating and managing report templates and layouts"
+    category: "templates"
+    tools:
+      - name: "Microsoft Word"
+        status: "popular"
+        started: 1983
+        peak_year: 2005
+        description: "Word processing application with report template capabilities"
+        pros:
+          - "Easy to use"
+          - "Good templates"
+          - "Good integration"
+          - "Good documentation"
+          - "Wide adoption"
+          - "Good for simple reports"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited automation"
+          - "Not suitable for big data"
+          - "Limited customization"
+          - "Not suitable for complex reports"
+          - "Limited enterprise features"
+      
+      - name: "Adobe InDesign"
+        status: "active"
+        started: 1999
+        peak_year: 2015
+        description: "Desktop publishing software for creating professional layouts"
+        pros:
+          - "Excellent layout capabilities"
+          - "Professional quality"
+          - "Good templates"
+          - "Good documentation"
+          - "Industry standard"
+          - "Good for design"
+        cons:
+          - "Adobe vendor lock-in"
+          - "Expensive"
+          - "Steep learning curve"
+          - "Not suitable for automation"
+          - "Not suitable for big data"
+          - "Limited enterprise features"
+      
+      - name: "LaTeX"
+        status: "active"
+        started: 1984
+        peak_year: 2000
+        description: "Document preparation system for technical and scientific documents"
+        pros:
+          - "Excellent quality"
+          - "No vendor lock-in"
+          - "Good for technical docs"
+          - "Good templates"
+          - "Active community"
+          - "No cost"
+        cons:
+          - "Steep learning curve"
+          - "Not suitable for business users"
+          - "Limited automation"
+          - "Not suitable for big data"
+          - "Complex setup"
+          - "Limited enterprise features"
+      
+      - name: "Markdown"
+        status: "popular"
+        started: 2004
+        peak_year: 2020
+        description: "Lightweight markup language for creating formatted text"
+        pros:
+          - "Easy to learn"
+          - "No vendor lock-in"
+          - "Good for simple docs"
+          - "Multiple tools"
+          - "Active community"
+          - "No cost"
+        cons:
+          - "Limited formatting"
+          - "Not suitable for complex reports"
+          - "Limited automation"
+          - "Not suitable for big data"
+          - "Limited enterprise features"
+          - "Basic features only"
+      
+      - name: "HTML/CSS"
+        status: "popular"
+        started: 1993
+        peak_year: 2005
+        description: "Web technologies for creating interactive reports"
+        pros:
+          - "Extremely flexible"
+          - "No vendor lock-in"
+          - "Interactive capabilities"
+          - "Multiple tools"
+          - "Active community"
+          - "No cost"
+        cons:
+          - "Steep learning curve"
+          - "Complex for simple reports"
+          - "Not suitable for business users"
+          - "Limited automation"
+          - "Not suitable for big data"
+          - "Time-consuming development"
+
+  - name: "Report Distribution"
+    description: "Systems for delivering and sharing reports with stakeholders"
+    category: "distribution"
+    tools:
+      - name: "Email Distribution"
+        status: "active"
+        started: 1971
+        peak_year: 1995
+        description: "Traditional method of distributing reports via email"
+        pros:
+          - "Simple to use"
+          - "No vendor lock-in"
+          - "Wide adoption"
+          - "No cost"
+          - "Good for simple distribution"
+          - "Easy to implement"
+        cons:
+          - "Limited tracking"
+          - "No security features"
+          - "Not suitable for large files"
+          - "Limited automation"
+          - "Not enterprise-ready"
+          - "Limited features"
+      
+      - name: "SharePoint"
+        status: "active"
+        started: 2001
+        peak_year: 2015
+        description: "Microsoft's document management and collaboration platform"
+        pros:
+          - "Good Microsoft integration"
+          - "Enterprise features"
+          - "Good security"
+          - "Good collaboration"
+          - "Professional support"
+          - "Good for large organizations"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Expensive"
+          - "Complex setup"
+          - "Limited customization"
+          - "Not suitable for big data"
+          - "Outdated interface"
+      
+      - name: "Google Drive"
+        status: "popular"
+        started: 2012
+        peak_year: 2020
+        description: "Cloud storage and file sharing service from Google"
+        pros:
+          - "Easy to use"
+          - "Good collaboration"
+          - "Good integration"
+          - "Reasonable pricing"
+          - "Cloud-native"
+          - "Good for small teams"
+        cons:
+          - "Google vendor lock-in"
+          - "Limited enterprise features"
+          - "Limited security"
+          - "Not suitable for big data"
+          - "Limited customization"
+          - "Privacy concerns"
+      
+      - name: "Dropbox"
+        status: "active"
+        started: 2007
+        peak_year: 2015
+        description: "Cloud storage and file sharing service"
+        pros:
+          - "Easy to use"
+          - "Good sync"
+          - "Good integration"
+          - "Reasonable pricing"
+          - "Good performance"
+          - "Good for small teams"
+        cons:
+          - "Dropbox vendor lock-in"
+          - "Limited enterprise features"
+          - "Limited security"
+          - "Not suitable for big data"
+          - "Limited customization"
+          - "Expensive for large teams"
+      
+      - name: "Slack"
+        status: "popular"
+        started: 2013
+        peak_year: 2020
+        description: "Team communication platform with file sharing"
+        pros:
+          - "Easy to use"
+          - "Good collaboration"
+          - "Good integration"
+          - "Reasonable pricing"
+          - "Good for teams"
+          - "Good notifications"
+        cons:
+          - "Salesforce vendor lock-in"
+          - "Limited file management"
+          - "Not suitable for large files"
+          - "Limited enterprise features"
+          - "Not suitable for big data"
+          - "Limited customization"

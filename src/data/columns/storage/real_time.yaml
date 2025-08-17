@@ -1,0 +1,314 @@
+section_name: "Real-time Storage"
+items:
+  - name: "Streaming Databases"
+    description: "Databases optimized for real-time data ingestion and processing"
+    category: "streaming"
+    tools:
+      - name: "ClickHouse"
+        status: "popular"
+        started: 2016
+        peak_year: 2023
+        description: "Column-oriented database with exceptional real-time ingestion and analytical query performance"
+        pros:
+          - "Real-time data ingestion (millions of rows per second)"
+          - "Exceptional analytical query performance"
+          - "Excellent compression ratios"
+          - "Horizontal scalability"
+          - "Open source with active development"
+          - "Good for both streaming and batch workloads"
+          - "Excellent for time-series data"
+        cons:
+          - "Complex setup and tuning"
+          - "Steep learning curve"
+          - "Limited ecosystem compared to commercial alternatives"
+          - "Resource intensive for large deployments"
+          - "Not suitable for OLTP workloads"
+          - "Limited enterprise support"
+      
+      - name: "Apache Kafka"
+        status: "popular"
+        started: 2011
+        peak_year: 2023
+        description: "Distributed streaming platform for real-time data pipelines"
+        pros:
+          - "Excellent throughput and scalability"
+          - "Fault-tolerant and durable"
+          - "Rich ecosystem of connectors"
+          - "Good for event streaming"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Complex setup and management"
+          - "Not a database (limited query capabilities)"
+          - "Steep learning curve"
+          - "Resource intensive"
+          - "Limited enterprise features"
+          - "Not suitable for analytics"
+      
+      - name: "Apache Pulsar"
+        status: "emerging"
+        started: 2016
+        peak_year: 2023
+        description: "Cloud-native distributed messaging and streaming platform"
+        pros:
+          - "Cloud-native architecture"
+          - "Good performance"
+          - "Multiple messaging models"
+          - "Good scalability"
+          - "Active development"
+          - "No vendor lock-in"
+        cons:
+          - "Newer platform"
+          - "Limited ecosystem"
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+          - "Not suitable for analytics"
+      
+      - name: "Amazon Kinesis"
+        status: "active"
+        started: 2013
+        peak_year: 2020
+        description: "AWS managed streaming service for real-time data processing"
+        pros:
+          - "Fully managed service"
+          - "Good AWS integration"
+          - "Good performance"
+          - "Easy setup"
+          - "Good for AWS ecosystem"
+          - "Good scalability"
+        cons:
+          - "AWS vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for analytics"
+          - "Limited on-premise option"
+          - "Complex pricing"
+      
+      - name: "Google Cloud Pub/Sub"
+        status: "active"
+        started: 2016
+        peak_year: 2022
+        description: "Google's managed messaging service for real-time data streaming"
+        pros:
+          - "Fully managed service"
+          - "Good Google integration"
+          - "Good performance"
+          - "Easy setup"
+          - "Good for Google ecosystem"
+          - "Good scalability"
+        cons:
+          - "Google vendor lock-in"
+          - "Expensive for large scale"
+          - "Limited customization"
+          - "Not suitable for analytics"
+          - "Limited on-premise option"
+          - "Complex pricing"
+
+  - name: "In-Memory Databases"
+    description: "High-performance databases that store data primarily in memory"
+    category: "performance"
+    tools:
+      - name: "Redis"
+        status: "popular"
+        started: 2009
+        peak_year: 2023
+        description: "In-memory data structure store used as database, cache, and message broker"
+        pros:
+          - "Extremely fast"
+          - "Rich data structures"
+          - "Good persistence options"
+          - "Excellent caching"
+          - "Wide ecosystem support"
+        cons:
+          - "Memory limitations"
+          - "Limited query capabilities"
+          - "Not suitable for analytics"
+          - "Complex clustering"
+      
+      - name: "Apache Ignite"
+        status: "active"
+        started: 2014
+        peak_year: 2020
+        description: "Distributed in-memory computing platform"
+        pros:
+          - "Distributed architecture"
+          - "Good performance"
+          - "Multiple APIs"
+          - "Open source"
+        cons:
+          - "Complex setup"
+          - "Limited documentation"
+          - "Steep learning curve"
+          - "Smaller community"
+      
+      - name: "Hazelcast"
+        status: "active"
+        started: 2008
+        peak_year: 2018
+        description: "In-memory data grid and distributed computing platform"
+        pros:
+          - "Good performance"
+          - "Enterprise features"
+          - "Good documentation"
+          - "Multiple deployment options"
+        cons:
+          - "Expensive licensing"
+          - "Vendor lock-in"
+          - "Complex setup"
+          - "Limited analytics"
+      
+      - name: "MemSQL"
+        status: "active"
+        started: 2011
+        peak_year: 2019
+        description: "Distributed in-memory database with SQL support"
+        pros:
+          - "SQL compatibility"
+          - "Good performance"
+          - "Real-time capabilities"
+          - "Good scaling"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Complex setup"
+          - "Limited ecosystem"
+
+  - name: "Time-Series Databases"
+    description: "Specialized databases optimized for time-series data storage and querying"
+    category: "timeseries"
+    tools:
+      - name: "InfluxDB"
+        status: "popular"
+        started: 2013
+        peak_year: 2022
+        description: "Time-series database designed for high-write and query loads"
+        pros:
+          - "Excellent for time-series"
+          - "Good performance"
+          - "Easy to use"
+          - "Good ecosystem"
+          - "Open source option"
+        cons:
+          - "Limited general-purpose use"
+          - "Complex clustering"
+          - "Not suitable for big data"
+          - "Limited query language"
+      
+      - name: "Prometheus"
+        status: "popular"
+        started: 2012
+        peak_year: 2022
+        description: "Systems monitoring and alerting toolkit"
+        pros:
+          - "Excellent monitoring"
+          - "Good query language"
+          - "Wide ecosystem"
+          - "Open source"
+          - "Good for metrics"
+        cons:
+          - "Limited general-purpose use"
+          - "Not suitable for big data"
+          - "Limited data retention"
+          - "Monitoring focused"
+      
+      - name: "OpenTSDB"
+        status: "active"
+        started: 2011
+        peak_year: 2018
+        description: "Distributed time-series database built on HBase"
+        pros:
+          - "Good scalability"
+          - "HBase integration"
+          - "Good performance"
+          - "Open source"
+        cons:
+          - "HBase dependency"
+          - "Complex setup"
+          - "Limited ecosystem"
+          - "Not actively developed"
+      
+      - name: "QuestDB"
+        status: "emerging"
+        started: 2019
+        peak_year: 2023
+        description: "High-performance time-series database with SQL support"
+        pros:
+          - "Excellent performance"
+          - "SQL support"
+          - "Good compression"
+          - "Open source"
+        cons:
+          - "Newer platform"
+          - "Limited ecosystem"
+          - "Smaller community"
+          - "Limited features"
+
+  - name: "Event Stores"
+    description: "Databases designed for storing and querying event streams"
+    category: "events"
+    tools:
+      - name: "EventStoreDB"
+        status: "active"
+        started: 2011
+        peak_year: 2020
+        description: "Event sourcing database with stream processing capabilities"
+        pros:
+          - "Event sourcing support"
+          - "Good performance"
+          - "Stream processing"
+          - "Good documentation"
+        cons:
+          - "Limited ecosystem"
+          - "Complex setup"
+          - "Not suitable for analytics"
+          - "Limited query capabilities"
+      
+      - name: "Apache Pulsar"
+        status: "emerging"
+        started: 2016
+        peak_year: 2023
+        description: "Cloud-native distributed messaging and streaming platform"
+        pros:
+          - "Cloud-native architecture"
+          - "Multi-tenancy support"
+          - "Good performance"
+          - "Flexible messaging models"
+        cons:
+          - "Newer platform"
+          - "Smaller community"
+          - "Complex setup"
+          - "Limited ecosystem"
+      
+      - name: "Apache Kafka"
+        status: "popular"
+        started: 2011
+        peak_year: 2023
+        description: "Distributed streaming platform for building real-time data pipelines"
+        pros:
+          - "High throughput"
+          - "Excellent durability"
+          - "Rich ecosystem"
+          - "Industry standard"
+          - "Good for event streaming"
+        cons:
+          - "Complex operational overhead"
+          - "Steep learning curve"
+          - "Resource intensive"
+          - "Limited query capabilities"
+      
+      - name: "NATS"
+        status: "active"
+        started: 2010
+        peak_year: 2020
+        description: "Cloud-native messaging system for distributed systems"
+        pros:
+          - "Lightweight"
+          - "Good performance"
+          - "Simple setup"
+          - "Good for microservices"
+        cons:
+          - "Limited persistence"
+          - "Not suitable for big data"
+          - "Limited query capabilities"
+          - "Basic features only"

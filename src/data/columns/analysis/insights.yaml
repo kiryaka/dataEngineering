@@ -1,0 +1,323 @@
+section_name: "Insights"
+items:
+  - name: "Business Intelligence"
+    description: "Platforms for transforming data into actionable business insights"
+    category: "bi"
+    tools:
+      - name: "Tableau"
+        status: "popular"
+        started: 2003
+        peak_year: 2020
+        description: "Data visualization and business intelligence platform"
+        pros:
+          - "Excellent visualization capabilities"
+          - "Intuitive user interface"
+          - "Multiple data source support"
+          - "Good community"
+          - "Rich feature set"
+        cons:
+          - "Salesforce vendor lock-in"
+          - "Expensive licensing"
+          - "Limited automation"
+          - "Not suitable for big data"
+          - "Complex for simple use cases"
+      
+      - name: "Power BI"
+        status: "popular"
+        started: 2013
+        peak_year: 2022
+        description: "Microsoft's business analytics service"
+        pros:
+          - "Good Microsoft integration"
+          - "Reasonable pricing"
+          - "Good user interface"
+          - "Excel integration"
+          - "Cloud and on-premise options"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited advanced features"
+          - "Not suitable for big data"
+          - "Limited customization"
+          - "Basic visualization options"
+      
+      - name: "QlikView/Qlik Sense"
+        status: "active"
+        started: 1993
+        peak_year: 2015
+        description: "Business intelligence and data visualization platform"
+        pros:
+          - "Good in-memory processing"
+          - "Rich visualization options"
+          - "Good performance"
+          - "Multiple deployment options"
+          - "Good for complex analytics"
+        cons:
+          - "Expensive licensing"
+          - "Vendor lock-in"
+          - "Complex setup"
+          - "Limited modern features"
+          - "Steep learning curve"
+      
+      - name: "Looker"
+        status: "active"
+        started: 2012
+        peak_year: 2020
+        description: "Modern business intelligence platform with data modeling"
+        pros:
+          - "Modern architecture"
+          - "Good data modeling"
+          - "SQL-based approach"
+          - "Good integration options"
+          - "Cloud-native"
+        cons:
+          - "Google vendor lock-in"
+          - "Expensive"
+          - "Limited visualization options"
+          - "Complex for simple use cases"
+          - "SQL knowledge required"
+      
+      - name: "MicroStrategy"
+        status: "active"
+        started: 1989
+        peak_year: 2005
+        description: "Enterprise business intelligence platform"
+        pros:
+          - "Enterprise features"
+          - "Good performance"
+          - "Multiple deployment options"
+          - "Professional support"
+          - "Mature platform"
+        cons:
+          - "Very expensive"
+          - "Vendor lock-in"
+          - "Outdated interface"
+          - "Complex setup"
+          - "Limited modern features"
+
+  - name: "Data Discovery"
+    description: "Tools for exploring and discovering patterns in data"
+    category: "discovery"
+    tools:
+      - name: "Apache Zeppelin"
+        status: "active"
+        started: 2014
+        peak_year: 2019
+        description: "Web-based notebook for data analytics and visualization"
+        pros:
+          - "Open source"
+          - "Multiple language support"
+          - "Good visualization"
+          - "Collaborative features"
+          - "Big data integration"
+        cons:
+          - "Complex setup"
+          - "Limited enterprise features"
+          - "Not actively developed"
+          - "Steep learning curve"
+          - "Limited documentation"
+      
+      - name: "Jupyter Notebooks"
+        status: "popular"
+        started: 2014
+        peak_year: 2020
+        description: "Web-based interactive computing environment"
+        pros:
+          - "Multiple language support"
+          - "Excellent documentation"
+          - "Rich ecosystem"
+          - "Easy to use"
+          - "Great for education"
+        cons:
+          - "Not suitable for big data"
+          - "Limited collaboration"
+          - "Security concerns"
+          - "Not enterprise-ready"
+          - "Limited automation"
+      
+      - name: "Databricks Notebooks"
+        status: "popular"
+        started: 2013
+        peak_year: 2022
+        description: "Collaborative notebooks for big data analytics"
+        pros:
+          - "Big data integration"
+          - "Collaborative features"
+          - "Good performance"
+          - "Multiple language support"
+          - "Enterprise features"
+        cons:
+          - "Databricks vendor lock-in"
+          - "Expensive"
+          - "Complex setup"
+          - "Limited customization"
+          - "Cloud-only"
+      
+      - name: "Google Colab"
+        status: "popular"
+        started: 2017
+        peak_year: 2022
+        description: "Cloud-based Jupyter notebook environment"
+        pros:
+          - "Free tier available"
+          - "Google integration"
+          - "Good performance"
+          - "Easy setup"
+          - "Good for education"
+        cons:
+          - "Google vendor lock-in"
+          - "Limited resources on free tier"
+          - "Not suitable for big data"
+          - "Limited enterprise features"
+          - "Privacy concerns"
+
+  - name: "Anomaly Detection"
+    description: "Tools for identifying unusual patterns and outliers in data"
+    category: "detection"
+    tools:
+      - name: "Isolation Forest"
+        status: "active"
+        started: 2008
+        peak_year: 2018
+        description: "Algorithm for detecting anomalies in high-dimensional data"
+        pros:
+          - "Good performance"
+          - "Easy to implement"
+          - "Multiple language support"
+          - "Good for high-dimensional data"
+          - "Robust algorithm"
+        cons:
+          - "Limited interpretability"
+          - "Not suitable for all data types"
+          - "Parameter tuning required"
+          - "Limited automation"
+          - "Not enterprise-ready"
+      
+      - name: "One-Class SVM"
+        status: "active"
+        started: 2001
+        peak_year: 2015
+        description: "Support vector machine for anomaly detection"
+        pros:
+          - "Good theoretical foundation"
+          - "Multiple implementations"
+          - "Good for complex boundaries"
+          - "Robust algorithm"
+          - "Well documented"
+        cons:
+          - "Complex parameter tuning"
+          - "Not suitable for big data"
+          - "Limited interpretability"
+          - "Steep learning curve"
+          - "Not enterprise-ready"
+      
+      - name: "DBSCAN"
+        status: "active"
+        started: 1996
+        peak_year: 2010
+        description: "Density-based clustering algorithm for outlier detection"
+        pros:
+          - "Good for spatial data"
+          - "No parameter tuning required"
+          - "Multiple implementations"
+          - "Good for clustering"
+          - "Robust algorithm"
+        cons:
+          - "Not suitable for high-dimensional data"
+          - "Limited interpretability"
+          - "Not suitable for big data"
+          - "Limited automation"
+          - "Not enterprise-ready"
+      
+      - name: "Monte Carlo"
+        status: "emerging"
+        started: 2019
+        peak_year: 2023
+        description: "Data observability platform with automated anomaly detection"
+        pros:
+          - "ML-powered detection"
+          - "Real-time monitoring"
+          - "Good integration options"
+          - "Modern architecture"
+          - "Enterprise features"
+        cons:
+          - "Newer company"
+          - "Expensive for small teams"
+          - "Limited customization"
+          - "Vendor lock-in"
+          - "Unproven long-term"
+
+  - name: "Pattern Recognition"
+    description: "Tools for identifying and analyzing patterns in complex datasets"
+    category: "patterns"
+    tools:
+      - name: "Scikit-learn"
+        status: "popular"
+        started: 2007
+        peak_year: 2020
+        description: "Machine learning library for Python"
+        pros:
+          - "Excellent documentation"
+          - "Rich algorithm library"
+          - "Easy to use"
+          - "Good performance"
+          - "Active development"
+        cons:
+          - "Not suitable for big data"
+          - "Limited deep learning"
+          - "Single-threaded"
+          - "Memory limitations"
+          - "Limited enterprise features"
+      
+      - name: "R (caret package)"
+        status: "popular"
+        started: 2007
+        peak_year: 2015
+        description: "Classification and regression training in R"
+        pros:
+          - "Comprehensive algorithms"
+          - "Excellent documentation"
+          - "Academic standard"
+          - "Rich functionality"
+          - "Good for research"
+        cons:
+          - "R language dependency"
+          - "Memory limitations"
+          - "Not suitable for big data"
+          - "Steep learning curve"
+          - "Limited enterprise adoption"
+      
+      - name: "Weka"
+        status: "active"
+        started: 1993
+        peak_year: 2005
+        description: "Machine learning software for data mining"
+        pros:
+          - "Open source"
+          - "Good for education"
+          - "Multiple algorithms"
+          - "Visual interface"
+          - "Java-based"
+        cons:
+          - "Outdated interface"
+          - "Limited modern algorithms"
+          - "Not suitable for big data"
+          - "Limited enterprise features"
+          - "Not actively developed"
+      
+      - name: "RapidMiner"
+        status: "active"
+        started: 2001
+        peak_year: 2015
+        description: "Data science platform for machine learning"
+        pros:
+          - "Visual workflow design"
+          - "Good for beginners"
+          - "Multiple algorithms"
+          - "Good documentation"
+          - "Enterprise features"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Limited customization"
+          - "Not suitable for big data"
+          - "Complex licensing"

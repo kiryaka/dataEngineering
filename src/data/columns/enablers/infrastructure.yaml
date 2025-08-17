@@ -1,0 +1,421 @@
+section_name: "Infrastructure"
+items:
+  - name: "Cloud Platforms"
+    description: "Major cloud computing platforms for data infrastructure"
+    category: "cloud"
+    tools:
+      - name: "AWS (Amazon Web Services)"
+        status: "popular"
+        started: 2006
+        peak_year: 2023
+        description: "Comprehensive cloud computing platform with extensive data services"
+        pros:
+          - "Extensive service portfolio"
+          - "Excellent scalability"
+          - "Global presence"
+          - "Good documentation"
+          - "Professional support"
+          - "Mature platform"
+          - "Rich ecosystem"
+        cons:
+          - "AWS vendor lock-in"
+          - "Complex pricing"
+          - "Expensive for large scale"
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited on-premise option"
+      
+      - name: "Microsoft Azure"
+        status: "popular"
+        started: 2010
+        peak_year: 2022
+        description: "Microsoft's cloud computing platform with enterprise focus"
+        pros:
+          - "Good Microsoft integration"
+          - "Enterprise features"
+          - "Good scalability"
+          - "Good documentation"
+          - "Professional support"
+          - "Hybrid cloud options"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Complex pricing"
+          - "Expensive for large scale"
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited on-premise option"
+      
+      - name: "Google Cloud Platform"
+        status: "popular"
+        started: 2008
+        peak_year: 2022
+        description: "Google's cloud computing platform with AI/ML focus"
+        pros:
+          - "Excellent AI/ML services"
+          - "Good performance"
+          - "Good scalability"
+          - "Good documentation"
+          - "Professional support"
+          - "Modern architecture"
+        cons:
+          - "Google vendor lock-in"
+          - "Complex pricing"
+          - "Expensive for large scale"
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited on-premise option"
+      
+      - name: "IBM Cloud"
+        status: "active"
+        started: 2011
+        peak_year: 2018
+        description: "IBM's cloud computing platform with enterprise focus"
+        pros:
+          - "Enterprise features"
+          - "Good security"
+          - "Professional support"
+          - "Good documentation"
+          - "Hybrid cloud options"
+          - "Mature platform"
+        cons:
+          - "IBM vendor lock-in"
+          - "Complex pricing"
+          - "Expensive for large scale"
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited on-premise option"
+      
+      - name: "Oracle Cloud"
+        status: "active"
+        started: 2016
+        peak_year: 2020
+        description: "Oracle's cloud computing platform with database focus"
+        pros:
+          - "Good Oracle integration"
+          - "Enterprise features"
+          - "Good security"
+          - "Professional support"
+          - "Good documentation"
+          - "Hybrid cloud options"
+        cons:
+          - "Oracle vendor lock-in"
+          - "Complex pricing"
+          - "Expensive for large scale"
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited on-premise option"
+
+  - name: "Container Orchestration"
+    description: "Platforms for managing and orchestrating containerized applications"
+    category: "containers"
+    tools:
+      - name: "Kubernetes"
+        status: "popular"
+        started: 2014
+        peak_year: 2023
+        description: "Open source container orchestration platform"
+        pros:
+          - "Industry standard"
+          - "Excellent scalability"
+          - "Rich ecosystem"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+          - "Multi-cloud support"
+        cons:
+          - "Complex setup and management"
+          - "Steep learning curve"
+          - "Resource intensive"
+          - "Limited enterprise features"
+          - "Not suitable for simple deployments"
+          - "Limited automation"
+      
+      - name: "Docker Swarm"
+        status: "active"
+        started: 2014
+        peak_year: 2018
+        description: "Docker's native clustering and orchestration solution"
+        pros:
+          - "Easy to use"
+          - "Good Docker integration"
+          - "Simple setup"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+        cons:
+          - "Limited features"
+          - "Not suitable for complex deployments"
+          - "Limited scalability"
+          - "Limited enterprise features"
+          - "Not suitable for production"
+          - "Limited ecosystem"
+      
+      - name: "Apache Mesos"
+        status: "deprecated"
+        started: 2009
+        peak_year: 2015
+        description: "Distributed systems kernel for cluster management"
+        pros:
+          - "Good scalability"
+          - "Multiple frameworks"
+          - "Good performance"
+          - "Good documentation"
+          - "Mature platform"
+          - "No vendor lock-in"
+        cons:
+          - "No longer actively developed"
+          - "Limited ecosystem"
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+          - "Outdated architecture"
+      
+      - name: "Amazon ECS"
+        status: "active"
+        started: 2015
+        peak_year: 2020
+        description: "AWS managed container orchestration service"
+        pros:
+          - "Fully managed service"
+          - "Good AWS integration"
+          - "Easy setup"
+          - "Good documentation"
+          - "Good for AWS ecosystem"
+          - "Good scalability"
+        cons:
+          - "AWS vendor lock-in"
+          - "Limited customization"
+          - "Expensive for large scale"
+          - "Not suitable for multi-cloud"
+          - "Limited enterprise features"
+          - "Complex pricing"
+      
+      - name: "Azure Kubernetes Service"
+        status: "active"
+        started: 2017
+        peak_year: 2022
+        description: "Microsoft's managed Kubernetes service"
+        pros:
+          - "Fully managed service"
+          - "Good Azure integration"
+          - "Easy setup"
+          - "Good documentation"
+          - "Good for Azure ecosystem"
+          - "Good scalability"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited customization"
+          - "Expensive for large scale"
+          - "Not suitable for multi-cloud"
+          - "Limited enterprise features"
+          - "Complex pricing"
+
+  - name: "Infrastructure as Code"
+    description: "Tools for managing infrastructure through code and automation"
+    category: "iac"
+    tools:
+      - name: "Terraform"
+        status: "popular"
+        started: 2014
+        peak_year: 2023
+        description: "Open source infrastructure as code tool"
+        pros:
+          - "Multi-cloud support"
+          - "Excellent documentation"
+          - "Rich ecosystem"
+          - "Active community"
+          - "No vendor lock-in"
+          - "Good for complex infrastructure"
+          - "State management"
+        cons:
+          - "Steep learning curve"
+          - "Complex for simple infrastructure"
+          - "Limited enterprise features"
+          - "Not suitable for simple deployments"
+          - "Limited automation"
+          - "Resource intensive"
+      
+      - name: "AWS CloudFormation"
+        status: "active"
+        started: 2011
+        peak_year: 2018
+        description: "AWS service for infrastructure as code"
+        pros:
+          - "Good AWS integration"
+          - "Easy setup"
+          - "Good documentation"
+          - "Good for AWS ecosystem"
+          - "Good for simple infrastructure"
+          - "Good automation"
+        cons:
+          - "AWS vendor lock-in"
+          - "Limited multi-cloud support"
+          - "Complex for complex infrastructure"
+          - "Limited enterprise features"
+          - "Not suitable for complex deployments"
+          - "Limited customization"
+      
+      - name: "Azure Resource Manager"
+        status: "active"
+        started: 2014
+        peak_year: 2018
+        description: "Microsoft's infrastructure as code service"
+        pros:
+          - "Good Azure integration"
+          - "Easy setup"
+          - "Good documentation"
+          - "Good for Azure ecosystem"
+          - "Good for simple infrastructure"
+          - "Good automation"
+        cons:
+          - "Microsoft vendor lock-in"
+          - "Limited multi-cloud support"
+          - "Complex for complex infrastructure"
+          - "Limited enterprise features"
+          - "Not suitable for complex deployments"
+          - "Limited customization"
+      
+      - name: "Ansible"
+        status: "popular"
+        started: 2012
+        peak_year: 2018
+        description: "Open source automation platform for configuration management"
+        pros:
+          - "Easy to learn"
+          - "Agentless architecture"
+          - "Good documentation"
+          - "Active community"
+          - "No vendor lock-in"
+          - "Good for simple automation"
+        cons:
+          - "Limited infrastructure provisioning"
+          - "Not suitable for complex infrastructure"
+          - "Limited enterprise features"
+          - "Not suitable for complex deployments"
+          - "Limited scalability"
+          - "Limited automation"
+      
+      - name: "Chef"
+        status: "deprecated"
+        started: 2008
+        peak_year: 2015
+        description: "Configuration management tool for infrastructure automation"
+        pros:
+          - "Good for configuration management"
+          - "Good documentation"
+          - "Mature platform"
+          - "Good for simple automation"
+          - "No vendor lock-in"
+          - "Good for simple deployments"
+        cons:
+          - "No longer actively developed"
+          - "Limited infrastructure provisioning"
+          - "Not suitable for complex infrastructure"
+          - "Limited enterprise features"
+          - "Not suitable for complex deployments"
+          - "Outdated architecture"
+
+  - name: "Monitoring & Observability"
+    description: "Tools for monitoring infrastructure performance and health"
+    category: "monitoring"
+    tools:
+      - name: "Prometheus"
+        status: "popular"
+        started: 2012
+        peak_year: 2023
+        description: "Open source monitoring and alerting toolkit"
+        pros:
+          - "Excellent metrics collection"
+          - "Good alerting"
+          - "Rich ecosystem"
+          - "Active community"
+          - "No vendor lock-in"
+          - "Good for cloud-native"
+          - "Time-series database"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+          - "Not suitable for simple monitoring"
+          - "Limited automation"
+          - "Resource intensive"
+      
+      - name: "Grafana"
+        status: "popular"
+        started: 2014
+        peak_year: 2023
+        description: "Open source analytics and monitoring solution"
+        pros:
+          - "Excellent visualization"
+          - "Multiple data sources"
+          - "Good alerting"
+          - "Active community"
+          - "No vendor lock-in"
+          - "Good for time series"
+        cons:
+          - "Complex setup"
+          - "Steep learning curve"
+          - "Limited enterprise features"
+          - "Not suitable for simple monitoring"
+          - "Limited automation"
+          - "Resource intensive"
+      
+      - name: "Datadog"
+        status: "popular"
+        started: 2010
+        peak_year: 2022
+        description: "Monitoring and analytics platform for cloud applications"
+        pros:
+          - "Excellent monitoring"
+          - "Good visualization"
+          - "Multiple integrations"
+          - "Good performance"
+          - "Cloud-native"
+          - "Good for DevOps"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Limited customization"
+          - "Complex pricing"
+          - "Not suitable for simple monitoring"
+          - "Limited on-premise option"
+      
+      - name: "New Relic"
+        status: "active"
+        started: 2008
+        peak_year: 2018
+        description: "Application performance monitoring platform"
+        pros:
+          - "Good APM features"
+          - "Good visualization"
+          - "Multiple integrations"
+          - "Good performance"
+          - "Cloud-native"
+          - "Good for developers"
+        cons:
+          - "Expensive"
+          - "Vendor lock-in"
+          - "Limited customization"
+          - "Complex setup"
+          - "Not suitable for simple monitoring"
+          - "Limited on-premise option"
+      
+      - name: "Splunk"
+        status: "active"
+        started: 2003
+        peak_year: 2015
+        description: "Platform for searching, monitoring, and analyzing machine data"
+        pros:
+          - "Excellent search capabilities"
+          - "Good visualization"
+          - "Multiple data sources"
+          - "Good performance"
+          - "Enterprise features"
+          - "Good for logs"
+        cons:
+          - "Very expensive"
+          - "Vendor lock-in"
+          - "Complex setup"
+          - "Not suitable for simple monitoring"
+          - "Limited customization"
+          - "Steep learning curve"
