@@ -1,0 +1,22 @@
+Feature,AWS DMS,Confluent Connect,Debezium,Oracle GoldenGate
+Platform Type,Cloud migration service,Streaming platform,Open-source CDC,Enterprise CDC
+Deployment Model,AWS cloud service,Self-hosted + cloud,Self-hosted + cloud,On-premise + cloud
+License,Pay-per-use,Apache 2.0 (free),Apache 2.0 (free),Proprietary (enterprise)
+Supported Databases,Multiple RDS + Aurora,Multiple databases,Multiple databases,Oracle + enterprise
+Real-time Processing,Yes (continuous replication),Yes (streaming),Yes (streaming),Yes (real-time)
+Latency,Low (cloud-optimized),Very low (streaming),Very low (streaming),Very low (optimized)
+Scalability,Managed (auto-scaling),Horizontal scaling,Horizontal scaling,Enterprise scaling
+Fault Tolerance,High (AWS managed),High (Kafka-based),High (Kafka-based),High (enterprise)
+Data Transformation,Limited (basic mapping),Good (Kafka Connect),Good (Kafka Connect),Advanced (enterprise)
+Monitoring,AWS CloudWatch,Confluent Control Center,Basic monitoring,Enterprise monitoring
+Cost,Pay-per-use + data transfer,Free + infrastructure,Free + infrastructure,Expensive licensing
+Learning Curve,Moderate (AWS),Steep (Kafka),Steep (Kafka),Steep (enterprise)
+Integration,AWS ecosystem,Kafka ecosystem,Kafka ecosystem,Enterprise ecosystem
+Schema Evolution,Limited support,Excellent (Schema Registry),Excellent (Schema Registry),Advanced support
+Data Validation,Basic validation,Advanced validation,Advanced validation,Enterprise validation
+Performance Impact,Minimal (read replicas),Minimal (log-based),Minimal (log-based),Minimal (log-based)
+Security,Encryption + IAM,Encryption + authentication,Encryption + authentication,Enterprise security
+Backup & Recovery,AWS managed,Manual configuration,Manual configuration,Enterprise managed
+Strengths,AWS managed service simple setup,Open source streaming platform,Open source streaming platform,Enterprise-grade comprehensive
+Weaknesses,AWS lock-in limited customization,Complex Kafka setup,Complex Kafka setup,Expensive vendor lock-in
+Best For,AWS cloud migrations,Streaming data pipelines,Open source streaming,Enterprise Oracle environments

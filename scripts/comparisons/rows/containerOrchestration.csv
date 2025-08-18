@@ -1,0 +1,22 @@
+Feature,Amazon ECS,Apache Mesos,Azure Kubernetes Service,Docker Swarm,Kubernetes
+Platform Type,Container orchestration service,Cluster management,Container orchestration service,Container orchestration,Container orchestration
+Deployment Model,Cloud (AWS),On-premise + cloud,Cloud (Azure),On-premise + cloud,On-premise + cloud
+License,Proprietary (AWS),Apache 2.0 (free),Proprietary (Azure),Apache 2.0 (free),Apache 2.0 (free)
+Scalability,High (auto-scaling),Very high (resource efficiency),High (auto-scaling),Moderate (simple scaling),Very high (horizontal scaling)
+Learning Curve,Moderate (AWS ecosystem),Steep (distributed systems),Moderate (Azure ecosystem),Easy (Docker native),Steep (complex concepts)
+Community Support,Good (AWS community),Limited (declining),Good (Azure community),Good (Docker community),Excellent (large community)
+Cost Model,Pay-per-use + compute,Free + infrastructure,Pay-per-use + compute,Free + infrastructure,Free + infrastructure
+Service Discovery,Integrated (AWS),Manual configuration,Integrated (Azure),Built-in (Docker),Built-in (DNS)
+Load Balancing,Integrated (ALB/NLB),Manual configuration,Integrated (Azure LB),Built-in (Docker),Built-in (services)
+Auto-scaling,Automatic (AWS),Manual configuration,Automatic (Azure),Limited (manual),Automatic (HPA)
+Resource Management,Managed (AWS),Advanced (Mesos),Managed (Azure),Basic (Docker),Advanced (scheduling)
+Networking,Integrated (VPC),Manual configuration,Integrated (Azure VNet),Built-in (Docker),Advanced (CNI)
+Storage,Integrated (EBS),Manual configuration,Integrated (Azure Disk),Basic (volumes),Advanced (PV/PVC)
+Security,Integrated (IAM),Manual configuration,Integrated (Azure AD),Basic (Docker),Advanced (RBAC)
+Monitoring,CloudWatch integration,Manual configuration,Azure Monitor integration,Basic (Docker),Advanced (Prometheus)
+Logging,CloudWatch Logs,Manual configuration,Azure Monitor Logs,Basic (Docker),Advanced (ELK)
+API Access,REST API + SDKs,REST API,REST API + SDKs,REST API,REST API + SDKs
+Integration,AWS ecosystem,Open source ecosystem,Azure ecosystem,Docker ecosystem,Multi-cloud ecosystem
+Strengths,AWS integration managed service,High scalability resource efficiency,Azure integration managed service,Simple setup Docker integration,Industry standard extensive ecosystem
+Weaknesses,AWS lock-in,Complex setup declining adoption,Azure lock-in,Limited features,Complex setup
+Best For,AWS shops managed orchestration,High scalability resource efficiency,Azure shops managed orchestration,Simple container orchestration,Industry standard container orchestration

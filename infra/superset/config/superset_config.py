@@ -12,7 +12,7 @@ SUPERSET_WEBSERVER_PORT = 8088
 # and encrypting sensitive information on the database
 # Make sure you are changing this key for your deployment with a strong key.
 # You can generate a strong key using `openssl rand -base64 42`
-SECRET_KEY = 'supersecretkey'
+SECRET_KEY = 'your-super-secret-key-change-this-in-production-123456789'
 
 # The SQLAlchemy connection string to your database backend
 # This connection defines the path to the database that stores your
@@ -42,3 +42,7 @@ CACHE_DEFAULT_TIMEOUT = 300
 
 # Timeout duration for the cache key (in seconds)
 CACHE_KEY_TIMEOUT = 300
+
+# Disable the warning about deprecated pkg_resources
+import warnings
+warnings.filterwarnings("ignore", category=UserWarning, module="pkg_resources")

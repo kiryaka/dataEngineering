@@ -1,4 +1,3 @@
-# Infrastructure components for data platforms
 section_name: Infrastructure
 items:
   - name: Cloud Platforms
@@ -8,39 +7,104 @@ items:
       - name: AWS (Amazon Web Services)
         status: popular
         started: 2006
-        peak_year: "*"
+        peak_year: '*'
         description: Comprehensive cloud computing platform with extensive data services
-        pros: ["Extensive service portfolio", "Excellent scalability", "Global presence", "Good documentation", "Professional support", "Mature platform", "Rich ecosystem"]
-        cons: ["AWS vendor lock-in", "Complex pricing", "Expensive for large scale", "Complex setup", "Steep learning curve", "Limited on-premise option"]
+        pros:
+          - Extensive service portfolio
+          - Excellent scalability
+          - Global presence
+          - Good documentation
+          - Professional support
+          - Mature platform
+          - Rich ecosystem
+        cons:
+          - AWS vendor lock-in
+          - Complex pricing
+          - Expensive for large scale
+          - Complex setup
+          - Steep learning curve
+          - Limited on-premise option
+        trends_id: null
       - name: Microsoft Azure
         status: popular
         started: 2010
         peak_year: 2022
         description: Microsoft's cloud computing platform with enterprise focus
-        pros: ["Good Microsoft integration", "Enterprise features", "Good scalability", "Good documentation", "Professional support", "Hybrid cloud options"]
-        cons: ["Microsoft vendor lock-in", "Complex pricing", "Expensive for large scale", "Complex setup", "Steep learning curve", "Limited on-premise option"]
+        pros:
+          - Good Microsoft integration
+          - Enterprise features
+          - Good scalability
+          - Good documentation
+          - Professional support
+          - Hybrid cloud options
+        cons:
+          - Microsoft vendor lock-in
+          - Complex pricing
+          - Expensive for large scale
+          - Complex setup
+          - Steep learning curve
+          - Limited on-premise option
+        trends_id: null
       - name: Google Cloud Platform
         status: popular
         started: 2008
         peak_year: 2022
         description: Google's cloud computing platform with AI/ML focus
-        pros: ["Excellent AI/ML services", "Good performance", "Good scalability", "Good documentation", "Professional support", "Modern architecture"]
-        cons: ["Google vendor lock-in", "Complex pricing", "Expensive for large scale", "Complex setup", "Steep learning curve", "Limited on-premise option"]
+        pros:
+          - Excellent AI/ML services
+          - Good performance
+          - Good scalability
+          - Good documentation
+          - Professional support
+          - Modern architecture
+        cons:
+          - Google vendor lock-in
+          - Complex pricing
+          - Expensive for large scale
+          - Complex setup
+          - Steep learning curve
+          - Limited on-premise option
+        trends_id: null
       - name: IBM Cloud
         status: active
         started: 2011
         peak_year: 2018
         description: IBM's cloud computing platform with enterprise focus
-        pros: ["Enterprise features", "Good security", "Professional support", "Good documentation", "Hybrid cloud options", "Mature platform"]
-        cons: ["IBM vendor lock-in", "Complex pricing", "Expensive for large scale", "Complex setup", "Steep learning curve", "Limited on-premise option"]
+        pros:
+          - Enterprise features
+          - Good security
+          - Professional support
+          - Good documentation
+          - Hybrid cloud options
+          - Mature platform
+        cons:
+          - IBM vendor lock-in
+          - Complex pricing
+          - Expensive for large scale
+          - Complex setup
+          - Steep learning curve
+          - Limited on-premise option
+        trends_id: null
       - name: Oracle Cloud
         status: active
         started: 2016
         peak_year: 2020
         description: Oracle's cloud computing platform with database focus
-        pros: ["Good Oracle integration", "Enterprise features", "Good security", "Professional support", "Good documentation", "Hybrid cloud options"]
-        cons: ["Oracle vendor lock-in", "Complex pricing", "Expensive for large scale", "Complex setup", "Steep learning curve", "Limited on-premise option"]
-
+        pros:
+          - Good Oracle integration
+          - Enterprise features
+          - Good security
+          - Professional support
+          - Good documentation
+          - Hybrid cloud options
+        cons:
+          - Oracle vendor lock-in
+          - Complex pricing
+          - Expensive for large scale
+          - Complex setup
+          - Steep learning curve
+          - Limited on-premise option
+        trends_id: null
   - name: Hadoop Ecosystem
     description: Historically important big data processing ecosystem
     category: infrastructure
@@ -50,30 +114,81 @@ items:
         started: 2006
         peak_year: 2018
         description: Distributed processing framework for big data
-        pros: ["Revolutionary for big data", "Open source", "Scalable architecture", "Rich ecosystem", "Industry standard", "Good community"]
-        cons: ["Complex setup", "Resource intensive", "Limited real-time processing", "Steep learning curve", "Outdated architecture", "Not actively developed"]
+        pros:
+          - Revolutionary for big data
+          - Open source
+          - Scalable architecture
+          - Rich ecosystem
+          - Industry standard
+          - Good community
+        cons:
+          - Complex setup
+          - Resource intensive
+          - Limited real-time processing
+          - Steep learning curve
+          - Outdated architecture
+          - Not actively developed
+        trends_id: null
       - name: Cloudera
         status: deprecated
         started: 2008
         peak_year: 2018
         description: Enterprise Hadoop distribution and management platform
-        pros: ["Enterprise Hadoop", "Professional support", "Good management tools", "Mature platform", "Good documentation", "Enterprise features"]
-        cons: ["Expensive licensing", "Vendor lock-in", "Complex setup", "Outdated technology", "Limited modern features", "Not actively developed"]
+        pros:
+          - Enterprise Hadoop
+          - Professional support
+          - Good management tools
+          - Mature platform
+          - Good documentation
+          - Enterprise features
+        cons:
+          - Expensive licensing
+          - Vendor lock-in
+          - Complex setup
+          - Outdated technology
+          - Limited modern features
+          - Not actively developed
+        trends_id: null
       - name: Hortonworks
         status: deprecated
         started: 2011
         peak_year: 2018
         description: Open source Hadoop distribution and services
-        pros: ["Open source Hadoop", "Good community", "Professional services", "Good documentation", "Enterprise support", "No vendor lock-in"]
-        cons: ["Complex setup", "Limited enterprise features", "Outdated technology", "Not actively developed", "Steep learning curve", "Limited modern integration"]
+        pros:
+          - Open source Hadoop
+          - Good community
+          - Professional services
+          - Good documentation
+          - Enterprise support
+          - No vendor lock-in
+        cons:
+          - Complex setup
+          - Limited enterprise features
+          - Outdated technology
+          - Not actively developed
+          - Steep learning curve
+          - Limited modern integration
+        trends_id: null
       - name: MapR
         status: deprecated
         started: 2009
         peak_year: 2018
         description: Enterprise Hadoop distribution with proprietary extensions
-        pros: ["Enterprise features", "Good performance", "Professional support", "Good documentation", "Mature platform", "Advanced features"]
-        cons: ["Very expensive", "Vendor lock-in", "Proprietary extensions", "Complex setup", "Outdated technology", "Not actively developed"]
-
+        pros:
+          - Enterprise features
+          - Good performance
+          - Professional support
+          - Good documentation
+          - Mature platform
+          - Advanced features
+        cons:
+          - Very expensive
+          - Vendor lock-in
+          - Proprietary extensions
+          - Complex setup
+          - Outdated technology
+          - Not actively developed
+        trends_id: null
   - name: Container Orchestration
     description: Container management and orchestration platforms
     category: infrastructure
@@ -81,39 +196,104 @@ items:
       - name: Kubernetes
         status: popular
         started: 2014
-        peak_year: "*"
+        peak_year: '*'
         description: Open source container orchestration platform
-        pros: ["Industry standard", "Excellent scalability", "Rich ecosystem", "Good documentation", "Active community", "No vendor lock-in", "Multi-cloud support"]
-        cons: ["Complex setup and management", "Steep learning curve", "Resource intensive", "Limited enterprise features", "Not suitable for simple deployments", "Limited automation"]
+        pros:
+          - Industry standard
+          - Excellent scalability
+          - Rich ecosystem
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Multi-cloud support
+        cons:
+          - Complex setup and management
+          - Steep learning curve
+          - Resource intensive
+          - Limited enterprise features
+          - Not suitable for simple deployments
+          - Limited automation
+        trends_id: null
       - name: Docker Swarm
         status: active
         started: 2014
         peak_year: 2018
         description: Docker's native clustering and orchestration solution
-        pros: ["Easy to use", "Good Docker integration", "Simple setup", "Good documentation", "Active community", "No vendor lock-in"]
-        cons: ["Limited features", "Not suitable for complex deployments", "Limited scalability", "Limited enterprise features", "Not suitable for production", "Limited ecosystem"]
+        pros:
+          - Easy to use
+          - Good Docker integration
+          - Simple setup
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+        cons:
+          - Limited features
+          - Not suitable for complex deployments
+          - Limited scalability
+          - Limited enterprise features
+          - Not suitable for production
+          - Limited ecosystem
+        trends_id: null
       - name: Apache Mesos
         status: deprecated
         started: 2009
         peak_year: 2015
         description: Distributed systems kernel for cluster management
-        pros: ["Good scalability", "Multiple frameworks", "Good performance", "Good documentation", "Mature platform", "No vendor lock-in"]
-        cons: ["No longer actively developed", "Limited ecosystem", "Complex setup", "Steep learning curve", "Limited enterprise features", "Outdated architecture"]
+        pros:
+          - Good scalability
+          - Multiple frameworks
+          - Good performance
+          - Good documentation
+          - Mature platform
+          - No vendor lock-in
+        cons:
+          - No longer actively developed
+          - Limited ecosystem
+          - Complex setup
+          - Steep learning curve
+          - Limited enterprise features
+          - Outdated architecture
+        trends_id: null
       - name: Amazon ECS
         status: active
         started: 2015
         peak_year: 2020
         description: AWS managed container orchestration service
-        pros: ["Fully managed service", "Good AWS integration", "Easy setup", "Good documentation", "Good for AWS ecosystem", "Good scalability"]
-        cons: ["AWS vendor lock-in", "Limited customization", "Expensive for large scale", "Not suitable for multi-cloud", "Limited enterprise features", "Complex pricing"]
+        pros:
+          - Fully managed service
+          - Good AWS integration
+          - Easy setup
+          - Good documentation
+          - Good for AWS ecosystem
+          - Good scalability
+        cons:
+          - AWS vendor lock-in
+          - Limited customization
+          - Expensive for large scale
+          - Not suitable for multi-cloud
+          - Limited enterprise features
+          - Complex pricing
+        trends_id: null
       - name: Azure Kubernetes Service
         status: active
         started: 2017
         peak_year: 2022
         description: Microsoft's managed Kubernetes service
-        pros: ["Fully managed service", "Good Azure integration", "Easy setup", "Good documentation", "Good for Azure ecosystem", "Good scalability"]
-        cons: ["Microsoft vendor lock-in", "Limited customization", "Expensive for large scale", "Not suitable for multi-cloud", "Limited enterprise features", "Complex pricing"]
-
+        pros:
+          - Fully managed service
+          - Good Azure integration
+          - Easy setup
+          - Good documentation
+          - Good for Azure ecosystem
+          - Good scalability
+        cons:
+          - Microsoft vendor lock-in
+          - Limited customization
+          - Expensive for large scale
+          - Not suitable for multi-cloud
+          - Limited enterprise features
+          - Complex pricing
+        trends_id: null
   - name: Infrastructure as Code
     description: Tools for managing infrastructure through code
     category: infrastructure
@@ -121,39 +301,104 @@ items:
       - name: Terraform
         status: popular
         started: 2014
-        peak_year: "*"
+        peak_year: '*'
         description: Open source infrastructure as code tool
-        pros: ["Multi-cloud support", "Excellent documentation", "Rich ecosystem", "Active community", "No vendor lock-in", "Good for complex infrastructure", "State management"]
-        cons: ["Steep learning curve", "Complex for simple infrastructure", "Limited enterprise features", "Not suitable for simple deployments", "Limited automation", "Resource intensive"]
+        pros:
+          - Multi-cloud support
+          - Excellent documentation
+          - Rich ecosystem
+          - Active community
+          - No vendor lock-in
+          - Good for complex infrastructure
+          - State management
+        cons:
+          - Steep learning curve
+          - Complex for simple infrastructure
+          - Limited enterprise features
+          - Not suitable for simple deployments
+          - Limited automation
+          - Resource intensive
+        trends_id: null
       - name: AWS CloudFormation
         status: active
         started: 2011
         peak_year: 2018
         description: AWS service for infrastructure as code
-        pros: ["Good AWS integration", "Easy setup", "Good documentation", "Good for AWS ecosystem", "Good for simple infrastructure", "Good automation"]
-        cons: ["AWS vendor lock-in", "Limited multi-cloud support", "Complex for complex infrastructure", "Limited enterprise features", "Not suitable for complex deployments", "Limited customization"]
+        pros:
+          - Good AWS integration
+          - Easy setup
+          - Good documentation
+          - Good for AWS ecosystem
+          - Good for simple infrastructure
+          - Good automation
+        cons:
+          - AWS vendor lock-in
+          - Limited multi-cloud support
+          - Complex for complex infrastructure
+          - Limited enterprise features
+          - Not suitable for complex deployments
+          - Limited customization
+        trends_id: null
       - name: Azure Resource Manager
         status: active
         started: 2014
         peak_year: 2018
         description: Microsoft's infrastructure as code service
-        pros: ["Good Azure integration", "Easy setup", "Good documentation", "Good for Azure ecosystem", "Good for simple infrastructure", "Good automation"]
-        cons: ["Microsoft vendor lock-in", "Limited multi-cloud support", "Complex for complex infrastructure", "Limited enterprise features", "Not suitable for complex deployments", "Limited customization"]
+        pros:
+          - Good Azure integration
+          - Easy setup
+          - Good documentation
+          - Good for Azure ecosystem
+          - Good for simple infrastructure
+          - Good automation
+        cons:
+          - Microsoft vendor lock-in
+          - Limited multi-cloud support
+          - Complex for complex infrastructure
+          - Limited enterprise features
+          - Not suitable for complex deployments
+          - Limited customization
+        trends_id: null
       - name: Ansible
         status: popular
         started: 2012
         peak_year: 2018
         description: Open source automation platform for configuration management
-        pros: ["Easy to learn", "Agentless architecture", "Good documentation", "Active community", "No vendor lock-in", "Good for simple automation"]
-        cons: ["Limited infrastructure provisioning", "Not suitable for complex infrastructure", "Limited enterprise features", "Not suitable for complex deployments", "Limited scalability", "Limited automation"]
+        pros:
+          - Easy to learn
+          - Agentless architecture
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Good for simple automation
+        cons:
+          - Limited infrastructure provisioning
+          - Not suitable for complex infrastructure
+          - Limited enterprise features
+          - Not suitable for complex deployments
+          - Limited scalability
+          - Limited automation
+        trends_id: null
       - name: Chef
         status: deprecated
         started: 2008
         peak_year: 2015
         description: Configuration management tool for infrastructure automation
-        pros: ["Good for configuration management", "Good documentation", "Mature platform", "Good for simple automation", "No vendor lock-in", "Good for simple deployments"]
-        cons: ["No longer actively developed", "Limited infrastructure provisioning", "Not suitable for complex infrastructure", "Limited enterprise features", "Not suitable for complex deployments", "Outdated architecture"]
-
+        pros:
+          - Good for configuration management
+          - Good documentation
+          - Mature platform
+          - Good for simple automation
+          - No vendor lock-in
+          - Good for simple deployments
+        cons:
+          - No longer actively developed
+          - Limited infrastructure provisioning
+          - Not suitable for complex infrastructure
+          - Limited enterprise features
+          - Not suitable for complex deployments
+          - Outdated architecture
+        trends_id: null
   - name: Monitoring & Observability
     description: Tools for monitoring and observing system performance
     category: infrastructure
@@ -161,39 +406,104 @@ items:
       - name: Prometheus
         status: popular
         started: 2012
-        peak_year: "*"
+        peak_year: '*'
         description: Open source monitoring and alerting toolkit
-        pros: ["Excellent metrics collection", "Good alerting", "Rich ecosystem", "Active community", "No vendor lock-in", "Good for cloud-native", "Time-series database"]
-        cons: ["Complex setup", "Steep learning curve", "Limited enterprise features", "Not suitable for simple monitoring", "Limited automation", "Resource intensive"]
+        pros:
+          - Excellent metrics collection
+          - Good alerting
+          - Rich ecosystem
+          - Active community
+          - No vendor lock-in
+          - Good for cloud-native
+          - Time-series database
+        cons:
+          - Complex setup
+          - Steep learning curve
+          - Limited enterprise features
+          - Not suitable for simple monitoring
+          - Limited automation
+          - Resource intensive
+        trends_id: null
       - name: Grafana
         status: popular
         started: 2014
-        peak_year: "*"
+        peak_year: '*'
         description: Open source analytics and monitoring solution
-        pros: ["Excellent visualization", "Multiple data sources", "Good alerting", "Active community", "No vendor lock-in", "Good for time series"]
-        cons: ["Complex setup", "Steep learning curve", "Limited enterprise features", "Not suitable for simple monitoring", "Limited automation", "Resource intensive"]
+        pros:
+          - Excellent visualization
+          - Multiple data sources
+          - Good alerting
+          - Active community
+          - No vendor lock-in
+          - Good for time series
+        cons:
+          - Complex setup
+          - Steep learning curve
+          - Limited enterprise features
+          - Not suitable for simple monitoring
+          - Limited automation
+          - Resource intensive
+        trends_id: null
       - name: Datadog
         status: popular
         started: 2010
         peak_year: 2022
         description: Monitoring and analytics platform for cloud applications
-        pros: ["Excellent monitoring", "Good visualization", "Multiple integrations", "Good performance", "Cloud-native", "Good for DevOps"]
-        cons: ["Expensive", "Vendor lock-in", "Limited customization", "Complex pricing", "Not suitable for simple monitoring", "Limited on-premise option"]
+        pros:
+          - Excellent monitoring
+          - Good visualization
+          - Multiple integrations
+          - Good performance
+          - Cloud-native
+          - Good for DevOps
+        cons:
+          - Expensive
+          - Vendor lock-in
+          - Limited customization
+          - Complex pricing
+          - Not suitable for simple monitoring
+          - Limited on-premise option
+        trends_id: null
       - name: New Relic
         status: active
         started: 2008
         peak_year: 2018
         description: Application performance monitoring platform
-        pros: ["Good APM features", "Good visualization", "Multiple integrations", "Good performance", "Cloud-native", "Good for developers"]
-        cons: ["Expensive", "Vendor lock-in", "Limited customization", "Complex setup", "Not suitable for simple monitoring", "Limited on-premise option"]
+        pros:
+          - Good APM features
+          - Good visualization
+          - Multiple integrations
+          - Good performance
+          - Cloud-native
+          - Good for developers
+        cons:
+          - Expensive
+          - Vendor lock-in
+          - Limited customization
+          - Complex setup
+          - Not suitable for simple monitoring
+          - Limited on-premise option
+        trends_id: null
       - name: Splunk
         status: active
         started: 2003
         peak_year: 2015
         description: Platform for searching, monitoring, and analyzing machine data
-        pros: ["Excellent search capabilities", "Good visualization", "Multiple data sources", "Good performance", "Enterprise features", "Good for logs"]
-        cons: ["Very expensive", "Vendor lock-in", "Complex setup", "Not suitable for simple monitoring", "Limited customization", "Steep learning curve"]
-
+        pros:
+          - Excellent search capabilities
+          - Good visualization
+          - Multiple data sources
+          - Good performance
+          - Enterprise features
+          - Good for logs
+        cons:
+          - Very expensive
+          - Vendor lock-in
+          - Complex setup
+          - Not suitable for simple monitoring
+          - Limited customization
+          - Steep learning curve
+        trends_id: null
   - name: Cloud-Native Platforms
     description: Modern cloud-native development and deployment platforms
     category: infrastructure
@@ -201,21 +511,61 @@ items:
       - name: HashiCorp Terraform
         status: popular
         started: 2014
-        peak_year: "*"
+        peak_year: '*'
         description: Open source infrastructure as code tool
-        pros: ["Multi-cloud support", "Excellent documentation", "Rich ecosystem", "Active community", "No vendor lock-in", "Good for complex infrastructure", "State management"]
-        cons: ["Steep learning curve", "Complex for simple infrastructure", "Limited enterprise features", "Not suitable for simple deployments", "Limited automation", "Resource intensive"]
+        pros:
+          - Multi-cloud support
+          - Excellent documentation
+          - Rich ecosystem
+          - Active community
+          - No vendor lock-in
+          - Good for complex infrastructure
+          - State management
+        cons:
+          - Steep learning curve
+          - Complex for simple infrastructure
+          - Limited enterprise features
+          - Not suitable for simple deployments
+          - Limited automation
+          - Resource intensive
+        trends_id: null
       - name: Pulumi
         status: emerging
         started: 2017
-        peak_year: "*"
+        peak_year: '*'
         description: Modern infrastructure as code platform with multiple languages
-        pros: ["Multiple language support", "Modern architecture", "Good performance", "Good documentation", "Active development", "No vendor lock-in"]
-        cons: ["Newer platform", "Limited ecosystem", "Complex setup", "Steep learning curve", "Limited enterprise features", "Not suitable for simple deployments"]
+        pros:
+          - Multiple language support
+          - Modern architecture
+          - Good performance
+          - Good documentation
+          - Active development
+          - No vendor lock-in
+        cons:
+          - Newer platform
+          - Limited ecosystem
+          - Complex setup
+          - Steep learning curve
+          - Limited enterprise features
+          - Not suitable for simple deployments
+        trends_id: null
       - name: GitLab CI/CD
         status: popular
         started: 2011
-        peak_year: "*"
+        peak_year: '*'
         description: Integrated CI/CD platform with Git repository management
-        pros: ["Integrated platform", "Good CI/CD features", "Good Git integration", "Good documentation", "Active development", "Good for DevOps"]
-        cons: ["GitLab vendor lock-in", "Complex setup", "Limited customization", "Not suitable for simple deployments", "Limited enterprise features", "Resource intensive"]
+        pros:
+          - Integrated platform
+          - Good CI/CD features
+          - Good Git integration
+          - Good documentation
+          - Active development
+          - Good for DevOps
+        cons:
+          - GitLab vendor lock-in
+          - Complex setup
+          - Limited customization
+          - Not suitable for simple deployments
+          - Limited enterprise features
+          - Resource intensive
+        trends_id: null

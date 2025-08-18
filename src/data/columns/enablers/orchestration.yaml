@@ -1,420 +1,421 @@
-section_name: "Orchestration"
+section_name: Orchestration
 items:
-  - name: "Workflow Orchestration"
-    description: "Platforms for orchestrating complex data workflows and pipelines"
-    category: "workflow"
+  - name: Workflow Orchestration
+    description: Platforms for orchestrating complex data workflows and pipelines
+    category: workflow
     tools:
-      - name: "Apache Airflow"
-        status: "popular"
+      - name: Apache Airflow
+        status: popular
         started: 2015
-        peak_year: "*"
-        description: "Platform to programmatically author, schedule, and monitor workflows"
+        peak_year: '*'
+        description: Platform to programmatically author, schedule, and monitor workflows
         pros:
-          - "Excellent workflow management"
-          - "Good scheduling"
-          - "Multiple integrations"
-          - "Good monitoring"
-          - "Active community"
-          - "No vendor lock-in"
-          - "Python-based DAGs"
+          - Excellent workflow management
+          - Good scheduling
+          - Multiple integrations
+          - Good monitoring
+          - Active community
+          - No vendor lock-in
+          - Python-based DAGs
         cons:
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Not suitable for simple workflows"
-          - "Resource intensive"
-          - "Limited enterprise features"
-          - "Not suitable for business users"
-      
-      - name: "Apache NiFi"
-        status: "active"
+          - Complex setup
+          - Steep learning curve
+          - Not suitable for simple workflows
+          - Resource intensive
+          - Limited enterprise features
+          - Not suitable for business users
+        trends_id: null
+      - name: Apache NiFi
+        status: active
         started: 2014
         peak_year: 2020
-        description: "Real-time data ingestion and distribution system"
+        description: Real-time data ingestion and distribution system
         pros:
-          - "Real-time processing"
-          - "Visual interface"
-          - "Good monitoring"
-          - "Multiple data sources"
-          - "Good performance"
-          - "No vendor lock-in"
+          - Real-time processing
+          - Visual interface
+          - Good monitoring
+          - Multiple data sources
+          - Good performance
+          - No vendor lock-in
         cons:
-          - "Java dependency"
-          - "Complex setup"
-          - "Not suitable for simple workflows"
-          - "Resource intensive"
-          - "Limited enterprise features"
-          - "Steep learning curve"
-      
-      - name: "Prefect"
-        status: "emerging"
+          - Java dependency
+          - Complex setup
+          - Not suitable for simple workflows
+          - Resource intensive
+          - Limited enterprise features
+          - Steep learning curve
+        trends_id: null
+      - name: Prefect
+        status: emerging
         started: 2018
-        peak_year: "*"
-        description: "Modern workflow orchestration platform for Python"
+        peak_year: '*'
+        description: Modern workflow orchestration platform for Python
         pros:
-          - "Modern architecture"
-          - "Python integration"
-          - "Good performance"
-          - "Good documentation"
-          - "Active development"
-          - "No vendor lock-in"
+          - Modern architecture
+          - Python integration
+          - Good performance
+          - Good documentation
+          - Active development
+          - No vendor lock-in
         cons:
-          - "Newer platform"
-          - "Limited ecosystem"
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Limited enterprise features"
-          - "Not suitable for simple workflows"
-      
-      - name: "Dagster"
-        status: "emerging"
+          - Newer platform
+          - Limited ecosystem
+          - Complex setup
+          - Steep learning curve
+          - Limited enterprise features
+          - Not suitable for simple workflows
+        trends_id: null
+      - name: Dagster
+        status: emerging
         started: 2018
-        peak_year: "*"
-        description: "Data orchestration platform for Python"
+        peak_year: '*'
+        description: Data orchestration platform for Python
         pros:
-          - "Modern architecture"
-          - "Python integration"
-          - "Good performance"
-          - "Good documentation"
-          - "Active development"
-          - "No vendor lock-in"
+          - Modern architecture
+          - Python integration
+          - Good performance
+          - Good documentation
+          - Active development
+          - No vendor lock-in
         cons:
-          - "Newer platform"
-          - "Limited ecosystem"
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Limited enterprise features"
-          - "Not suitable for simple workflows"
-      
-      - name: "Luigi"
-        status: "deprecated"
+          - Newer platform
+          - Limited ecosystem
+          - Complex setup
+          - Steep learning curve
+          - Limited enterprise features
+          - Not suitable for simple workflows
+        trends_id: null
+      - name: Luigi
+        status: deprecated
         started: 2012
         peak_year: 2018
-        description: "Python package for building complex pipelines"
+        description: Python package for building complex pipelines
         pros:
-          - "Python integration"
-          - "Simple workflows"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
-          - "Good for simple pipelines"
+          - Python integration
+          - Simple workflows
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Good for simple pipelines
         cons:
-          - "No longer actively developed"
-          - "Limited features"
-          - "Not suitable for complex workflows"
-          - "Limited enterprise features"
-          - "Not suitable for production"
-          - "Outdated architecture"
-
-  - name: "Data Pipeline Orchestration"
-    description: "Tools for managing and orchestrating data processing pipelines"
-    category: "pipelines"
+          - No longer actively developed
+          - Limited features
+          - Not suitable for complex workflows
+          - Limited enterprise features
+          - Not suitable for production
+          - Outdated architecture
+        trends_id: null
+  - name: Data Pipeline Orchestration
+    description: Tools for managing and orchestrating data processing pipelines
+    category: pipelines
     tools:
-      - name: "Apache Beam"
-        status: "active"
+      - name: Apache Beam
+        status: active
         started: 2016
         peak_year: 2020
-        description: "Unified programming model for batch and streaming data processing"
+        description: Unified programming model for batch and streaming data processing
         pros:
-          - "Unified batch and streaming"
-          - "Multiple runners"
-          - "Good performance"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
+          - Unified batch and streaming
+          - Multiple runners
+          - Good performance
+          - Good documentation
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Not suitable for simple pipelines"
-          - "Resource intensive"
-          - "Limited enterprise features"
-          - "Not suitable for business users"
-      
-      - name: "Apache Spark"
-        status: "popular"
+          - Complex setup
+          - Steep learning curve
+          - Not suitable for simple pipelines
+          - Resource intensive
+          - Limited enterprise features
+          - Not suitable for business users
+        trends_id: null
+      - name: Apache Spark
+        status: popular
         started: 2014
-        peak_year: "*"
-        description: "Unified analytics engine for large-scale data processing"
+        peak_year: '*'
+        description: Unified analytics engine for large-scale data processing
         pros:
-          - "Excellent performance"
-          - "Multiple language support"
-          - "Good scalability"
-          - "Rich ecosystem"
-          - "Active community"
-          - "No vendor lock-in"
-          - "Good for big data"
+          - Excellent performance
+          - Multiple language support
+          - Good scalability
+          - Rich ecosystem
+          - Active community
+          - No vendor lock-in
+          - Good for big data
         cons:
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Resource intensive"
-          - "Not suitable for simple pipelines"
-          - "Limited enterprise features"
-          - "Not suitable for business users"
-      
-      - name: "Apache Flink"
-        status: "active"
+          - Complex setup
+          - Steep learning curve
+          - Resource intensive
+          - Not suitable for simple pipelines
+          - Limited enterprise features
+          - Not suitable for business users
+        trends_id: null
+      - name: Apache Flink
+        status: active
         started: 2014
         peak_year: 2020
-        description: "Stream processing framework for distributed data processing"
+        description: Stream processing framework for distributed data processing
         pros:
-          - "Excellent streaming performance"
-          - "Good scalability"
-          - "Multiple language support"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
+          - Excellent streaming performance
+          - Good scalability
+          - Multiple language support
+          - Good documentation
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Resource intensive"
-          - "Not suitable for simple pipelines"
-          - "Limited enterprise features"
-          - "Not suitable for business users"
-      
-      - name: "Kafka Streams"
-        status: "active"
+          - Complex setup
+          - Steep learning curve
+          - Resource intensive
+          - Not suitable for simple pipelines
+          - Limited enterprise features
+          - Not suitable for business users
+        trends_id: null
+      - name: Kafka Streams
+        status: active
         started: 2016
         peak_year: 2020
-        description: "Stream processing library for Apache Kafka"
+        description: Stream processing library for Apache Kafka
         pros:
-          - "Good Kafka integration"
-          - "Good performance"
-          - "Good scalability"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
+          - Good Kafka integration
+          - Good performance
+          - Good scalability
+          - Good documentation
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Kafka dependency"
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Not suitable for simple pipelines"
-          - "Limited enterprise features"
-          - "Not suitable for business users"
-      
-      - name: "AWS Glue"
-        status: "active"
+          - Kafka dependency
+          - Complex setup
+          - Steep learning curve
+          - Not suitable for simple pipelines
+          - Limited enterprise features
+          - Not suitable for business users
+        trends_id: null
+      - name: AWS Glue
+        status: active
         started: 2017
         peak_year: 2022
-        description: "AWS managed ETL service for data preparation and loading"
+        description: AWS managed ETL service for data preparation and loading
         pros:
-          - "Fully managed service"
-          - "Good AWS integration"
-          - "Easy setup"
-          - "Good documentation"
-          - "Good for AWS ecosystem"
-          - "Good scalability"
+          - Fully managed service
+          - Good AWS integration
+          - Easy setup
+          - Good documentation
+          - Good for AWS ecosystem
+          - Good scalability
         cons:
-          - "AWS vendor lock-in"
-          - "Limited customization"
-          - "Expensive for large scale"
-          - "Not suitable for complex pipelines"
-          - "Limited enterprise features"
-          - "Complex pricing"
-
-  - name: "Job Scheduling"
-    description: "Systems for scheduling and managing batch jobs and tasks"
-    category: "scheduling"
+          - AWS vendor lock-in
+          - Limited customization
+          - Expensive for large scale
+          - Not suitable for complex pipelines
+          - Limited enterprise features
+          - Complex pricing
+        trends_id: null
+  - name: Job Scheduling
+    description: Systems for scheduling and managing batch jobs and tasks
+    category: scheduling
     tools:
-      - name: "Apache Airflow"
-        status: "popular"
+      - name: Apache Airflow
+        status: popular
         started: 2015
-        peak_year: "*"
-        description: "Platform to programmatically author, schedule, and monitor workflows"
+        peak_year: '*'
+        description: Platform to programmatically author, schedule, and monitor workflows
         pros:
-          - "Excellent scheduling"
-          - "Good workflow management"
-          - "Multiple integrations"
-          - "Good monitoring"
-          - "Active community"
-          - "No vendor lock-in"
+          - Excellent scheduling
+          - Good workflow management
+          - Multiple integrations
+          - Good monitoring
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Not suitable for simple jobs"
-          - "Resource intensive"
-          - "Limited enterprise features"
-          - "Not suitable for business users"
-      
-      - name: "Cron"
-        status: "active"
+          - Complex setup
+          - Steep learning curve
+          - Not suitable for simple jobs
+          - Resource intensive
+          - Limited enterprise features
+          - Not suitable for business users
+        trends_id: null
+      - name: Cron
+        status: active
         started: 1975
         peak_year: 1990
-        description: "Unix-based job scheduler for automated task execution"
+        description: Unix-based job scheduler for automated task execution
         pros:
-          - "Simple to use"
-          - "No vendor lock-in"
-          - "Good performance"
-          - "Wide adoption"
-          - "No cost"
-          - "Good for simple tasks"
+          - Simple to use
+          - No vendor lock-in
+          - Good performance
+          - Wide adoption
+          - No cost
+          - Good for simple tasks
         cons:
-          - "Limited features"
-          - "No monitoring"
-          - "Not suitable for complex jobs"
-          - "Limited error handling"
-          - "Unix dependency"
-          - "Not enterprise-ready"
-      
-      - name: "Quartz"
-        status: "active"
+          - Limited features
+          - No monitoring
+          - Not suitable for complex jobs
+          - Limited error handling
+          - Unix dependency
+          - Not enterprise-ready
+        trends_id: null
+      - name: Quartz
+        status: active
         started: 2001
         peak_year: 2015
-        description: "Job scheduling library for Java applications"
+        description: Job scheduling library for Java applications
         pros:
-          - "Good Java integration"
-          - "Good performance"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
-          - "Good for Java applications"
+          - Good Java integration
+          - Good performance
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Good for Java applications
         cons:
-          - "Java dependency"
-          - "Complex setup"
-          - "Not suitable for simple jobs"
-          - "Limited enterprise features"
-          - "Steep learning curve"
-          - "Not suitable for business users"
-      
-      - name: "AWS EventBridge"
-        status: "active"
+          - Java dependency
+          - Complex setup
+          - Not suitable for simple jobs
+          - Limited enterprise features
+          - Steep learning curve
+          - Not suitable for business users
+        trends_id: null
+      - name: AWS EventBridge
+        status: active
         started: 2019
         peak_year: 2022
-        description: "AWS managed event bus for scheduling and routing events"
+        description: AWS managed event bus for scheduling and routing events
         pros:
-          - "Fully managed service"
-          - "Good AWS integration"
-          - "Easy setup"
-          - "Good documentation"
-          - "Good for AWS ecosystem"
-          - "Good scalability"
+          - Fully managed service
+          - Good AWS integration
+          - Easy setup
+          - Good documentation
+          - Good for AWS ecosystem
+          - Good scalability
         cons:
-          - "AWS vendor lock-in"
-          - "Limited customization"
-          - "Expensive for large scale"
-          - "Not suitable for complex jobs"
-          - "Limited enterprise features"
-          - "Complex pricing"
-      
-      - name: "Azure Scheduler"
-        status: "active"
+          - AWS vendor lock-in
+          - Limited customization
+          - Expensive for large scale
+          - Not suitable for complex jobs
+          - Limited enterprise features
+          - Complex pricing
+        trends_id: null
+      - name: Azure Scheduler
+        status: active
         started: 2014
         peak_year: 2018
-        description: "Microsoft's managed job scheduling service"
+        description: Microsoft's managed job scheduling service
         pros:
-          - "Fully managed service"
-          - "Good Azure integration"
-          - "Easy setup"
-          - "Good documentation"
-          - "Good for Azure ecosystem"
-          - "Good scalability"
+          - Fully managed service
+          - Good Azure integration
+          - Easy setup
+          - Good documentation
+          - Good for Azure ecosystem
+          - Good scalability
         cons:
-          - "Microsoft vendor lock-in"
-          - "Limited customization"
-          - "Expensive for large scale"
-          - "Not suitable for complex jobs"
-          - "Limited enterprise features"
-          - "Complex pricing"
-
-  - name: "Resource Management"
-    description: "Systems for managing and allocating computing resources"
-    category: "resources"
+          - Microsoft vendor lock-in
+          - Limited customization
+          - Expensive for large scale
+          - Not suitable for complex jobs
+          - Limited enterprise features
+          - Complex pricing
+        trends_id: null
+  - name: Resource Management
+    description: Systems for managing and allocating computing resources
+    category: resources
     tools:
-      - name: "Apache Mesos"
-        status: "deprecated"
+      - name: Apache Mesos
+        status: deprecated
         started: 2009
         peak_year: 2015
-        description: "Distributed systems kernel for cluster management"
+        description: Distributed systems kernel for cluster management
         pros:
-          - "Good scalability"
-          - "Multiple frameworks"
-          - "Good performance"
-          - "Good documentation"
-          - "Mature platform"
-          - "No vendor lock-in"
+          - Good scalability
+          - Multiple frameworks
+          - Good performance
+          - Good documentation
+          - Mature platform
+          - No vendor lock-in
         cons:
-          - "No longer actively developed"
-          - "Limited ecosystem"
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Limited enterprise features"
-          - "Outdated architecture"
-      
-      - name: "Apache YARN"
-        status: "active"
+          - No longer actively developed
+          - Limited ecosystem
+          - Complex setup
+          - Steep learning curve
+          - Limited enterprise features
+          - Outdated architecture
+        trends_id: null
+      - name: Apache YARN
+        status: active
         started: 2012
         peak_year: 2018
-        description: "Resource manager for Hadoop clusters"
+        description: Resource manager for Hadoop clusters
         pros:
-          - "Good Hadoop integration"
-          - "Good scalability"
-          - "Good performance"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
+          - Good Hadoop integration
+          - Good scalability
+          - Good performance
+          - Good documentation
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Hadoop dependency"
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Limited enterprise features"
-          - "Not suitable for simple deployments"
-          - "Resource intensive"
-      
-      - name: "Kubernetes"
-        status: "popular"
+          - Hadoop dependency
+          - Complex setup
+          - Steep learning curve
+          - Limited enterprise features
+          - Not suitable for simple deployments
+          - Resource intensive
+        trends_id: null
+      - name: Kubernetes
+        status: popular
         started: 2014
-        peak_year: "*"
-        description: "Open source container orchestration platform"
+        peak_year: '*'
+        description: Open source container orchestration platform
         pros:
-          - "Industry standard"
-          - "Excellent scalability"
-          - "Rich ecosystem"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
-          - "Multi-cloud support"
+          - Industry standard
+          - Excellent scalability
+          - Rich ecosystem
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Multi-cloud support
         cons:
-          - "Complex setup and management"
-          - "Steep learning curve"
-          - "Resource intensive"
-          - "Limited enterprise features"
-          - "Not suitable for simple deployments"
-          - "Limited automation"
-      
-      - name: "Docker Swarm"
-        status: "active"
+          - Complex setup and management
+          - Steep learning curve
+          - Resource intensive
+          - Limited enterprise features
+          - Not suitable for simple deployments
+          - Limited automation
+        trends_id: null
+      - name: Docker Swarm
+        status: active
         started: 2014
         peak_year: 2018
-        description: "Docker's native clustering and orchestration solution"
+        description: Docker's native clustering and orchestration solution
         pros:
-          - "Easy to use"
-          - "Good Docker integration"
-          - "Simple setup"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
+          - Easy to use
+          - Good Docker integration
+          - Simple setup
+          - Good documentation
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Limited features"
-          - "Not suitable for complex deployments"
-          - "Limited scalability"
-          - "Limited enterprise features"
-          - "Not suitable for production"
-          - "Limited ecosystem"
-      
-      - name: "Amazon ECS"
-        status: "active"
+          - Limited features
+          - Not suitable for complex deployments
+          - Limited scalability
+          - Limited enterprise features
+          - Not suitable for production
+          - Limited ecosystem
+        trends_id: null
+      - name: Amazon ECS
+        status: active
         started: 2015
         peak_year: 2020
-        description: "AWS managed container orchestration service"
+        description: AWS managed container orchestration service
         pros:
-          - "Fully managed service"
-          - "Good AWS integration"
-          - "Easy setup"
-          - "Good documentation"
-          - "Good for AWS ecosystem"
-          - "Good scalability"
+          - Fully managed service
+          - Good AWS integration
+          - Easy setup
+          - Good documentation
+          - Good for AWS ecosystem
+          - Good scalability
         cons:
-          - "AWS vendor lock-in"
-          - "Limited customization"
-          - "Expensive for large scale"
-          - "Not suitable for multi-cloud"
-          - "Limited enterprise features"
-          - "Complex pricing"
+          - AWS vendor lock-in
+          - Limited customization
+          - Expensive for large scale
+          - Not suitable for multi-cloud
+          - Limited enterprise features
+          - Complex pricing
+        trends_id: null

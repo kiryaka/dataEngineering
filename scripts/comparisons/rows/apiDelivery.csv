@@ -1,0 +1,25 @@
+Feature,GraphQL,REST APIs,WebSockets,gRPC
+Protocol Type,Query Language with Schema Definition,HTTP-based Resource-Oriented,WebSocket Protocol (RFC 6455),RPC Framework with Protocol Buffers
+Data Fetching,Declarative queries with field selection,Multiple endpoints with HTTP methods,Real-time bidirectional streaming,Structured RPC calls with type safety
+Over-fetching,Prevented through precise field selection,Common issue requiring multiple endpoints,Not applicable (streaming),Minimal due to contract-based calls
+Under-fetching,Prevented through nested queries,Common issue requiring multiple requests,Not applicable (streaming),Minimal due to contract-based calls
+Real-time Updates,Subscriptions with pub/sub pattern,Not natively supported (polling required),Excellent bidirectional communication,Streaming support with unary/streaming calls
+Schema Definition,Strong typing with SDL (Schema Definition Language),OpenAPI/Swagger with JSON Schema,No schema (raw message passing),Protocol Buffers with .proto files
+Learning Curve,Steep (query language + schema design),Moderate (HTTP + JSON conventions),Easy (simple message passing),Steep (protobuf + RPC concepts)
+Browser Support,Excellent (Apollo Client, Relay),Universal (native fetch/XMLHttpRequest),Excellent (native WebSocket API),Limited (requires gRPC-Web proxy)
+Mobile Support,Excellent (Apollo iOS/Android),Universal (native HTTP clients),Good (native WebSocket support),Limited (requires gRPC-Web or native)
+Performance,Excellent for complex nested queries,Good for simple CRUD operations,Excellent for real-time low-latency,Excellent for high-throughput microservices
+Caching,Client-side caching with normalization,HTTP caching (ETags, Cache-Control),No standard caching mechanism,Application-level caching required
+Versioning,Schema evolution with deprecation,URL versioning (/v1, /v2),Protocol versioning in handshake,Schema evolution with backward compatibility
+Documentation,Self-documenting with introspection,Swagger/OpenAPI with interactive docs,Manual documentation required,Protocol Buffers with generated docs
+Ecosystem,Growing rapidly (Apollo, Relay, Prisma),Mature and extensive (Postman, Insomnia),Well-established (Socket.io, ws),Growing (gRPC-Web, grpcurl)
+Language Support,Multiple clients (JavaScript, Python, Java),Universal (any HTTP client),Universal (any WebSocket client),Multiple languages (Go, Java, Python, C++)
+Use Cases,Complex data fetching with relationships,CRUD operations and resource management,Real-time applications (chat, gaming),High-performance microservices
+API Gateway Support,Excellent (Apollo Federation, Hasura),Universal (Kong, AWS API Gateway),Good (Socket.io Gateway),Good (Envoy, Istio)
+Security,Standard HTTP security + query depth limits,Standard HTTP security (OAuth, JWT),WebSocket security (WSS, origin validation),Transport security (TLS, mTLS)
+Scalability,Excellent (single endpoint, efficient queries),Good (load balancing, caching),Excellent (connection pooling, clustering),Excellent (connection multiplexing)
+Query Complexity,Handles complex nested queries efficiently,Requires multiple requests for complex data,Simple message passing,Structured method calls
+Error Handling,GraphQL errors with field-level granularity,HTTP status codes with error responses,Connection-level error handling,Status codes with error details
+Strengths,Flexible queries prevent over/under-fetching strong typing single endpoint,Simple universal well-documented mature ecosystem,Real-time bidirectional communication low latency simple protocol,High performance type-safe microservices efficient serialization
+Weaknesses,Complex setup steep learning curve N+1 query problem,Over-fetching under-fetching multiple requests versioning complexity,Complex state management limited browser support connection overhead,Complex setup limited browser support steep learning curve
+Best For,Complex data requirements modern web apps mobile apps,Simple CRUD operations public APIs third-party integrations,Real-time applications chat gaming live dashboards,High-performance microservices internal APIs cloud-native apps

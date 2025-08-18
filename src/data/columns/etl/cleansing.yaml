@@ -1,196 +1,197 @@
-section_name: "Cleansing"
+section_name: Cleansing
 items:
-  - name: "Data Validation"
-    description: "Tools and frameworks for validating data quality and integrity"
-    category: "quality"
+  - name: Data Validation
+    description: Tools and frameworks for validating data quality and integrity
+    category: quality
     tools:
-      - name: "Great Expectations"
-        status: "popular"
+      - name: Great Expectations
+        status: popular
         started: 2018
-        peak_year: "*"
-        description: "Python-based data validation framework with declarative expectations"
+        peak_year: '*'
+        description: Python-based data validation framework with declarative expectations
         pros:
-          - "Declarative validation rules"
-          - "Rich ecosystem of validators"
-          - "Great documentation and community"
-          - "Integration with major data platforms"
+          - Declarative validation rules
+          - Rich ecosystem of validators
+          - Great documentation and community
+          - Integration with major data platforms
         cons:
-          - "Python-only, limited language support"
-          - "Steep learning curve for complex rules"
-          - "Performance overhead on large datasets"
-      
-      - name: "Deequ"
-        status: "active"
+          - Python-only, limited language support
+          - Steep learning curve for complex rules
+          - Performance overhead on large datasets
+        trends_id: null
+      - name: Deequ
+        status: active
         started: 2017
         peak_year: 2021
-        description: "Amazon's library for defining unit tests for data quality"
+        description: Amazon's library for defining unit tests for data quality
         pros:
-          - "Built for Apache Spark"
-          - "Scalable to large datasets"
-          - "Integration with AWS ecosystem"
-          - "Good performance characteristics"
+          - Built for Apache Spark
+          - Scalable to large datasets
+          - Integration with AWS ecosystem
+          - Good performance characteristics
         cons:
-          - "Tightly coupled to Spark"
-          - "Limited to JVM languages"
-          - "AWS vendor lock-in concerns"
-      
-      - name: "Pydantic"
-        status: "popular"
+          - Tightly coupled to Spark
+          - Limited to JVM languages
+          - AWS vendor lock-in concerns
+        trends_id: null
+      - name: Pydantic
+        status: popular
         started: 2017
-        peak_year: "*"
-        description: "Data validation using Python type annotations"
+        peak_year: '*'
+        description: Data validation using Python type annotations
         pros:
-          - "Type-safe validation"
-          - "Excellent IDE support"
-          - "Fast performance with Rust core"
-          - "Great for API development"
+          - Type-safe validation
+          - Excellent IDE support
+          - Fast performance with Rust core
+          - Great for API development
         cons:
-          - "Python-specific"
-          - "Limited to structured data"
-          - "Not designed for big data workflows"
-
-  - name: "Data Profiling"
-    description: "Tools for analyzing data structure, content, and quality patterns"
-    category: "analysis"
+          - Python-specific
+          - Limited to structured data
+          - Not designed for big data workflows
+        trends_id: null
+  - name: Data Profiling
+    description: Tools for analyzing data structure, content, and quality patterns
+    category: analysis
     tools:
-      - name: "Pandas Profiling"
-        status: "popular"
+      - name: Pandas Profiling
+        status: popular
         started: 2016
         peak_year: 2022
-        description: "Automated data profiling and report generation for pandas DataFrames"
+        description: Automated data profiling and report generation for pandas DataFrames
         pros:
-          - "Quick insights generation"
-          - "Beautiful HTML reports"
-          - "Easy integration with pandas"
-          - "Comprehensive statistics"
+          - Quick insights generation
+          - Beautiful HTML reports
+          - Easy integration with pandas
+          - Comprehensive statistics
         cons:
-          - "Memory intensive for large datasets"
-          - "Limited customization options"
-          - "Slow on very large data"
-      
-      - name: "Sweetviz"
-        status: "active"
+          - Memory intensive for large datasets
+          - Limited customization options
+          - Slow on very large data
+        trends_id: null
+      - name: Sweetviz
+        status: active
         started: 2019
         peak_year: 2022
-        description: "Automated EDA and data profiling library"
+        description: Automated EDA and data profiling library
         pros:
-          - "Fast performance"
-          - "Comparison between datasets"
-          - "Clean visualizations"
-          - "Low memory footprint"
+          - Fast performance
+          - Comparison between datasets
+          - Clean visualizations
+          - Low memory footprint
         cons:
-          - "Less comprehensive than alternatives"
-          - "Limited statistical depth"
-          - "Newer, smaller community"
-      
-      - name: "DataCleaner"
-        status: "deprecated"
+          - Less comprehensive than alternatives
+          - Limited statistical depth
+          - Newer, smaller community
+        trends_id: null
+      - name: DataCleaner
+        status: deprecated
         started: 2008
         peak_year: 2015
-        description: "Open source data quality analysis and monitoring platform"
+        description: Open source data quality analysis and monitoring platform
         pros:
-          - "Comprehensive data profiling"
-          - "Web-based interface"
-          - "Multiple data source support"
-          - "Rule-based validation"
+          - Comprehensive data profiling
+          - Web-based interface
+          - Multiple data source support
+          - Rule-based validation
         cons:
-          - "No longer actively maintained"
-          - "Outdated technology stack"
-          - "Limited modern data format support"
-
-  - name: "Data Standardization"
-    description: "Tools for normalizing and standardizing data formats and values"
-    category: "transformation"
+          - No longer actively maintained
+          - Outdated technology stack
+          - Limited modern data format support
+        trends_id: null
+  - name: Data Standardization
+    description: Tools for normalizing and standardizing data formats and values
+    category: transformation
     tools:
-      - name: "OpenRefine"
-        status: "active"
+      - name: OpenRefine
+        status: active
         started: 2010
         peak_year: 2018
-        description: "Powerful tool for working with messy data and transforming it"
+        description: Powerful tool for working with messy data and transforming it
         pros:
-          - "Interactive data cleaning"
-          - "Extensible with plugins"
-          - "Good for non-technical users"
-          - "Web-based interface"
+          - Interactive data cleaning
+          - Extensible with plugins
+          - Good for non-technical users
+          - Web-based interface
         cons:
-          - "Limited to smaller datasets"
-          - "No real-time processing"
-          - "Steep learning curve"
-      
-      - name: "Trifacta"
-        status: "active"
+          - Limited to smaller datasets
+          - No real-time processing
+          - Steep learning curve
+        trends_id: null
+      - name: Trifacta
+        status: active
         started: 2012
         peak_year: 2020
-        description: "Data preparation platform with intelligent data wrangling"
+        description: Data preparation platform with intelligent data wrangling
         pros:
-          - "AI-powered suggestions"
-          - "Visual data transformation"
-          - "Enterprise-grade security"
-          - "Good integration options"
+          - AI-powered suggestions
+          - Visual data transformation
+          - Enterprise-grade security
+          - Good integration options
         cons:
-          - "Expensive enterprise pricing"
-          - "Complex setup and deployment"
-          - "Vendor lock-in risks"
-      
-      - name: "DataWrangler"
-        status: "deprecated"
+          - Expensive enterprise pricing
+          - Complex setup and deployment
+          - Vendor lock-in risks
+        trends_id: null
+      - name: DataWrangler
+        status: deprecated
         started: 2011
         peak_year: 2016
-        description: "Stanford's visual data transformation tool"
+        description: Stanford's visual data transformation tool
         pros:
-          - "Academic research backing"
-          - "Visual transformation interface"
-          - "Good for data exploration"
+          - Academic research backing
+          - Visual transformation interface
+          - Good for data exploration
         cons:
-          - "No longer maintained"
-          - "Limited export options"
-          - "Academic focus limits practicality"
-
-  - name: "Quality Checks"
-    description: "Automated systems for monitoring and enforcing data quality rules"
-    category: "monitoring"
+          - No longer maintained
+          - Limited export options
+          - Academic focus limits practicality
+        trends_id: null
+  - name: Quality Checks
+    description: Automated systems for monitoring and enforcing data quality rules
+    category: monitoring
     tools:
-      - name: "Monte Carlo"
-        status: "emerging"
+      - name: Monte Carlo
+        status: emerging
         started: 2019
-        peak_year: "*"
-        description: "Data observability platform with automated anomaly detection"
+        peak_year: '*'
+        description: Data observability platform with automated anomaly detection
         pros:
-          - "ML-powered anomaly detection"
-          - "Real-time monitoring"
-          - "Good integration options"
-          - "Modern architecture"
+          - ML-powered anomaly detection
+          - Real-time monitoring
+          - Good integration options
+          - Modern architecture
         cons:
-          - "Newer company, unproven long-term"
-          - "Expensive for small teams"
-          - "Limited customization options"
-      
-      - name: "Soda"
-        status: "active"
+          - Newer company, unproven long-term
+          - Expensive for small teams
+          - Limited customization options
+        trends_id: null
+      - name: Soda
+        status: active
         started: 2018
         peak_year: 2022
-        description: "Open source data quality monitoring platform"
+        description: Open source data quality monitoring platform
         pros:
-          - "Open source and free"
-          - "SQL-based testing"
-          - "Good CI/CD integration"
-          - "Active community"
+          - Open source and free
+          - SQL-based testing
+          - Good CI/CD integration
+          - Active community
         cons:
-          - "Limited enterprise features"
-          - "Requires SQL knowledge"
-          - "Basic visualization options"
-      
-      - name: "Anomalo"
-        status: "emerging"
+          - Limited enterprise features
+          - Requires SQL knowledge
+          - Basic visualization options
+        trends_id: null
+      - name: Anomalo
+        status: emerging
         started: 2020
-        peak_year: "*"
-        description: "Data quality monitoring with statistical analysis"
+        peak_year: '*'
+        description: Data quality monitoring with statistical analysis
         pros:
-          - "Statistical approach to quality"
-          - "Good for time-series data"
-          - "Modern UI/UX"
-          - "Fast setup"
+          - Statistical approach to quality
+          - Good for time-series data
+          - Modern UI/UX
+          - Fast setup
         cons:
-          - "Very new platform"
-          - "Limited track record"
-          - "May lack advanced features"
+          - Very new platform
+          - Limited track record
+          - May lack advanced features
+        trends_id: null

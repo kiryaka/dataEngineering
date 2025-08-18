@@ -1,4 +1,3 @@
-# Data lake storage and management
 section_name: DATA_LAKE
 items:
   - name: Object Storage
@@ -8,25 +7,48 @@ items:
       - name: Amazon S3
         status: popular
         started: 2006
-        peak_year: "*"
+        peak_year: '*'
         description: Object storage service with industry-leading scalability and availability
-        pros: ["99.99% availability SLA", "Unlimited scalability", "Rich ecosystem integration", "Cost-effective for large data"]
-        cons: ["AWS vendor lock-in", "Complex pricing model", "Limited query capabilities"]
+        pros:
+          - 99.99% availability SLA
+          - Unlimited scalability
+          - Rich ecosystem integration
+          - Cost-effective for large data
+        cons:
+          - AWS vendor lock-in
+          - Complex pricing model
+          - Limited query capabilities
+        trends_id: null
       - name: Azure Blob Storage
         status: popular
         started: 2010
         peak_year: 2022
         description: Microsoft's object storage service for cloud-native applications
-        pros: ["Good Azure integration", "Multiple storage tiers", "Good security features", "Competitive pricing"]
-        cons: ["Azure vendor lock-in", "Smaller ecosystem than S3", "Limited advanced features"]
+        pros:
+          - Good Azure integration
+          - Multiple storage tiers
+          - Good security features
+          - Competitive pricing
+        cons:
+          - Azure vendor lock-in
+          - Smaller ecosystem than S3
+          - Limited advanced features
+        trends_id: null
       - name: Google Cloud Storage
         status: active
         started: 2010
         peak_year: 2021
         description: Google's object storage service with global edge locations
-        pros: ["Global edge network", "Good performance", "Simple pricing", "Good integration with GCP"]
-        cons: ["GCP vendor lock-in", "Smaller market share", "Limited enterprise features"]
-
+        pros:
+          - Global edge network
+          - Good performance
+          - Simple pricing
+          - Good integration with GCP
+        cons:
+          - GCP vendor lock-in
+          - Smaller market share
+          - Limited enterprise features
+        trends_id: null
   - name: Cloud-Native Platforms
     description: Modern cloud-native data platforms
     category: data_lake
@@ -34,32 +56,83 @@ items:
       - name: Databricks
         status: popular
         started: 2013
-        peak_year: "*"
+        peak_year: '*'
         description: Unified analytics platform with data lake capabilities
-        pros: ["Unified platform", "Good ML integration", "Enterprise features", "Professional support", "Good documentation", "Active development"]
-        cons: ["Expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Complex pricing"]
+        pros:
+          - Unified platform
+          - Good ML integration
+          - Enterprise features
+          - Professional support
+          - Good documentation
+          - Active development
+        cons:
+          - Expensive
+          - Vendor lock-in
+          - Complex setup
+          - Limited customization
+          - Not suitable for small teams
+          - Complex pricing
+        trends_id: null
       - name: Confluent
         status: popular
         started: 2014
-        peak_year: "*"
+        peak_year: '*'
         description: Enterprise streaming platform built on Apache Kafka
-        pros: ["Enterprise Kafka", "Good performance", "Professional support", "Good documentation", "Active development", "Good for streaming"]
-        cons: ["Expensive", "Vendor lock-in", "Complex setup", "Limited customization", "Not suitable for small teams", "Complex pricing"]
+        pros:
+          - Enterprise Kafka
+          - Good performance
+          - Professional support
+          - Good documentation
+          - Active development
+          - Good for streaming
+        cons:
+          - Expensive
+          - Vendor lock-in
+          - Complex setup
+          - Limited customization
+          - Not suitable for small teams
+          - Complex pricing
+        trends_id: null
       - name: MongoDB Atlas
         status: popular
         started: 2016
-        peak_year: "*"
+        peak_year: '*'
         description: MongoDB's cloud database service
-        pros: ["Fully managed", "Good performance", "Good scalability", "Good documentation", "Professional support", "Good for document data"]
-        cons: ["MongoDB vendor lock-in", "Expensive", "Limited customization", "Complex setup", "Not suitable for small teams", "Complex pricing"]
+        pros:
+          - Fully managed
+          - Good performance
+          - Good scalability
+          - Good documentation
+          - Professional support
+          - Good for document data
+        cons:
+          - MongoDB vendor lock-in
+          - Expensive
+          - Limited customization
+          - Complex setup
+          - Not suitable for small teams
+          - Complex pricing
+        trends_id: null
       - name: Snowflake
         status: popular
         started: 2012
-        peak_year: "*"
+        peak_year: '*'
         description: Cloud-native data warehouse with separation of storage and compute
-        pros: ["Excellent performance", "Good scalability", "Separation of storage and compute", "Multiple cloud support", "Good for large datasets", "Modern architecture"]
-        cons: ["Very expensive", "Vendor lock-in", "Limited on-premise option", "Complex pricing", "Not suitable for OLTP", "Limited customization"]
-
+        pros:
+          - Excellent performance
+          - Good scalability
+          - Separation of storage and compute
+          - Multiple cloud support
+          - Good for large datasets
+          - Modern architecture
+        cons:
+          - Very expensive
+          - Vendor lock-in
+          - Limited on-premise option
+          - Complex pricing
+          - Not suitable for OLTP
+          - Limited customization
+        trends_id: null
   - name: Data Lake Formats
     description: Storage formats optimized for data lakes
     category: data_lake
@@ -67,25 +140,48 @@ items:
       - name: Apache Parquet
         status: popular
         started: 2013
-        peak_year: "*"
+        peak_year: '*'
         description: Columnar storage format for efficient analytical queries
-        pros: ["Excellent compression", "Fast analytical queries", "Schema evolution support", "Wide ecosystem support"]
-        cons: ["Not good for row-based access", "Limited streaming support", "Complex for simple use cases"]
+        pros:
+          - Excellent compression
+          - Fast analytical queries
+          - Schema evolution support
+          - Wide ecosystem support
+        cons:
+          - Not good for row-based access
+          - Limited streaming support
+          - Complex for simple use cases
+        trends_id: null
       - name: Apache Iceberg
         status: emerging
         started: 2018
-        peak_year: "*"
+        peak_year: '*'
         description: Table format for large analytic datasets with ACID properties
-        pros: ["ACID transactions", "Schema evolution", "Time travel capabilities", "Good performance"]
-        cons: ["Newer technology", "Limited tooling", "Complex setup"]
+        pros:
+          - ACID transactions
+          - Schema evolution
+          - Time travel capabilities
+          - Good performance
+        cons:
+          - Newer technology
+          - Limited tooling
+          - Complex setup
+        trends_id: null
       - name: Delta Lake
         status: popular
         started: 2019
         peak_year: 2022
         description: Storage layer that brings ACID transactions to data lakes
-        pros: ["ACID transactions", "Good Spark integration", "Schema enforcement", "Time travel"]
-        cons: ["Databricks vendor lock-in", "Limited ecosystem", "Complex for non-Spark users"]
-
+        pros:
+          - ACID transactions
+          - Good Spark integration
+          - Schema enforcement
+          - Time travel
+        cons:
+          - Databricks vendor lock-in
+          - Limited ecosystem
+          - Complex for non-Spark users
+        trends_id: null
   - name: Data Lake Management
     description: Tools for managing and governing data lakes
     category: data_lake
@@ -95,23 +191,46 @@ items:
         started: 2019
         peak_year: 2022
         description: Service that makes it easy to set up a secure data lake
-        pros: ["Easy setup", "Good security features", "AWS integration", "Automated data cataloging"]
-        cons: ["AWS vendor lock-in", "Limited customization", "Expensive for large scale"]
+        pros:
+          - Easy setup
+          - Good security features
+          - AWS integration
+          - Automated data cataloging
+        cons:
+          - AWS vendor lock-in
+          - Limited customization
+          - Expensive for large scale
+        trends_id: null
       - name: Apache Ranger
         status: active
         started: 2014
         peak_year: 2020
         description: Framework for enabling, monitoring and managing comprehensive data security
-        pros: ["Open source", "Comprehensive security", "Good monitoring", "Multiple data source support"]
-        cons: ["Hadoop-centric", "Complex setup", "Limited modern data stack support"]
+        pros:
+          - Open source
+          - Comprehensive security
+          - Good monitoring
+          - Multiple data source support
+        cons:
+          - Hadoop-centric
+          - Complex setup
+          - Limited modern data stack support
+        trends_id: null
       - name: Apache Atlas
         status: active
         started: 2015
         peak_year: 2020
         description: Metadata management and governance platform for data lakes
-        pros: ["Open source", "Good lineage tracking", "REST API", "Extensible architecture"]
-        cons: ["Hadoop-centric", "Complex setup", "Limited modern features"]
-
+        pros:
+          - Open source
+          - Good lineage tracking
+          - REST API
+          - Extensible architecture
+        cons:
+          - Hadoop-centric
+          - Complex setup
+          - Limited modern features
+        trends_id: null
   - name: Data Lake Analytics
     description: Query engines for data lake analytics
     category: data_lake
@@ -121,19 +240,43 @@ items:
         started: 2016
         peak_year: 2022
         description: Serverless interactive query service for data lakes
-        pros: ["Serverless architecture", "Pay per query", "Good S3 integration", "Standard SQL support"]
-        cons: ["AWS vendor lock-in", "Limited performance tuning", "Cost for complex queries"]
+        pros:
+          - Serverless architecture
+          - Pay per query
+          - Good S3 integration
+          - Standard SQL support
+        cons:
+          - AWS vendor lock-in
+          - Limited performance tuning
+          - Cost for complex queries
+        trends_id: null
       - name: Presto
         status: active
         started: 2012
         peak_year: 2019
         description: Distributed SQL query engine for big data
-        pros: ["Fast interactive queries", "Multiple data source support", "Good community", "Flexible deployment"]
-        cons: ["Complex setup", "Resource intensive", "Limited enterprise support"]
+        pros:
+          - Fast interactive queries
+          - Multiple data source support
+          - Good community
+          - Flexible deployment
+        cons:
+          - Complex setup
+          - Resource intensive
+          - Limited enterprise support
+        trends_id: null
       - name: Trino
         status: emerging
         started: 2020
-        peak_year: "*"
+        peak_year: '*'
         description: Fast distributed SQL query engine for big data analytics
-        pros: ["Fork of Presto with improvements", "Better performance", "Active development", "Good community"]
-        cons: ["Newer fork", "Limited enterprise support", "Complex deployment"]
+        pros:
+          - Fork of Presto with improvements
+          - Better performance
+          - Active development
+          - Good community
+        cons:
+          - Newer fork
+          - Limited enterprise support
+          - Complex deployment
+        trends_id: null

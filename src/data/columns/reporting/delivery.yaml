@@ -1,389 +1,386 @@
-section_name: "Delivery"
+section_name: Delivery
 items:
-  - name: "Email Delivery"
-    description: "Systems for delivering reports and analytics via email"
-    category: "email"
+  - name: Email Delivery
+    description: Systems for delivering reports and analytics via email
+    category: email
     tools:
-      - name: "SendGrid"
-        status: "popular"
+      - name: SendGrid
+        status: popular
         started: 2009
         peak_year: 2020
-        description: "Cloud-based email delivery service with API"
+        description: Cloud-based email delivery service with API
         pros:
-          - "Excellent deliverability"
-          - "Good API"
-          - "Good analytics"
-          - "Multiple integrations"
-          - "Good documentation"
-          - "Good for developers"
+          - Excellent deliverability
+          - Good API
+          - Good analytics
+          - Multiple integrations
+          - Good documentation
+          - Good for developers
         cons:
-          - "Twilio vendor lock-in"
-          - "Expensive for large scale"
-          - "Limited customization"
-          - "Not suitable for complex reports"
-          - "Limited enterprise features"
-          - "Complex pricing"
-      
-      - name: "Mailgun"
-        status: "active"
+          - Twilio vendor lock-in
+          - Expensive for large scale
+          - Limited customization
+          - Not suitable for complex reports
+          - Limited enterprise features
+          - Complex pricing
+        trends_id: null
+      - name: Mailgun
+        status: active
         started: 2010
         peak_year: 2018
-        description: "Email service for developers with API"
+        description: Email service for developers with API
         pros:
-          - "Good API"
-          - "Good deliverability"
-          - "Good analytics"
-          - "Multiple integrations"
-          - "Good documentation"
-          - "Good for developers"
+          - Good API
+          - Good deliverability
+          - Good analytics
+          - Multiple integrations
+          - Good documentation
+          - Good for developers
         cons:
-          - "Mailgun vendor lock-in"
-          - "Expensive for large scale"
-          - "Limited customization"
-          - "Not suitable for complex reports"
-          - "Limited enterprise features"
-          - "Complex pricing"
-      
-      - name: "Amazon SES"
-        status: "active"
+          - Mailgun vendor lock-in
+          - Expensive for large scale
+          - Limited customization
+          - Not suitable for complex reports
+          - Limited enterprise features
+          - Complex pricing
+        trends_id: null
+      - name: Amazon SES
+        status: active
         started: 2011
         peak_year: 2020
-        description: "AWS managed email delivery service"
+        description: AWS managed email delivery service
         pros:
-          - "Good AWS integration"
-          - "Reasonable pricing"
-          - "Good deliverability"
-          - "Good API"
-          - "Good for AWS ecosystem"
-          - "Good scalability"
+          - Good AWS integration
+          - Reasonable pricing
+          - Good deliverability
+          - Good API
+          - Good for AWS ecosystem
+          - Good scalability
         cons:
-          - "AWS vendor lock-in"
-          - "Limited customization"
-          - "Not suitable for complex reports"
-          - "Limited enterprise features"
-          - "Complex setup"
-          - "Limited analytics"
-      
-      - name: "SMTP Servers"
-        status: "active"
+          - AWS vendor lock-in
+          - Limited customization
+          - Not suitable for complex reports
+          - Limited enterprise features
+          - Complex setup
+          - Limited analytics
+        trends_id: null
+      - name: SMTP Servers
+        status: active
         started: 1982
         peak_year: 1995
-        description: "Traditional email delivery using SMTP protocol"
+        description: Traditional email delivery using SMTP protocol
         pros:
-          - "No vendor lock-in"
-          - "Full control"
-          - "No cost per email"
-          - "Good for simple delivery"
-          - "Wide support"
-          - "Good for internal use"
+          - No vendor lock-in
+          - Full control
+          - No cost per email
+          - Good for simple delivery
+          - Wide support
+          - Good for internal use
         cons:
-          - "Complex setup"
-          - "Poor deliverability"
-          - "Limited analytics"
-          - "Not suitable for large scale"
-          - "Limited enterprise features"
-          - "Maintenance overhead"
-
-  - name: "API Delivery"
-    description: "Systems for delivering data and reports via APIs"
-    category: "api"
+          - Complex setup
+          - Poor deliverability
+          - Limited analytics
+          - Not suitable for large scale
+          - Limited enterprise features
+          - Maintenance overhead
+        trends_id: null
+  - name: API Delivery
+    description: Systems for delivering data and reports via APIs
+    category: api
     tools:
-      - name: "REST APIs"
-        status: "popular"
+      - name: REST APIs
+        status: popular
         started: 2000
         peak_year: 2015
-        description: "Representational state transfer API architecture"
+        description: Representational state transfer API architecture
         pros:
-          - "Wide adoption"
-          - "Easy to implement"
-          - "Good documentation"
-          - "Multiple tools"
-          - "Good for simple data"
-          - "No vendor lock-in"
+          - Wide adoption
+          - Easy to implement
+          - Good documentation
+          - Multiple tools
+          - Good for simple data
+          - No vendor lock-in
         cons:
-          - "Limited for large data"
-          - "Not suitable for real-time"
-          - "Limited streaming"
-          - "Not suitable for complex reports"
-          - "Limited enterprise features"
-          - "Basic functionality only"
-      
-      - name: "GraphQL"
-        status: "popular"
+          - Limited for large data
+          - Not suitable for real-time
+          - Limited streaming
+          - Not suitable for complex reports
+          - Limited enterprise features
+          - Basic functionality only
+        trends_id: null
+      - name: GraphQL
+        status: popular
         started: 2015
         peak_year: 2022
-        description: "Query language and runtime for APIs"
+        description: Query language and runtime for APIs
         pros:
-          - "Flexible queries"
-          - "Good performance"
-          - "Single endpoint"
-          - "Good documentation"
-          - "Active community"
-          - "Good for complex data"
+          - Flexible queries
+          - Good performance
+          - Single endpoint
+          - Good documentation
+          - Active community
+          - Good for complex data
         cons:
-          - "Steep learning curve"
-          - "Complex setup"
-          - "Not suitable for simple data"
-          - "Limited enterprise features"
-          - "Not suitable for large data"
-          - "Limited streaming"
-      
-      - name: "gRPC"
-        status: "emerging"
+          - Steep learning curve
+          - Complex setup
+          - Not suitable for simple data
+          - Limited enterprise features
+          - Not suitable for large data
+          - Limited streaming
+        trends_id: null
+      - name: gRPC
+        status: emerging
         started: 2015
         peak_year: 2022
-        description: "High-performance RPC framework"
+        description: High-performance RPC framework
         pros:
-          - "Excellent performance"
-          - "Multiple language support"
-          - "Good streaming"
-          - "Good documentation"
-          - "Active development"
-          - "Good for microservices"
+          - Excellent performance
+          - Multiple language support
+          - Good streaming
+          - Good documentation
+          - Active development
+          - Good for microservices
         cons:
-          - "Steep learning curve"
-          - "Complex setup"
-          - "Not suitable for simple data"
-          - "Limited enterprise features"
-          - "Not suitable for large data"
-          - "Limited tooling"
-      
-      - name: "WebSockets"
-        status: "active"
+          - Steep learning curve
+          - Complex setup
+          - Not suitable for simple data
+          - Limited enterprise features
+          - Not suitable for large data
+          - Limited tooling
+        trends_id: null
+      - name: WebSockets
+        status: active
         started: 2011
         peak_year: 2018
-        description: "Protocol for real-time bidirectional communication"
+        description: Protocol for real-time bidirectional communication
         pros:
-          - "Real-time communication"
-          - "Bidirectional"
-          - "Good performance"
-          - "Wide support"
-          - "Good for streaming"
-          - "No vendor lock-in"
+          - Real-time communication
+          - Bidirectional
+          - Good performance
+          - Wide support
+          - Good for streaming
+          - No vendor lock-in
         cons:
-          - "Complex setup"
-          - "Not suitable for simple data"
-          - "Limited enterprise features"
-          - "Not suitable for large data"
-          - "Limited tooling"
-          - "Steep learning curve"
-
-  - name: "File Delivery"
-    description: "Systems for delivering reports and data as files"
-    category: "files"
+          - Complex setup
+          - Not suitable for simple data
+          - Limited enterprise features
+          - Not suitable for large data
+          - Limited tooling
+          - Steep learning curve
+        trends_id: null
+  - name: File Delivery
+    description: Systems for delivering reports and data as files
+    category: files
     tools:
-      - name: "FTP/SFTP"
-        status: "active"
+      - name: FTP/SFTP
+        status: active
         started: 1971
         peak_year: 1990
-        description: "File transfer protocols for secure file delivery"
+        description: File transfer protocols for secure file delivery
         pros:
-          - "Simple to use"
-          - "Wide support"
-          - "Secure (SFTP)"
-          - "Good for large files"
-          - "No vendor lock-in"
-          - "Good for batch delivery"
+          - Simple to use
+          - Wide support
+          - Secure (SFTP)
+          - Good for large files
+          - No vendor lock-in
+          - Good for batch delivery
         cons:
-          - "Limited automation"
-          - "No real-time delivery"
-          - "Limited enterprise features"
-          - "Not suitable for streaming"
-          - "Limited analytics"
-          - "Outdated technology"
-      
-      - name: "Cloud Storage"
-        status: "popular"
+          - Limited automation
+          - No real-time delivery
+          - Limited enterprise features
+          - Not suitable for streaming
+          - Limited analytics
+          - Outdated technology
+        trends_id: null
+  - name: Cloud Storage
+    description: Cloud-based file storage and delivery services
+    category: storage
+    tools:
+      - name: Amazon S3
+        status: popular
         started: 2006
         peak_year: 2020
-        description: "Cloud-based file storage and delivery services"
-        tools:
-          - name: "Amazon S3"
-            status: "popular"
-            started: 2006
-            peak_year: 2020
-            description: "AWS object storage service"
-            pros:
-              - "Excellent scalability"
-              - "Good performance"
-              - "Good AWS integration"
-              - "Good for large files"
-              - "Good documentation"
-              - "Good for enterprises"
-            cons:
-              - "AWS vendor lock-in"
-              - "Expensive for large scale"
-              - "Limited customization"
-              - "Not suitable for real-time"
-              - "Complex pricing"
-              - "Limited enterprise features"
-          
-          - name: "Google Cloud Storage"
-            status: "popular"
-            started: 2010
-            peak_year: 2020
-            description: "Google's object storage service"
-            pros:
-              - "Good performance"
-              - "Good Google integration"
-              - "Good scalability"
-              - "Good for large files"
-              - "Good documentation"
-              - "Good for Google ecosystem"
-            cons:
-              - "Google vendor lock-in"
-              - "Expensive for large scale"
-              - "Limited customization"
-              - "Not suitable for real-time"
-              - "Complex pricing"
-              - "Limited enterprise features"
-          
-          - name: "Azure Blob Storage"
-            status: "active"
-            started: 2010
-            peak_year: 2020
-            description: "Microsoft's object storage service"
-            pros:
-              - "Good Microsoft integration"
-              - "Good performance"
-              - "Good scalability"
-              - "Good for large files"
-              - "Good documentation"
-              - "Good for Microsoft ecosystem"
-            cons:
-              - "Microsoft vendor lock-in"
-              - "Expensive for large scale"
-              - "Limited customization"
-              - "Not suitable for real-time"
-              - "Complex pricing"
-              - "Limited enterprise features"
-      
-      - name: "CDN Services"
-        status: "popular"
-        started: 1998
-        peak_year: 2015
-        description: "Content delivery networks for fast file distribution"
-        tools:
-          - name: "Cloudflare"
-            status: "popular"
-            started: 2009
-            peak_year: 2022
-            description: "Global CDN and security platform"
-            pros:
-              - "Global presence"
-              - "Good performance"
-              - "Good security"
-              - "Reasonable pricing"
-              - "Good documentation"
-              - "Good for web applications"
-            cons:
-              - "Cloudflare vendor lock-in"
-              - "Limited customization"
-              - "Not suitable for large files"
-              - "Limited enterprise features"
-              - "Complex setup"
-              - "Limited analytics"
-          
-          - name: "Akamai"
-            status: "active"
-            started: 1998
-            peak_year: 2010
-            description: "Enterprise CDN and security platform"
-            pros:
-              - "Global presence"
-              - "Excellent performance"
-              - "Enterprise features"
-              - "Professional support"
-              - "Good security"
-              - "Mature platform"
-            cons:
-              - "Very expensive"
-              - "Akamai vendor lock-in"
-              - "Complex setup"
-              - "Not suitable for large files"
-              - "Limited customization"
-              - "Outdated architecture"
-
-  - name: "Real-time Delivery"
-    description: "Systems for delivering data and reports in real-time"
-    category: "realtime"
+        description: AWS object storage service
+        pros:
+          - Excellent scalability
+          - Good performance
+          - Good AWS integration
+          - Good for large files
+          - Good documentation
+          - Good for enterprises
+        cons:
+          - AWS vendor lock-in
+          - Expensive for large scale
+          - Limited customization
+          - Not suitable for real-time
+          - Complex pricing
+          - Limited enterprise features
+        trends_id: null
+      - name: Google Cloud Storage
+        status: popular
+        started: 2010
+        peak_year: 2020
+        description: Google's object storage service
+        pros:
+          - Good performance
+          - Good Google integration
+          - Good scalability
+          - Good for large files
+          - Good documentation
+          - Good for Google ecosystem
+        cons:
+          - Google vendor lock-in
+          - Expensive for large scale
+          - Limited customization
+          - Not suitable for real-time
+          - Complex pricing
+          - Limited enterprise features
+        trends_id: null
+      - name: Azure Blob Storage
+        status: active
+        started: 2010
+        peak_year: 2020
+        description: Microsoft's object storage service
+        pros:
+          - Good Microsoft integration
+          - Good performance
+          - Good scalability
+          - Good for large files
+          - Good documentation
+          - Good for Microsoft ecosystem
+        cons:
+          - Microsoft vendor lock-in
+          - Expensive for large scale
+          - Limited customization
+          - Not suitable for real-time
+          - Complex pricing
+          - Limited enterprise features
+        trends_id: null
+  - name: CDN Services
+    description: Content delivery networks for fast file distribution
+    category: cdn
     tools:
-      - name: "Apache Kafka"
-        status: "popular"
+      - name: Cloudflare
+        status: popular
+        started: 2009
+        peak_year: 2022
+        description: Global CDN and security platform
+        pros:
+          - Global presence
+          - Good performance
+          - Good security
+          - Reasonable pricing
+          - Good documentation
+          - Good for web applications
+        cons:
+          - Cloudflare vendor lock-in
+          - Limited customization
+          - Not suitable for large files
+          - Limited enterprise features
+          - Complex setup
+          - Limited analytics
+        trends_id: null
+      - name: Akamai
+        status: active
+        started: 1998
+        peak_year: 2010
+        description: Enterprise CDN and security platform
+        pros:
+          - Global presence
+          - Excellent performance
+          - Enterprise features
+          - Professional support
+          - Good security
+          - Mature platform
+        cons:
+          - Very expensive
+          - Akamai vendor lock-in
+          - Complex setup
+          - Not suitable for large files
+          - Limited customization
+          - Outdated architecture
+        trends_id: null
+  - name: Real-time Delivery
+    description: Systems for delivering data and reports in real-time
+    category: realtime
+    tools:
+      - name: Apache Kafka
+        status: popular
         started: 2011
-        peak_year: "*"
-        description: "Distributed streaming platform for real-time data delivery"
+        peak_year: '*'
+        description: Distributed streaming platform for real-time data delivery
         pros:
-          - "Excellent throughput"
-          - "Real-time delivery"
-          - "Good scalability"
-          - "Rich ecosystem"
-          - "Active community"
-          - "No vendor lock-in"
+          - Excellent throughput
+          - Real-time delivery
+          - Good scalability
+          - Rich ecosystem
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Resource intensive"
-          - "Limited enterprise features"
-          - "Not suitable for simple data"
-          - "Limited analytics"
-      
-      - name: "Apache Pulsar"
-        status: "emerging"
+          - Complex setup
+          - Steep learning curve
+          - Resource intensive
+          - Limited enterprise features
+          - Not suitable for simple data
+          - Limited analytics
+        trends_id: null
+      - name: Apache Pulsar
+        status: emerging
         started: 2016
-        peak_year: "*"
-        description: "Cloud-native distributed messaging and streaming platform"
+        peak_year: '*'
+        description: Cloud-native distributed messaging and streaming platform
         pros:
-          - "Cloud-native architecture"
-          - "Good performance"
-          - "Real-time delivery"
-          - "Good scalability"
-          - "Active development"
-          - "No vendor lock-in"
+          - Cloud-native architecture
+          - Good performance
+          - Real-time delivery
+          - Good scalability
+          - Active development
+          - No vendor lock-in
         cons:
-          - "Newer platform"
-          - "Limited ecosystem"
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Limited enterprise features"
-          - "Not suitable for simple data"
-      
-      - name: "Redis"
-        status: "popular"
+          - Newer platform
+          - Limited ecosystem
+          - Complex setup
+          - Steep learning curve
+          - Limited enterprise features
+          - Not suitable for simple data
+        trends_id: null
+      - name: Redis
+        status: popular
         started: 2009
         peak_year: 2018
-        description: "In-memory data structure store with pub/sub capabilities"
+        description: In-memory data structure store with pub/sub capabilities
         pros:
-          - "Excellent performance"
-          - "Real-time delivery"
-          - "Multiple data structures"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
+          - Excellent performance
+          - Real-time delivery
+          - Multiple data structures
+          - Good documentation
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Memory limitations"
-          - "Not suitable for large data"
-          - "Limited persistence"
-          - "Limited enterprise features"
-          - "Not suitable for complex reports"
-          - "Limited analytics"
-      
-      - name: "RabbitMQ"
-        status: "active"
+          - Memory limitations
+          - Not suitable for large data
+          - Limited persistence
+          - Limited enterprise features
+          - Not suitable for complex reports
+          - Limited analytics
+        trends_id: null
+      - name: RabbitMQ
+        status: active
         started: 2007
         peak_year: 2015
-        description: "Open source message broker with real-time delivery"
+        description: Open source message broker with real-time delivery
         pros:
-          - "Good performance"
-          - "Real-time delivery"
-          - "Multiple protocols"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
+          - Good performance
+          - Real-time delivery
+          - Multiple protocols
+          - Good documentation
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Complex setup"
-          - "Steep learning curve"
-          - "Not suitable for large data"
-          - "Limited enterprise features"
-          - "Not suitable for complex reports"
-          - "Limited analytics"
+          - Complex setup
+          - Steep learning curve
+          - Not suitable for large data
+          - Limited enterprise features
+          - Not suitable for complex reports
+          - Limited analytics
+        trends_id: null

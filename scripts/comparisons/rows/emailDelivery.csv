@@ -1,0 +1,25 @@
+Feature,Amazon SES,Mailgun,SMTP Servers,SendGrid
+Platform Type,Cloud email service,Cloud email service,Email server,Cloud email service
+Deployment Model,Cloud (AWS),Cloud (SaaS),On-premise,Cloud (SaaS)
+License,Proprietary (AWS),Proprietary (subscription),Open source,Proprietary (subscription)
+Cost Model,Pay-per-use + volume,Pay-per-use + volume,Free + infrastructure,Pay-per-use + volume
+Email Volume,High (enterprise),High (developer),Unlimited (self-hosted),High (marketing)
+Delivery Rate,Excellent (AWS infrastructure),Excellent (optimized),Good (depends on setup),Excellent (optimized)
+Spam Protection,Advanced (AWS reputation),Advanced (reputation),Basic (manual),Advanced (reputation)
+Bounce Handling,Advanced (automatic),Advanced (automatic),Basic (manual),Advanced (automatic)
+Analytics,Advanced (CloudWatch),Advanced (comprehensive),Basic (logs),Advanced (comprehensive)
+API Access,REST API + SDKs,REST API + SDKs,SMTP protocol,REST API + SDKs
+Templates,Basic (text/HTML),Advanced (templates),Basic (manual),Advanced (templates)
+Scheduling,Advanced (automated),Advanced (automated),Basic (manual),Advanced (automated)
+Rate Limiting,Advanced (managed),Advanced (managed),Basic (manual),Advanced (managed)
+Security,Enterprise-grade (AWS),Good (encryption),Basic (manual),Good (encryption)
+Compliance,SOC, PCI, HIPAA,GDPR, CCPA,GDPR, CCPA,GDPR, CCPA
+Scalability,Excellent (managed),Excellent (managed),Good (manual scaling),Excellent (managed)
+Performance,Excellent (AWS infrastructure),Excellent (optimized),Good (server dependent),Excellent (optimized)
+Learning Curve,Moderate (AWS),Easy (developer-friendly),Steep (server admin),Easy (user-friendly)
+Documentation,Excellent (AWS),Good (comprehensive),Good (server docs),Good (comprehensive)
+Community Support,Good (AWS community),Good (developer community),Good (server community),Good (user community)
+Monitoring,CloudWatch integration,Advanced monitoring,Basic (server logs),Advanced monitoring
+Strengths,AWS integration managed service,Developer-friendly managed service,Free self-hosted,User-friendly managed service
+Weaknesses,AWS lock-in,Vendor lock-in,Complex setup,Vendor lock-in
+Best For,AWS shops managed email,Developer-friendly email delivery,Self-hosted email delivery,User-friendly email delivery

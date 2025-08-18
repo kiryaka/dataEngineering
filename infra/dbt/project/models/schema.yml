@@ -1,0 +1,62 @@
+version: 2
+
+sources:
+  - name: raw_data
+    database: superset
+    schema: public
+    description: "Raw data sources for the vibe-lab project"
+    
+    tables:
+      - name: raw_tools
+        description: "Raw tools data from YAML files"
+        columns:
+          - name: tool_id
+            description: "Primary key for tools"
+            tests:
+              - unique
+              - not_null
+          - name: tool_name
+            description: "Display name of the tool"
+            tests:
+              - not_null
+          - name: tool_string_key
+            description: "Searchable string key for the tool (nullable but unique)"
+            tests:
+              - unique
+
+          - name: column_name
+            description: "Architecture column (storage, etl, analysis, etc.)"
+            tests:
+              - not_null
+          - name: section_name
+            description: "Architecture section within column"
+            tests:
+              - not_null
+          - name: row_name
+            description: "Architecture row within section"
+            tests:
+              - not_null
+          - name: status
+            description: "Tool status (active, deprecated, emerging, popular)"
+            tests:
+              - not_null
+              - accepted_values:
+                  values: ['active', 'deprecated', 'emerging', 'popular']
+          - name: started_year
+            description: "Year when tool was introduced"
+          - name: peak_year
+            description: "Peak year or * for currently active"
+          - name: description
+            description: "Tool description"
+          - name: pros
+            description: "Array of tool advantages"
+          - name: cons
+            description: "Array of tool disadvantages"
+          - name: created_at
+            description: "When the record was created"
+            tests:
+              - not_null
+          - name: updated_at
+            description: "When the record was last updated"
+            tests:
+              - not_null

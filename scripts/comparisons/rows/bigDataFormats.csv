@@ -1,0 +1,17 @@
+Feature,Apache ORC,Apache Parquet,Arrow,Avro
+Format Type,Columnar storage,Columnar storage,Columnar in-memory,Row-based serialization
+Compression,Excellent,Excellent,Good,Good
+Query Performance,Excellent,Excellent,Excellent,Moderate
+Schema Evolution,Yes,Yes,Yes,Yes
+Language Support,Java,Multiple,Multiple,Multiple
+Memory Usage,Low,Low,High,Low
+File Size,Very Small,Very Small,Moderate,Small
+Read Performance,Excellent,Excellent,Excellent,Good
+Write Performance,Good,Good,Excellent,Good
+Random Access,Yes,Yes,Yes,No
+Streaming Support,Yes,Yes,Yes,Yes
+Hadoop Integration,Excellent,Excellent,Good,Excellent
+Cloud Storage,Yes,Yes,Yes,Yes
+Strengths,Excellent compression fast queries,Excellent compression fast queries,High performance in-memory processing,Schema evolution streaming support
+Weaknesses,Limited language support,Complex setup,High memory usage,Slower query performance
+Best For,Hadoop ecosystem analytics,Data warehousing analytics,High-performance computing,Streaming data processing

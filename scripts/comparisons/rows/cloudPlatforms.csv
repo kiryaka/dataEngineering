@@ -1,0 +1,17 @@
+Feature,AWS,Google Cloud Platform,IBM Cloud,Microsoft Azure,Oracle Cloud
+Platform Type,Comprehensive cloud platform,Comprehensive cloud platform,Enterprise cloud platform,Microsoft cloud platform,Enterprise cloud platform
+Global Regions,25+ regions,35+ regions,20+ regions,60+ regions,30+ regions
+Compute Services,EC2, Lambda, ECS,Compute Engine, Cloud Functions,Cloud Functions, Virtual Servers,VM, Functions, App Service,Compute instances, Functions
+Storage Services,S3, EBS, Glacier,Cloud Storage, Cloud SQL,Cloud Object Storage, Cloud Databases,Blob Storage, SQL Database,Object Storage, Database
+Database Services,RDS, DynamoDB, Redshift,Cloud SQL, BigQuery, Cloud Spanner,Cloud Databases, Cloudant,SQL Database, Cosmos DB, Autonomous Database
+AI/ML Services,SageMaker, Rekognition, Comprehend,Vertex AI, AutoML, Vision AI,Watson AI, Watson Studio,Azure ML, Cognitive Services,Oracle AI, Oracle ML
+Security Features,IAM, KMS, WAF,Cloud IAM, Cloud KMS, Cloud Armor,Cloud IAM, Cloud Security,Azure AD, Key Vault, Security Center,Cloud Guard, Vault
+Cost Model,Pay-per-use + reserved instances,Pay-per-use + sustained use,Pay-per-use + enterprise,Pay-per-use + enterprise,Pay-per-use + enterprise
+Learning Curve,Moderate (comprehensive),Moderate (Google ecosystem),Moderate (enterprise),Moderate (Microsoft ecosystem),Moderate (enterprise)
+Integration,Extensive ecosystem,Google ecosystem,Enterprise ecosystem,Microsoft ecosystem,Oracle ecosystem
+Networking,VPC, CloudFront, Route 53,Cloud VPC, Cloud CDN, Cloud DNS,Cloud VPC, Cloud Load Balancer,Azure VNet, Azure CDN, Azure DNS,Cloud VCN, Cloud Load Balancer
+Monitoring,CloudWatch, CloudTrail,Cloud Monitoring, Cloud Logging,Cloud Monitoring, Cloud Logging,Azure Monitor, Application Insights,Cloud Monitoring, Cloud Logging
+Compliance,SOC, PCI, HIPAA, FedRAMP,SOC, PCI, HIPAA, FedRAMP,SOC, PCI, HIPAA, FedRAMP,SOC, PCI, HIPAA, FedRAMP,SOC, PCI, HIPAA, FedRAMP
+Strengths,Market leader comprehensive services,Excellent AI/ML Google ecosystem,Enterprise focus hybrid cloud,Microsoft ecosystem integration,Enterprise Oracle integration
+Weaknesses,Complex pricing vendor lock-in,Google ecosystem dependency,Smaller market share,Microsoft ecosystem dependency,Smaller market share
+Best For,Comprehensive cloud services,AI/ML Google ecosystem,Enterprise hybrid cloud,Microsoft ecosystem,Oracle enterprise customers

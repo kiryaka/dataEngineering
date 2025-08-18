@@ -1,4 +1,3 @@
-# Data ingestion components
 section_name: Ingestion
 items:
   - name: Batch Processing
@@ -8,39 +7,89 @@ items:
       - name: Apache Spark
         status: popular
         started: 2014
-        peak_year: "*"
+        peak_year: '*'
         description: Unified analytics engine for large-scale data processing and ingestion
-        pros: ["High performance and scalability", "Multiple language support (Python, Java, Scala, R)", "Rich ecosystem and connectors", "Excellent for large-scale data ingestion", "Good integration with data lakes"]
-        cons: ["Complex setup and tuning", "Resource intensive", "Steep learning curve", "Memory management challenges"]
+        pros:
+          - High performance and scalability
+          - Multiple language support (Python, Java, Scala, R)
+          - Rich ecosystem and connectors
+          - Excellent for large-scale data ingestion
+          - Good integration with data lakes
+        cons:
+          - Complex setup and tuning
+          - Resource intensive
+          - Steep learning curve
+          - Memory management challenges
+        trends_id: null
       - name: Apache Airflow
         status: popular
         started: 2015
-        peak_year: "*"
+        peak_year: '*'
         description: Platform to programmatically author, schedule, and monitor data pipelines
-        pros: ["Rich ecosystem of operators", "Excellent monitoring and alerting", "Python-based DAGs", "Great community support", "Good for orchestrating complex ingestion workflows"]
-        cons: ["Complex setup and configuration", "Resource overhead for small pipelines", "Steep learning curve", "Limited real-time capabilities"]
+        pros:
+          - Rich ecosystem of operators
+          - Excellent monitoring and alerting
+          - Python-based DAGs
+          - Great community support
+          - Good for orchestrating complex ingestion workflows
+        cons:
+          - Complex setup and configuration
+          - Resource overhead for small pipelines
+          - Steep learning curve
+          - Limited real-time capabilities
+        trends_id: null
       - name: Apache NiFi
         status: active
         started: 2014
         peak_year: 2020
         description: Real-time data ingestion and distribution system
-        pros: ["Visual pipeline design", "Real-time streaming capabilities", "Built-in monitoring", "Good for data flow orchestration", "Excellent for IoT and streaming ingestion"]
-        cons: ["Java-based", "resource intensive", "Complex UI for large pipelines", "Limited Python integration", "Not ideal for batch processing"]
+        pros:
+          - Visual pipeline design
+          - Real-time streaming capabilities
+          - Built-in monitoring
+          - Good for data flow orchestration
+          - Excellent for IoT and streaming ingestion
+        cons:
+          - Java-based
+          - resource intensive
+          - Complex UI for large pipelines
+          - Limited Python integration
+          - Not ideal for batch processing
+        trends_id: null
       - name: Talend
         status: active
         started: 2005
         peak_year: 2018
         description: Enterprise data integration and ETL platform
-        pros: ["Visual development environment", "Enterprise-grade features", "Good documentation", "Multiple deployment options", "Comprehensive data quality features"]
-        cons: ["Expensive licensing", "Vendor lock-in", "Limited open source version", "Complex for simple use cases"]
+        pros:
+          - Visual development environment
+          - Enterprise-grade features
+          - Good documentation
+          - Multiple deployment options
+          - Comprehensive data quality features
+        cons:
+          - Expensive licensing
+          - Vendor lock-in
+          - Limited open source version
+          - Complex for simple use cases
+        trends_id: null
       - name: Informatica PowerCenter
         status: active
         started: 1993
         peak_year: 2015
         description: Enterprise data integration platform with extensive connectivity
-        pros: ["Mature and stable platform", "Extensive connector library", "Enterprise-grade security", "Good performance optimization", "Comprehensive metadata management"]
-        cons: ["Very expensive", "Complex licensing model", "Vendor lock-in", "Limited modern data stack integration"]
-
+        pros:
+          - Mature and stable platform
+          - Extensive connector library
+          - Enterprise-grade security
+          - Good performance optimization
+          - Comprehensive metadata management
+        cons:
+          - Very expensive
+          - Complex licensing model
+          - Vendor lock-in
+          - Limited modern data stack integration
+        trends_id: null
   - name: Big Data Processing
     description: Legacy big data processing tools from the Hadoop era
     category: ingestion
@@ -50,30 +99,76 @@ items:
         started: 2009
         peak_year: 2018
         description: Tool for transferring data between Hadoop and relational databases
-        pros: ["Good Hadoop integration", "Simple data transfer", "Good documentation", "Active community", "No vendor lock-in", "Good for batch transfers"]
-        cons: ["No longer actively developed", "Limited modern features", "Hadoop dependency", "Complex setup", "Limited real-time capabilities", "Outdated architecture"]
+        pros:
+          - Good Hadoop integration
+          - Simple data transfer
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Good for batch transfers
+        cons:
+          - No longer actively developed
+          - Limited modern features
+          - Hadoop dependency
+          - Complex setup
+          - Limited real-time capabilities
+          - Outdated architecture
+        trends_id: null
       - name: Apache Flume
         status: deprecated
         started: 2011
         peak_year: 2018
         description: Distributed system for collecting, aggregating, and moving large amounts of log data
-        pros: ["Good for log collection", "Distributed architecture", "Good Hadoop integration", "Good documentation", "Active community", "No vendor lock-in"]
-        cons: ["No longer actively developed", "Limited modern features", "Hadoop dependency", "Complex setup", "Limited real-time capabilities", "Outdated architecture"]
+        pros:
+          - Good for log collection
+          - Distributed architecture
+          - Good Hadoop integration
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+        cons:
+          - No longer actively developed
+          - Limited modern features
+          - Hadoop dependency
+          - Complex setup
+          - Limited real-time capabilities
+          - Outdated architecture
+        trends_id: null
       - name: Apache Oozie
         status: deprecated
         started: 2010
         peak_year: 2018
         description: Workflow scheduler system for managing Apache Hadoop jobs
-        pros: ["Good Hadoop integration", "Workflow management", "Good documentation", "Active community", "No vendor lock-in", "Good for complex workflows"]
-        cons: ["No longer actively developed", "Limited modern features", "Hadoop dependency", "Complex setup", "Limited real-time capabilities", "Outdated architecture"]
+        pros:
+          - Good Hadoop integration
+          - Workflow management
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Good for complex workflows
+        cons:
+          - No longer actively developed
+          - Limited modern features
+          - Hadoop dependency
+          - Complex setup
+          - Limited real-time capabilities
+          - Outdated architecture
+        trends_id: null
       - name: Apache Storm
         status: deprecated
         started: 2011
         peak_year: 2016
         description: Distributed real-time computation system
-        pros: ["Real-time processing", "Fault tolerance", "Horizontal scalability"]
-        cons: ["No longer actively developed", "Limited modern features", "Complex topology management", "Poor performance compared to modern alternatives"]
-
+        pros:
+          - Real-time processing
+          - Fault tolerance
+          - Horizontal scalability
+        cons:
+          - No longer actively developed
+          - Limited modern features
+          - Complex topology management
+          - Poor performance compared to modern alternatives
+        trends_id: null
   - name: Stream Processing
     description: Real-time streaming data processing platforms
     category: ingestion
@@ -81,32 +176,74 @@ items:
       - name: Apache Kafka
         status: popular
         started: 2011
-        peak_year: "*"
+        peak_year: '*'
         description: Distributed streaming platform for building real-time data pipelines
-        pros: ["High throughput and scalability", "Excellent durability and fault tolerance", "Rich ecosystem", "Industry standard", "Great for real-time ingestion"]
-        cons: ["Complex operational overhead", "Steep learning curve", "Resource intensive", "Not designed for batch processing"]
+        pros:
+          - High throughput and scalability
+          - Excellent durability and fault tolerance
+          - Rich ecosystem
+          - Industry standard
+          - Great for real-time ingestion
+        cons:
+          - Complex operational overhead
+          - Steep learning curve
+          - Resource intensive
+          - Not designed for batch processing
+        trends_id: null
       - name: Apache Flink
         status: popular
         started: 2014
         peak_year: 2022
         description: Stream processing framework with exactly-once semantics
-        pros: ["Exactly-once processing", "Excellent performance", "Rich windowing operations", "Good for complex streaming logic", "Unified batch and streaming"]
-        cons: ["Complex deployment", "Limited SQL support", "Resource intensive", "Steep learning curve"]
+        pros:
+          - Exactly-once processing
+          - Excellent performance
+          - Rich windowing operations
+          - Good for complex streaming logic
+          - Unified batch and streaming
+        cons:
+          - Complex deployment
+          - Limited SQL support
+          - Resource intensive
+          - Steep learning curve
+        trends_id: null
       - name: Apache Pulsar
         status: emerging
         started: 2016
-        peak_year: "*"
+        peak_year: '*'
         description: Cloud-native distributed messaging and streaming platform
-        pros: ["Cloud-native architecture", "Multi-tenancy support", "Good performance", "Flexible messaging models", "Built-in functions framework"]
-        cons: ["Newer platform", "Smaller community", "Complex setup", "Limited ecosystem"]
+        pros:
+          - Cloud-native architecture
+          - Multi-tenancy support
+          - Good performance
+          - Flexible messaging models
+          - Built-in functions framework
+        cons:
+          - Newer platform
+          - Smaller community
+          - Complex setup
+          - Limited ecosystem
+        trends_id: null
       - name: Apache Samza
         status: deprecated
         started: 2013
         peak_year: 2018
         description: Distributed stream processing framework built on Apache Kafka
-        pros: ["Good Kafka integration", "Distributed processing", "Good performance", "Good documentation", "Active community", "No vendor lock-in"]
-        cons: ["No longer actively developed", "Limited modern features", "Kafka dependency", "Complex setup", "Limited real-time capabilities", "Outdated architecture"]
-
+        pros:
+          - Good Kafka integration
+          - Distributed processing
+          - Good performance
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+        cons:
+          - No longer actively developed
+          - Limited modern features
+          - Kafka dependency
+          - Complex setup
+          - Limited real-time capabilities
+          - Outdated architecture
+        trends_id: null
   - name: Change Data Capture
     description: Tools for capturing and replicating database changes
     category: ingestion
@@ -114,32 +251,72 @@ items:
       - name: Debezium
         status: popular
         started: 2017
-        peak_year: "*"
+        peak_year: '*'
         description: Distributed platform for change data capture
-        pros: ["Open source", "Multiple database support", "Kafka integration", "Excellent documentation", "Active community"]
-        cons: ["JVM-based", "resource overhead", "Complex setup for production", "Limited cloud-native features", "Not suitable for batch processing"]
+        pros:
+          - Open source
+          - Multiple database support
+          - Kafka integration
+          - Excellent documentation
+          - Active community
+        cons:
+          - JVM-based
+          - resource overhead
+          - Complex setup for production
+          - Limited cloud-native features
+          - Not suitable for batch processing
+        trends_id: null
       - name: AWS DMS
         status: active
         started: 2015
         peak_year: 2022
         description: Managed database migration and replication service
-        pros: ["Fully managed service", "Multiple database support", "Good monitoring", "AWS integration", "Reliable and scalable"]
-        cons: ["AWS vendor lock-in", "Limited customization", "Cost for large datasets", "Not suitable for real-time streaming"]
+        pros:
+          - Fully managed service
+          - Multiple database support
+          - Good monitoring
+          - AWS integration
+          - Reliable and scalable
+        cons:
+          - AWS vendor lock-in
+          - Limited customization
+          - Cost for large datasets
+          - Not suitable for real-time streaming
+        trends_id: null
       - name: Confluent Connect
         status: active
         started: 2016
         peak_year: 2021
         description: Kafka Connect ecosystem for data streaming
-        pros: ["Rich connector ecosystem", "Kafka-native", "Good performance", "Enterprise support available", "Excellent for streaming ingestion"]
-        cons: ["Kafka dependency", "Complex configuration", "Limited non-Kafka targets", "Resource intensive"]
+        pros:
+          - Rich connector ecosystem
+          - Kafka-native
+          - Good performance
+          - Enterprise support available
+          - Excellent for streaming ingestion
+        cons:
+          - Kafka dependency
+          - Complex configuration
+          - Limited non-Kafka targets
+          - Resource intensive
+        trends_id: null
       - name: Oracle GoldenGate
         status: active
         started: 1995
         peak_year: 2015
         description: Real-time data integration and replication platform
-        pros: ["Mature and stable", "Excellent Oracle integration", "High performance", "Enterprise-grade features", "Good for legacy systems"]
-        cons: ["Very expensive", "Oracle-centric", "Complex licensing", "Limited modern data stack integration"]
-
+        pros:
+          - Mature and stable
+          - Excellent Oracle integration
+          - High performance
+          - Enterprise-grade features
+          - Good for legacy systems
+        cons:
+          - Very expensive
+          - Oracle-centric
+          - Complex licensing
+          - Limited modern data stack integration
+        trends_id: null
   - name: API Integration
     description: Tools for integrating with various APIs and services
     category: ingestion
@@ -149,37 +326,86 @@ items:
         started: 2007
         peak_year: 2018
         description: Integration framework with enterprise integration patterns
-        pros: ["Rich component library", "Enterprise integration patterns", "Multiple language support", "Mature and stable", "Good for complex integrations"]
-        cons: ["Java-centric", "Complex for simple use cases", "Steep learning curve", "Not designed for big data"]
+        pros:
+          - Rich component library
+          - Enterprise integration patterns
+          - Multiple language support
+          - Mature and stable
+          - Good for complex integrations
+        cons:
+          - Java-centric
+          - Complex for simple use cases
+          - Steep learning curve
+          - Not designed for big data
+        trends_id: null
       - name: Zapier
         status: popular
         started: 2011
         peak_year: 2022
         description: No-code automation platform for connecting apps and services
-        pros: ["Easy to use", "Hundreds of integrations", "No coding required", "Good for business users", "Reliable service"]
-        cons: ["Limited customization", "Expensive for high volume", "Vendor lock-in", "Not suitable for enterprise data"]
+        pros:
+          - Easy to use
+          - Hundreds of integrations
+          - No coding required
+          - Good for business users
+          - Reliable service
+        cons:
+          - Limited customization
+          - Expensive for high volume
+          - Vendor lock-in
+          - Not suitable for enterprise data
+        trends_id: null
       - name: n8n
         status: emerging
         started: 2019
-        peak_year: "*"
+        peak_year: '*'
         description: Open source workflow automation tool
-        pros: ["Open source", "Self-hosted option", "Good visual editor", "Active development", "Free for self-hosting"]
-        cons: ["Newer platform", "Smaller community", "Limited enterprise features", "Requires technical expertise"]
+        pros:
+          - Open source
+          - Self-hosted option
+          - Good visual editor
+          - Active development
+          - Free for self-hosting
+        cons:
+          - Newer platform
+          - Smaller community
+          - Limited enterprise features
+          - Requires technical expertise
+        trends_id: null
       - name: MuleSoft Anypoint
         status: active
         started: 2006
         peak_year: 2018
         description: Enterprise integration platform for APIs and data
-        pros: ["Enterprise-grade features", "Good API management", "Visual development", "Comprehensive tooling", "Good for complex integrations"]
-        cons: ["Very expensive", "Salesforce vendor lock-in", "Complex setup", "Overkill for simple use cases"]
+        pros:
+          - Enterprise-grade features
+          - Good API management
+          - Visual development
+          - Comprehensive tooling
+          - Good for complex integrations
+        cons:
+          - Very expensive
+          - Salesforce vendor lock-in
+          - Complex setup
+          - Overkill for simple use cases
+        trends_id: null
       - name: Boomi
         status: active
         started: 2000
         peak_year: 2018
         description: Cloud-native integration platform as a service
-        pros: ["Cloud-native", "Good for hybrid environments", "Visual development", "Good performance", "Enterprise features"]
-        cons: ["Expensive", "Dell vendor lock-in", "Limited customization", "Complex pricing model"]
-
+        pros:
+          - Cloud-native
+          - Good for hybrid environments
+          - Visual development
+          - Good performance
+          - Enterprise features
+        cons:
+          - Expensive
+          - Dell vendor lock-in
+          - Limited customization
+          - Complex pricing model
+        trends_id: null
   - name: Enterprise Legacy Systems
     description: Integration with traditional enterprise systems
     category: ingestion
@@ -189,40 +415,118 @@ items:
         started: 1996
         peak_year: 2015
         description: Enterprise data integration platform from IBM
-        pros: ["Enterprise features", "Good performance", "Professional support", "Good documentation", "Mature platform", "Good for large enterprises"]
-        cons: ["Very expensive", "IBM vendor lock-in", "Complex setup", "Limited modern features", "Outdated architecture", "Not actively developed"]
+        pros:
+          - Enterprise features
+          - Good performance
+          - Professional support
+          - Good documentation
+          - Mature platform
+          - Good for large enterprises
+        cons:
+          - Very expensive
+          - IBM vendor lock-in
+          - Complex setup
+          - Limited modern features
+          - Outdated architecture
+          - Not actively developed
+        trends_id: null
       - name: SAS Data Integration Studio
         status: deprecated
         started: 2000
         peak_year: 2015
         description: SAS platform for data integration and ETL
-        pros: ["Good SAS integration", "Enterprise features", "Professional support", "Good documentation", "Mature platform", "Good for SAS environments"]
-        cons: ["Very expensive", "SAS vendor lock-in", "Complex setup", "Limited modern features", "Outdated architecture", "Not actively developed"]
+        pros:
+          - Good SAS integration
+          - Enterprise features
+          - Professional support
+          - Good documentation
+          - Mature platform
+          - Good for SAS environments
+        cons:
+          - Very expensive
+          - SAS vendor lock-in
+          - Complex setup
+          - Limited modern features
+          - Outdated architecture
+          - Not actively developed
+        trends_id: null
       - name: Ab Initio
         status: deprecated
         started: 1995
         peak_year: 2015
         description: Enterprise data integration platform
-        pros: ["Enterprise features", "Good performance", "Professional support", "Good documentation", "Mature platform", "Good for large enterprises"]
-        cons: ["Very expensive", "Vendor lock-in", "Complex setup", "Limited modern features", "Outdated architecture", "Not actively developed"]
+        pros:
+          - Enterprise features
+          - Good performance
+          - Professional support
+          - Good documentation
+          - Mature platform
+          - Good for large enterprises
+        cons:
+          - Very expensive
+          - Vendor lock-in
+          - Complex setup
+          - Limited modern features
+          - Outdated architecture
+          - Not actively developed
+        trends_id: null
       - name: Mainframe Systems
         status: deprecated
         started: 1960
         peak_year: 2000
         description: Traditional mainframe data processing systems
-        pros: ["Reliable", "High performance", "Enterprise features", "Professional support", "Mature platform", "Good for legacy systems"]
-        cons: ["Very expensive", "Vendor lock-in", "Complex setup", "Limited modern features", "Outdated architecture", "Not actively developed"]
+        pros:
+          - Reliable
+          - High performance
+          - Enterprise features
+          - Professional support
+          - Mature platform
+          - Good for legacy systems
+        cons:
+          - Very expensive
+          - Vendor lock-in
+          - Complex setup
+          - Limited modern features
+          - Outdated architecture
+          - Not actively developed
+        trends_id: null
       - name: SAP Systems
         status: active
         started: 1972
         peak_year: 2010
         description: SAP enterprise resource planning systems
-        pros: ["Enterprise features", "Good integration", "Professional support", "Good documentation", "Mature platform", "Good for SAP environments"]
-        cons: ["Very expensive", "SAP vendor lock-in", "Complex setup", "Limited modern features", "Outdated architecture", "Limited modern integration"]
+        pros:
+          - Enterprise features
+          - Good integration
+          - Professional support
+          - Good documentation
+          - Mature platform
+          - Good for SAP environments
+        cons:
+          - Very expensive
+          - SAP vendor lock-in
+          - Complex setup
+          - Limited modern features
+          - Outdated architecture
+          - Limited modern integration
+        trends_id: null
       - name: Salesforce
         status: popular
         started: 1999
         peak_year: 2020
         description: Cloud-based customer relationship management platform
-        pros: ["Cloud-native", "Good integration", "Professional support", "Good documentation", "Modern platform", "Good for CRM data"]
-        cons: ["Expensive", "Salesforce vendor lock-in", "Complex setup", "Limited customization", "Limited modern features", "Complex pricing"]
+        pros:
+          - Cloud-native
+          - Good integration
+          - Professional support
+          - Good documentation
+          - Modern platform
+          - Good for CRM data
+        cons:
+          - Expensive
+          - Salesforce vendor lock-in
+          - Complex setup
+          - Limited customization
+          - Limited modern features
+          - Complex pricing
+        trends_id: null

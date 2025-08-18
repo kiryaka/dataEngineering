@@ -8,11 +8,16 @@
     "build": "tsc && vite build",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vite preview",
-    "generate-overview": "node scripts/generate-architecture-overview.js",
-    "check-yaml": "node scripts/check-yaml-structure.js",
-    "convert-yaml": "node scripts/convert-yaml-structure.js",
-    "update-peak-years": "node scripts/update-peak-years.js",
-    "generate-structural": "node scripts/generate-structural-overview.js"
+    "generate-overview": "node scripts/architecture-generation/generate-architecture-overview.js",
+    "check-yaml": "node scripts/utilities/check-yaml-structure.js",
+    "convert-yaml": "node scripts/utilities/convert-yaml-structure.js",
+    "update-peak-years": "node scripts/utilities/update-peak-years.js",
+    "generate-structural": "node scripts/architecture-generation/generate-structural-overview.js",
+    "add-trends-ids": "node scripts/trends-extraction/add-trends-ids.js",
+    "extract-trends-ids": "python3 scripts/trends-extraction/extract-trends-ids.py",
+    "extract-trends-ids-simple": "python3 scripts/trends-extraction/extract-trends-ids-simple.py",
+    "extract-trends-ids-pytrends": "python3 scripts/trends-extraction/extract-trends-ids-pytrends.py",
+    "generate-tool-identifiers": "python3 scripts/trends-extraction/generate-tool-identifiers.py"
   },
   "dependencies": {
     "react": "^18.3.1",

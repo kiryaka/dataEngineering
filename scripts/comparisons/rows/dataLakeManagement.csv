@@ -1,0 +1,24 @@
+Feature,AWS Lake Formation,Apache Atlas,Apache Ranger
+Platform Type,Managed data lake service,Data governance platform,Access control platform
+Deployment Model,Cloud (AWS),On-premise + cloud,On-premise + cloud
+License,Proprietary (AWS),Apache 2.0 (free),Apache 2.0 (free)
+Data Catalog,Yes (managed),Yes (comprehensive),No (access control only)
+Access Control,Yes (fine-grained),No (governance focus),Yes (fine-grained)
+Cost Model,Pay-per-use + compute,Free + infrastructure,Free + infrastructure
+Data Sources,S3, databases, APIs,Hadoop ecosystem,Hadoop ecosystem
+Metadata Management,Advanced (managed),Advanced (comprehensive),Basic (access metadata)
+Data Discovery,Advanced (automated),Advanced (automated),Basic (manual)
+Data Lineage,Advanced (end-to-end),Advanced (end-to-end),Basic (access lineage)
+Security,Enterprise-grade (IAM),Basic (authentication),Advanced (RBAC)
+Compliance,Enterprise compliance,Basic compliance,Basic compliance
+Scalability,Excellent (managed),Good (horizontal scaling),Good (horizontal scaling)
+Performance,Excellent (optimized),Good (distributed),Good (distributed)
+Learning Curve,Moderate (AWS),Steep (Hadoop),Steep (Hadoop)
+Integration,AWS ecosystem,Hadoop ecosystem,Hadoop ecosystem
+API Access,REST API + SDKs,Basic REST APIs,Basic REST APIs
+Monitoring,CloudWatch integration,Basic monitoring,Basic monitoring
+Documentation,Excellent (AWS),Good (comprehensive),Good (comprehensive)
+Community Support,Good (AWS community),Good (Apache community),Good (Apache community)
+Strengths,AWS integration managed service,Open source data catalog,Open source access control
+Weaknesses,AWS lock-in,Complex setup,Complex setup
+Best For,AWS shops managed lake,Open source data catalog,Open source access control

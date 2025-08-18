@@ -1,0 +1,22 @@
+Feature,Ab Initio,IBM DataStage,Mainframe Systems,SAP Systems,SAS Data Integration Studio,Salesforce
+Platform Type,Enterprise ETL platform,Enterprise ETL platform,Legacy computing,Enterprise ERP,Enterprise analytics,CRM platform
+Deployment Model,On-premise + cloud,On-premise + cloud,On-premise,On-premise + cloud,On-premise + cloud,Cloud (SaaS)
+License,Proprietary (enterprise),Proprietary (enterprise),Proprietary (enterprise),Proprietary (enterprise),Proprietary (enterprise),Proprietary (subscription)
+Cost Model,Very expensive (enterprise),Very expensive (enterprise),Very expensive (enterprise),Very expensive (enterprise),Very expensive (enterprise),Expensive (subscription)
+Data Processing,High performance ETL,High performance ETL,High performance batch,Enterprise ERP,Enterprise analytics,CRM processing
+Data Sources,Enterprise databases,Enterprise databases,Legacy systems,Enterprise databases,Enterprise databases,Cloud APIs
+Real-time Processing,Yes (streaming),Yes (streaming),Limited (batch),Yes (real-time),Yes (real-time),Yes (real-time)
+Batch Processing,Yes (high performance),Yes (high performance),Yes (high performance),Yes (batch),Yes (batch),Yes (batch)
+Scalability,Excellent (enterprise),Excellent (enterprise),Excellent (mainframe),Excellent (enterprise),Excellent (enterprise),Excellent (cloud)
+Performance,Excellent (optimized),Excellent (optimized),Excellent (mainframe),Excellent (optimized),Excellent (optimized),Good (cloud)
+Integration,Enterprise systems,IBM ecosystem,Legacy systems,Enterprise systems,Enterprise systems,Cloud ecosystem
+Security,Enterprise security,Enterprise security,Enterprise security,Enterprise security,Enterprise security,Cloud security
+Compliance,Enterprise compliance,Enterprise compliance,Enterprise compliance,Enterprise compliance,Enterprise compliance,Cloud compliance
+Learning Curve,Steep (enterprise),Steep (enterprise),Steep (mainframe),Steep (enterprise),Steep (enterprise),Moderate (cloud)
+API Access,Enterprise APIs,Enterprise APIs,Limited (legacy),Enterprise APIs,Enterprise APIs,Comprehensive APIs
+Documentation,Excellent (enterprise),Excellent (enterprise),Good (legacy),Excellent (enterprise),Excellent (enterprise),Good (cloud)
+Community Support,Limited (enterprise),Limited (enterprise),Limited (legacy),Limited (enterprise),Limited (enterprise),Good (cloud)
+Monitoring,Advanced monitoring,Advanced monitoring,Basic (legacy),Advanced monitoring,Advanced monitoring,Cloud monitoring
+Strengths,High performance enterprise ETL,IBM integration enterprise ETL,High performance legacy,Enterprise ERP,Enterprise analytics,CRM leader
+Weaknesses,Very expensive legacy,Very expensive legacy,Very expensive legacy,Very expensive legacy,Very expensive legacy,Expensive vendor lock-in
+Best For,Enterprise legacy ETL,IBM shops legacy ETL,Enterprise legacy systems,Enterprise ERP,Enterprise analytics,CRM

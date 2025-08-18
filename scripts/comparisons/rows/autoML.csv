@@ -1,0 +1,23 @@
+Feature,Azure AutoML,DataRobot,Google AutoML,H2O AutoML
+Platform Type,Cloud-based ML platform,Enterprise ML platform,Cloud-based ML platform,Open-source ML platform
+Deployment Model,Azure cloud service,On-premise + cloud hybrid,Google Cloud service,Self-hosted + cloud
+License,Pay-per-use subscription,Enterprise licensing,Pay-per-use subscription,Open source (Apache 2.0)
+Supported Algorithms,Classification regression forecasting,Classification regression clustering,Classification regression forecasting,Classification regression clustering
+Feature Engineering,Automated feature selection,Advanced feature engineering,Automated feature engineering,Automated feature engineering
+Hyperparameter Tuning,Bayesian optimization,Genetic algorithms,Neural architecture search,Bayesian optimization
+Model Interpretability,SHAP explanations,Comprehensive explainability,Feature importance,SHAP explanations
+Data Preprocessing,Automated preprocessing,Advanced preprocessing,Automated preprocessing,Automated preprocessing
+Model Deployment,Azure ML service,DataRobot MLOps,Google Cloud AI,Self-hosted deployment
+Scalability,Cloud-native scaling,Enterprise scaling,Cloud-native scaling,Cluster-based scaling
+Integration,Azure ecosystem,Enterprise integrations,Google Cloud ecosystem,Open-source integrations
+Cost Model,Pay-per-use + compute,Enterprise licensing,Pay-per-use + compute,Free + infrastructure
+Learning Curve,Moderate (Azure knowledge),Steep (enterprise platform),Moderate (Google Cloud),Moderate (technical skills)
+Customization,Limited (Azure constraints),High (enterprise features),Limited (Google constraints),High (open source)
+Real-time Scoring,Yes (Azure endpoints),Yes (prediction servers),Yes (Google endpoints),Yes (REST APIs)
+Batch Scoring,Yes (batch endpoints),Yes (batch predictions),Yes (batch predictions),Yes (batch processing)
+Model Monitoring,Azure Monitor integration,Advanced monitoring,Google Cloud monitoring,Basic monitoring
+A/B Testing,Azure ML support,Advanced testing,Google Cloud support,Manual implementation
+Data Versioning,Azure ML datasets,Advanced versioning,Google Cloud datasets,Manual versioning
+Strengths,Seamless Azure integration automated ML,Enterprise-grade comprehensive platform,Google Cloud integration automated ML,Open source flexible customizable
+Weaknesses,Vendor lock-in limited customization,Expensive complex enterprise setup,Vendor lock-in limited customization,Requires technical expertise
+Best For,Azure-based organizations automated ML,Enterprise organizations comprehensive ML,Google Cloud organizations automated ML,Technical teams open source ML

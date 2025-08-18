@@ -1,0 +1,24 @@
+Feature,Apache Superset,Chart.js,D3.js,Metabase,Plotly
+Platform Type,BI dashboard platform,JavaScript chart library,JavaScript visualization library,BI dashboard platform,JavaScript chart library
+Deployment Model,Self-hosted + cloud,Client-side library,Client-side library,Self-hosted + cloud,Client-side library
+License,Apache 2.0 (free),MIT (free),BSD (free),GPL (free),Apache 2.0 (free)
+Primary Use Case,BI dashboard creation,Chart creation,Data visualization,BI dashboard creation,Chart creation
+Chart Types,Extensive (100+ types),Basic (8 core types),Unlimited (custom),Basic (20+ types),Extensive (40+ types)
+Customization,Moderate (configuration),Moderate (options),Unlimited (programmatic),Basic (limited),High (configuration)
+Learning Curve,Moderate (SQL + UI),Easy (simple API),Steep (programming),Easy (no-code),Moderate (configuration)
+Cost Model,Free (open source),Free (open source),Free (open source),Free (open source),Free (open source)
+Data Sources,SQL databases, APIs,JSON, CSV, API,JSON, CSV, API,SQL databases, APIs,JSON, CSV, API
+Real-time Updates,Yes (live connections),Yes (data binding),Yes (data binding),Yes (live connections),Yes (data binding)
+Interactive Features,Drill-down, filtering,Basic (hover, click),Unlimited (custom),Drill-down, filtering,Advanced (zoom, pan)
+Mobile Support,Good (responsive),Good (responsive),Good (responsive),Good (responsive),Good (responsive)
+Export Options,PDF, CSV, images,PNG, JPG,PNG, JPG,PDF, CSV, images,PNG, JPG, SVG
+API Access,REST API + Python,JavaScript API,JavaScript API,REST API + JavaScript,JavaScript API
+Security,Basic authentication,Client-side security,Client-side security,Basic authentication,Client-side security
+Performance,Good (server-side),Excellent (client-side),Good (client-side),Good (server-side),Good (client-side)
+Scalability,Good (horizontal scaling),Excellent (client-side),Excellent (client-side),Good (horizontal scaling),Excellent (client-side)
+Integration,Python ecosystem,Web applications,Web applications,JavaScript ecosystem,Web applications
+Community Support,Good (Apache community),Excellent (large community),Excellent (large community),Good (community),Good (community)
+Documentation,Good (comprehensive),Excellent (comprehensive),Good (examples),Good (comprehensive),Good (comprehensive)
+Strengths,Open source BI dashboard,Simple easy to use,Unlimited customization,User-friendly BI dashboard,Extensive charts
+Weaknesses,Limited customization,Basic chart types,Steep learning curve,Basic chart types,Moderate learning curve
+Best For,Open source BI dashboard,Simple charts,Custom visualizations,User-friendly BI dashboard,Extensive charts

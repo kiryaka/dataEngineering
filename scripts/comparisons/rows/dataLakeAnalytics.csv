@@ -1,0 +1,23 @@
+Feature,Amazon Athena,Presto,Trino
+Platform Type,Serverless query service,Distributed query engine,Distributed query engine
+Deployment Model,Cloud (AWS),On-premise + cloud,On-premise + cloud
+License,Proprietary (AWS),Apache 2.0 (free),Apache 2.0 (free)
+Query Language,SQL (Presto compatible),SQL (ANSI compatible),SQL (ANSI compatible)
+Cost Model,Pay-per-use + data scanned,Free + infrastructure,Free + infrastructure
+Data Sources,S3, databases, APIs,S3, databases, APIs,S3, databases, APIs
+Performance,Good (serverless),Excellent (distributed),Excellent (distributed)
+Scalability,Excellent (auto-scaling),High (horizontal scaling),High (horizontal scaling)
+Concurrent Queries,Excellent (managed),Good (cluster-based),Good (cluster-based)
+Data Formats,Parquet, ORC, JSON, CSV,Parquet, ORC, JSON, CSV,Parquet, ORC, JSON, CSV
+Partitioning,Automatic (S3),Manual configuration,Manual configuration
+Caching,Query result caching,Query result caching,Query result caching
+Security,IAM + encryption,Basic security,Basic security
+Monitoring,CloudWatch integration,Basic monitoring,Basic monitoring
+API Access,REST API + SDKs,REST API,REST API
+Integration,AWS ecosystem,Open source ecosystem,Open source ecosystem
+Learning Curve,Moderate (SQL),Steep (distributed systems),Steep (distributed systems)
+Documentation,Excellent (AWS),Good (comprehensive),Good (comprehensive)
+Community Support,Good (AWS community),Excellent (open source),Good (open source)
+Strengths,AWS integration managed service,Open source high performance,Open source high performance
+Weaknesses,AWS lock-in,Complex setup,Complex setup
+Best For,AWS shops managed analytics,Open source high performance,Open source high performance

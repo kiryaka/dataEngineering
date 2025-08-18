@@ -1,0 +1,23 @@
+Feature,Apache Ignite,Hazelcast,MemSQL,Redis
+Platform Type,Distributed in-memory platform,Distributed in-memory platform,In-memory SQL database,In-memory data store
+Deployment Model,On-premise + cloud,On-premise + cloud,On-premise + cloud,On-premise + cloud
+License,Apache 2.0 (free),Proprietary (enterprise),Proprietary (enterprise),BSD (free)
+Cost Model,Free + infrastructure,Expensive (enterprise),Expensive (enterprise),Free + infrastructure
+Data Model,Key-value, document, SQL,Key-value, document, SQL,SQL database,Key-value, data structures
+Performance,Excellent (in-memory),Excellent (in-memory),Excellent (in-memory),Excellent (in-memory)
+Scalability,Very high (horizontal scaling),Very high (horizontal scaling),High (horizontal scaling),High (horizontal scaling)
+Persistence,Yes (disk persistence),Yes (disk persistence),Yes (disk persistence),Yes (RDB, AOF)
+SQL Support,Advanced (distributed SQL),Advanced (distributed SQL),Advanced (MySQL compatible),Basic (Redis modules)
+Caching,Advanced (distributed cache),Advanced (distributed cache),Advanced (query cache),Advanced (cache)
+Real-time Processing,Yes (streaming),Yes (streaming),Yes (real-time),Yes (streaming)
+API Access,Comprehensive APIs,Comprehensive APIs,SQL + APIs,Redis protocol + APIs
+Integration,Multiple platforms,Multiple platforms,SQL ecosystem,Multiple platforms
+Security,Basic (authentication),Enterprise security,Enterprise security,Basic (authentication)
+Compliance,Basic compliance,Enterprise compliance,Enterprise compliance,Basic compliance
+Learning Curve,Steep (distributed systems),Steep (distributed systems),Moderate (SQL),Easy (Redis)
+Documentation,Good (comprehensive),Good (enterprise),Good (enterprise),Excellent (comprehensive)
+Community Support,Good (open source),Limited (enterprise),Limited (enterprise),Excellent (large community)
+Monitoring,Basic monitoring,Advanced monitoring,Advanced monitoring,Basic monitoring
+Strengths,Open source distributed cache,High performance distributed cache,High performance SQL database,Open source cache database
+Weaknesses,Complex setup,Expensive vendor lock-in,Expensive vendor lock-in,Limited SQL features
+Best For,Open source distributed cache,High performance distributed cache,High performance SQL database,Open source cache database

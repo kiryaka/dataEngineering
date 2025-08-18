@@ -1,0 +1,25 @@
+Feature,MySQL,Oracle,PostgreSQL,SQL Server
+Platform Type,Relational database,Enterprise database,Relational database,Enterprise database
+Deployment Model,On-premise + cloud,On-premise + cloud,On-premise + cloud,On-premise + cloud
+License,Open source (GPL),Proprietary (enterprise),Open source (PostgreSQL),Proprietary (Microsoft)
+Cost Model,Free + infrastructure,Very expensive (enterprise),Free + infrastructure,Expensive (Microsoft)
+OLAP Capabilities,Basic (window functions),Advanced (OLAP functions),Advanced (window functions),Advanced (OLAP functions)
+Query Performance,Good (optimized),Excellent (enterprise),Good (optimized),Excellent (enterprise)
+Scalability,Good (horizontal scaling),Excellent (enterprise),Good (horizontal scaling),Excellent (enterprise)
+Partitioning,Basic (manual),Advanced (automated),Advanced (automated),Advanced (automated)
+Indexing,Basic (B-tree),Advanced (multiple types),Advanced (multiple types),Advanced (multiple types)
+Materialized Views,Basic (manual),Advanced (automated),Advanced (automated),Advanced (automated)
+Analytical Functions,Basic (window functions),Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive)
+Data Warehousing,Basic (manual),Advanced (automated),Advanced (automated),Advanced (automated)
+Real-time Processing,Basic (transactions),Advanced (real-time),Advanced (real-time),Advanced (real-time)
+Security,Basic (authentication),Enterprise security,Basic (authentication),Enterprise security
+Compliance,Basic compliance,Enterprise compliance,Basic compliance,Enterprise compliance
+API Access,SQL + APIs,SQL + APIs,SQL + APIs,SQL + APIs
+Integration,Multiple platforms,Enterprise systems,Multiple platforms,Microsoft ecosystem
+Learning Curve,Moderate (SQL),Steep (enterprise),Moderate (SQL),Steep (enterprise)
+Documentation,Excellent (comprehensive),Excellent (enterprise),Excellent (comprehensive),Excellent (Microsoft)
+Community Support,Excellent (large community),Limited (enterprise),Excellent (large community),Good (Microsoft)
+Monitoring,Basic (slow query log),Advanced (AWR),Basic (pg_stat),Advanced (DMVs)
+Strengths,Open source popular,Enterprise features high performance,Open source advanced features,Microsoft integration
+Weaknesses,Limited advanced features,Very expensive vendor lock-in,Complex setup,Expensive Microsoft lock-in
+Best For,Open source OLAP,Enterprise OLAP,Open source advanced OLAP,Microsoft shops OLAP

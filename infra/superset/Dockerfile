@@ -1,13 +1,12 @@
-FROM apache/superset:3.0.1
+FROM apache/superset:latest
 
 # Ensure ARM64 compatibility
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
 RUN echo "I am running on $BUILDPLATFORM, building for $TARGETPLATFORM"
 
-USER root
-
-# Install ClickHouse adapters and other useful packages
+# Install ClickHouse adapters and other useful packages as superset user
+USER superset
 RUN pip install --no-cache-dir \
     clickhouse-connect \
     clickhouse-driver \
@@ -23,5 +22,3 @@ RUN pip install --no-cache-dir \
     numpy \
     requests \
     && pip cache purge
-
-USER superset

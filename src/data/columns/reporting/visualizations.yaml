@@ -1,384 +1,385 @@
-section_name: "Visualizations"
+section_name: Visualizations
 items:
-  - name: "Chart Libraries"
-    description: "JavaScript libraries for creating interactive charts and graphs"
-    category: "charts"
+  - name: Chart Libraries
+    description: JavaScript libraries for creating interactive charts and graphs
+    category: charts
     tools:
-      - name: "D3.js"
-        status: "popular"
+      - name: D3.js
+        status: popular
         started: 2011
         peak_year: 2018
-        description: "JavaScript library for data visualization with extreme flexibility"
+        description: JavaScript library for data visualization with extreme flexibility
         pros:
-          - "Extremely flexible and powerful"
-          - "Excellent performance"
-          - "Multiple visualization types"
-          - "Active community"
-          - "Good documentation"
-          - "No vendor lock-in"
-          - "Customizable to any degree"
+          - Extremely flexible and powerful
+          - Excellent performance
+          - Multiple visualization types
+          - Active community
+          - Good documentation
+          - No vendor lock-in
+          - Customizable to any degree
         cons:
-          - "Steep learning curve"
-          - "Complex for simple charts"
-          - "Requires JavaScript expertise"
-          - "Limited built-in features"
-          - "Not suitable for business users"
-          - "Time-consuming development"
-      
-      - name: "Chart.js"
-        status: "popular"
+          - Steep learning curve
+          - Complex for simple charts
+          - Requires JavaScript expertise
+          - Limited built-in features
+          - Not suitable for business users
+          - Time-consuming development
+        trends_id: null
+      - name: Chart.js
+        status: popular
         started: 2013
         peak_year: 2020
-        description: "Simple HTML5 charts for designers and developers"
+        description: Simple HTML5 charts for designers and developers
         pros:
-          - "Easy to use and learn"
-          - "Good performance"
-          - "Multiple chart types"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
-          - "Responsive design"
+          - Easy to use and learn
+          - Good performance
+          - Multiple chart types
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Responsive design
         cons:
-          - "Limited customization"
-          - "Basic features only"
-          - "Not suitable for complex dashboards"
-          - "Limited interactivity"
-          - "Not suitable for business users"
-          - "Limited enterprise features"
-      
-      - name: "Plotly.js"
-        status: "popular"
+          - Limited customization
+          - Basic features only
+          - Not suitable for complex dashboards
+          - Limited interactivity
+          - Not suitable for business users
+          - Limited enterprise features
+        trends_id: null
+      - name: Plotly.js
+        status: popular
         started: 2012
         peak_year: 2020
-        description: "Interactive plotting library for JavaScript with scientific focus"
+        description: Interactive plotting library for JavaScript with scientific focus
         pros:
-          - "Interactive charts"
-          - "Scientific plotting capabilities"
-          - "Good performance"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
-          - "Multiple chart types"
+          - Interactive charts
+          - Scientific plotting capabilities
+          - Good performance
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Multiple chart types
         cons:
-          - "Limited customization"
-          - "Complex for simple charts"
-          - "Not suitable for business users"
-          - "Limited enterprise features"
-          - "Steep learning curve"
-          - "Not suitable for big data"
-      
-      - name: "Highcharts"
-        status: "active"
+          - Limited customization
+          - Complex for simple charts
+          - Not suitable for business users
+          - Limited enterprise features
+          - Steep learning curve
+          - Not suitable for big data
+        trends_id: null
+      - name: Highcharts
+        status: active
         started: 2009
         peak_year: 2015
-        description: "Commercial JavaScript charting library with extensive features"
+        description: Commercial JavaScript charting library with extensive features
         pros:
-          - "Extensive chart types"
-          - "Good performance"
-          - "Professional support"
-          - "Good documentation"
-          - "Enterprise features"
-          - "Good for business users"
+          - Extensive chart types
+          - Good performance
+          - Professional support
+          - Good documentation
+          - Enterprise features
+          - Good for business users
         cons:
-          - "Expensive licensing"
-          - "Vendor lock-in"
-          - "Limited customization"
-          - "Complex for simple charts"
-          - "Not suitable for big data"
-          - "Limited open source option"
-      
-      - name: "Apache ECharts"
-        status: "emerging"
+          - Expensive licensing
+          - Vendor lock-in
+          - Limited customization
+          - Complex for simple charts
+          - Not suitable for big data
+          - Limited open source option
+        trends_id: null
+      - name: Apache ECharts
+        status: emerging
         started: 2013
-        peak_year: "*"
-        description: "Open source JavaScript visualization library from Apache"
+        peak_year: '*'
+        description: Open source JavaScript visualization library from Apache
         pros:
-          - "Open source"
-          - "Good performance"
-          - "Multiple chart types"
-          - "Good documentation"
-          - "Active development"
-          - "No vendor lock-in"
+          - Open source
+          - Good performance
+          - Multiple chart types
+          - Good documentation
+          - Active development
+          - No vendor lock-in
         cons:
-          - "Newer platform"
-          - "Limited ecosystem"
-          - "Complex setup"
-          - "Limited enterprise features"
-          - "Steep learning curve"
-          - "Not suitable for business users"
-
-  - name: "Business Intelligence Visualization"
-    description: "Platforms for creating business-focused data visualizations"
-    category: "bi"
+          - Newer platform
+          - Limited ecosystem
+          - Complex setup
+          - Limited enterprise features
+          - Steep learning curve
+          - Not suitable for business users
+        trends_id: null
+  - name: Business Intelligence Visualization
+    description: Platforms for creating business-focused data visualizations
+    category: bi
     tools:
-      - name: "Tableau"
-        status: "popular"
+      - name: Tableau
+        status: popular
         started: 2003
         peak_year: 2020
-        description: "Data visualization and business intelligence platform"
+        description: Data visualization and business intelligence platform
         pros:
-          - "Excellent visualization capabilities"
-          - "Intuitive user interface"
-          - "Multiple data source support"
-          - "Good community"
-          - "Rich feature set"
-          - "Professional support"
-          - "Good for business users"
+          - Excellent visualization capabilities
+          - Intuitive user interface
+          - Multiple data source support
+          - Good community
+          - Rich feature set
+          - Professional support
+          - Good for business users
         cons:
-          - "Salesforce vendor lock-in"
-          - "Expensive licensing"
-          - "Limited automation"
-          - "Not suitable for big data"
-          - "Complex for simple use cases"
-          - "Resource intensive"
-      
-      - name: "Power BI"
-        status: "popular"
+          - Salesforce vendor lock-in
+          - Expensive licensing
+          - Limited automation
+          - Not suitable for big data
+          - Complex for simple use cases
+          - Resource intensive
+        trends_id: null
+      - name: Power BI
+        status: popular
         started: 2013
         peak_year: 2022
-        description: "Microsoft's business analytics service"
+        description: Microsoft's business analytics service
         pros:
-          - "Good Microsoft integration"
-          - "Reasonable pricing"
-          - "Good user interface"
-          - "Excel integration"
-          - "Cloud and on-premise options"
-          - "Good for small teams"
-          - "Good for business users"
+          - Good Microsoft integration
+          - Reasonable pricing
+          - Good user interface
+          - Excel integration
+          - Cloud and on-premise options
+          - Good for small teams
+          - Good for business users
         cons:
-          - "Microsoft vendor lock-in"
-          - "Limited advanced features"
-          - "Not suitable for big data"
-          - "Limited customization"
-          - "Basic visualization options"
-          - "Limited enterprise features"
-      
-      - name: "QlikView/Qlik Sense"
-        status: "active"
+          - Microsoft vendor lock-in
+          - Limited advanced features
+          - Not suitable for big data
+          - Limited customization
+          - Basic visualization options
+          - Limited enterprise features
+        trends_id: null
+      - name: QlikView/Qlik Sense
+        status: active
         started: 1993
         peak_year: 2015
-        description: "Business intelligence and data visualization platform"
+        description: Business intelligence and data visualization platform
         pros:
-          - "Good in-memory processing"
-          - "Rich visualization options"
-          - "Good performance"
-          - "Multiple deployment options"
-          - "Good for complex analytics"
-          - "Enterprise features"
+          - Good in-memory processing
+          - Rich visualization options
+          - Good performance
+          - Multiple deployment options
+          - Good for complex analytics
+          - Enterprise features
         cons:
-          - "Expensive licensing"
-          - "Vendor lock-in"
-          - "Complex setup"
-          - "Limited modern features"
-          - "Steep learning curve"
-          - "Outdated architecture"
-      
-      - name: "Looker"
-        status: "active"
+          - Expensive licensing
+          - Vendor lock-in
+          - Complex setup
+          - Limited modern features
+          - Steep learning curve
+          - Outdated architecture
+        trends_id: null
+      - name: Looker
+        status: active
         started: 2012
         peak_year: 2020
-        description: "Modern business intelligence platform with data modeling"
+        description: Modern business intelligence platform with data modeling
         pros:
-          - "Modern architecture"
-          - "Good data modeling"
-          - "SQL-based approach"
-          - "Good integration options"
-          - "Cloud-native"
-          - "Good for data teams"
+          - Modern architecture
+          - Good data modeling
+          - SQL-based approach
+          - Good integration options
+          - Cloud-native
+          - Good for data teams
         cons:
-          - "Google vendor lock-in"
-          - "Expensive"
-          - "Limited visualization options"
-          - "Complex for simple use cases"
-          - "SQL knowledge required"
-          - "Limited customization"
-
-  - name: "Scientific Visualization"
-    description: "Tools for creating scientific and technical visualizations"
-    category: "scientific"
+          - Google vendor lock-in
+          - Expensive
+          - Limited visualization options
+          - Complex for simple use cases
+          - SQL knowledge required
+          - Limited customization
+        trends_id: null
+  - name: Scientific Visualization
+    description: Tools for creating scientific and technical visualizations
+    category: scientific
     tools:
-      - name: "Matplotlib"
-        status: "popular"
+      - name: Matplotlib
+        status: popular
         started: 2003
         peak_year: 2015
-        description: "Python plotting library for scientific computing"
+        description: Python plotting library for scientific computing
         pros:
-          - "Excellent for scientific plots"
-          - "Python integration"
-          - "Multiple output formats"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
-          - "Publication quality output"
+          - Excellent for scientific plots
+          - Python integration
+          - Multiple output formats
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Publication quality output
         cons:
-          - "Limited interactivity"
-          - "Complex for simple charts"
-          - "Not suitable for business users"
-          - "Limited enterprise features"
-          - "Steep learning curve"
-          - "Not suitable for big data"
-      
-      - name: "R (ggplot2)"
-        status: "popular"
+          - Limited interactivity
+          - Complex for simple charts
+          - Not suitable for business users
+          - Limited enterprise features
+          - Steep learning curve
+          - Not suitable for big data
+        trends_id: null
+      - name: R (ggplot2)
+        status: popular
         started: 2005
         peak_year: 2015
-        description: "R package for creating elegant data visualizations"
+        description: R package for creating elegant data visualizations
         pros:
-          - "Excellent for statistical plots"
-          - "Grammar of graphics approach"
-          - "Good documentation"
-          - "Academic standard"
-          - "Rich functionality"
-          - "Good for research"
+          - Excellent for statistical plots
+          - Grammar of graphics approach
+          - Good documentation
+          - Academic standard
+          - Rich functionality
+          - Good for research
         cons:
-          - "R language dependency"
-          - "Memory limitations"
-          - "Not suitable for big data"
-          - "Steep learning curve"
-          - "Limited enterprise adoption"
-          - "Not suitable for business users"
-      
-      - name: "Plotly (Python/R)"
-        status: "active"
+          - R language dependency
+          - Memory limitations
+          - Not suitable for big data
+          - Steep learning curve
+          - Limited enterprise adoption
+          - Not suitable for business users
+        trends_id: null
+      - name: Plotly (Python/R)
+        status: active
         started: 2012
         peak_year: 2020
-        description: "Interactive plotting library for Python, R, and JavaScript"
+        description: Interactive plotting library for Python, R, and JavaScript
         pros:
-          - "Multiple language support"
-          - "Interactive charts"
-          - "Good performance"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
+          - Multiple language support
+          - Interactive charts
+          - Good performance
+          - Good documentation
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Limited customization"
-          - "Complex for simple charts"
-          - "Not suitable for business users"
-          - "Limited enterprise features"
-          - "Steep learning curve"
-          - "Not suitable for big data"
-      
-      - name: "Bokeh"
-        status: "active"
+          - Limited customization
+          - Complex for simple charts
+          - Not suitable for business users
+          - Limited enterprise features
+          - Steep learning curve
+          - Not suitable for big data
+        trends_id: null
+      - name: Bokeh
+        status: active
         started: 2012
         peak_year: 2018
-        description: "Interactive visualization library for Python"
+        description: Interactive visualization library for Python
         pros:
-          - "Interactive visualizations"
-          - "Python integration"
-          - "Good performance"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
+          - Interactive visualizations
+          - Python integration
+          - Good performance
+          - Good documentation
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Limited chart types"
-          - "Complex for simple charts"
-          - "Not suitable for business users"
-          - "Limited enterprise features"
-          - "Steep learning curve"
-          - "Not suitable for big data"
-
-  - name: "Geospatial Visualization"
-    description: "Tools for creating maps and location-based visualizations"
-    category: "geospatial"
+          - Limited chart types
+          - Complex for simple charts
+          - Not suitable for business users
+          - Limited enterprise features
+          - Steep learning curve
+          - Not suitable for big data
+        trends_id: null
+  - name: Geospatial Visualization
+    description: Tools for creating maps and location-based visualizations
+    category: geospatial
     tools:
-      - name: "Leaflet"
-        status: "popular"
+      - name: Leaflet
+        status: popular
         started: 2010
         peak_year: 2018
-        description: "Open source JavaScript library for interactive maps"
+        description: Open source JavaScript library for interactive maps
         pros:
-          - "Easy to use"
-          - "Good performance"
-          - "Multiple tile providers"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
-          - "Lightweight"
+          - Easy to use
+          - Good performance
+          - Multiple tile providers
+          - Good documentation
+          - Active community
+          - No vendor lock-in
+          - Lightweight
         cons:
-          - "Limited advanced features"
-          - "Basic styling options"
-          - "Not suitable for complex GIS"
-          - "Limited enterprise features"
-          - "Not suitable for big data"
-          - "Limited customization"
-      
-      - name: "Mapbox GL JS"
-        status: "popular"
+          - Limited advanced features
+          - Basic styling options
+          - Not suitable for complex GIS
+          - Limited enterprise features
+          - Not suitable for big data
+          - Limited customization
+        trends_id: null
+      - name: Mapbox GL JS
+        status: popular
         started: 2015
         peak_year: 2022
-        description: "JavaScript library for interactive maps with vector tiles"
+        description: JavaScript library for interactive maps with vector tiles
         pros:
-          - "Excellent performance"
-          - "Vector tile support"
-          - "Good styling options"
-          - "Good documentation"
-          - "Active development"
-          - "Good for web applications"
+          - Excellent performance
+          - Vector tile support
+          - Good styling options
+          - Good documentation
+          - Active development
+          - Good for web applications
         cons:
-          - "Mapbox vendor lock-in"
-          - "Expensive for large scale"
-          - "Limited customization"
-          - "Complex for simple maps"
-          - "Not suitable for business users"
-          - "Limited enterprise features"
-      
-      - name: "Google Maps API"
-        status: "popular"
+          - Mapbox vendor lock-in
+          - Expensive for large scale
+          - Limited customization
+          - Complex for simple maps
+          - Not suitable for business users
+          - Limited enterprise features
+        trends_id: null
+      - name: Google Maps API
+        status: popular
         started: 2005
         peak_year: 2015
-        description: "Google's mapping platform with extensive features"
+        description: Google's mapping platform with extensive features
         pros:
-          - "Excellent data quality"
-          - "Multiple services"
-          - "Good documentation"
-          - "Wide adoption"
-          - "Good performance"
-          - "Good for business users"
+          - Excellent data quality
+          - Multiple services
+          - Good documentation
+          - Wide adoption
+          - Good performance
+          - Good for business users
         cons:
-          - "Google vendor lock-in"
-          - "Expensive for large scale"
-          - "Limited customization"
-          - "Complex pricing"
-          - "Not suitable for big data"
-          - "Limited enterprise features"
-      
-      - name: "QGIS"
-        status: "active"
+          - Google vendor lock-in
+          - Expensive for large scale
+          - Limited customization
+          - Complex pricing
+          - Not suitable for big data
+          - Limited enterprise features
+        trends_id: null
+      - name: QGIS
+        status: active
         started: 2002
         peak_year: 2015
-        description: "Open source geographic information system"
+        description: Open source geographic information system
         pros:
-          - "Open source"
-          - "Professional GIS features"
-          - "Multiple data formats"
-          - "Good documentation"
-          - "Active community"
-          - "No vendor lock-in"
+          - Open source
+          - Professional GIS features
+          - Multiple data formats
+          - Good documentation
+          - Active community
+          - No vendor lock-in
         cons:
-          - "Complex for beginners"
-          - "Not suitable for web applications"
-          - "Limited enterprise features"
-          - "Steep learning curve"
-          - "Not suitable for business users"
-          - "Limited automation"
-      
-      - name: "ArcGIS"
-        status: "active"
+          - Complex for beginners
+          - Not suitable for web applications
+          - Limited enterprise features
+          - Steep learning curve
+          - Not suitable for business users
+          - Limited automation
+        trends_id: null
+      - name: ArcGIS
+        status: active
         started: 1982
         peak_year: 2000
-        description: "Esri's commercial GIS platform"
+        description: Esri's commercial GIS platform
         pros:
-          - "Professional GIS features"
-          - "Excellent data quality"
-          - "Professional support"
-          - "Mature platform"
-          - "Good for enterprises"
-          - "Advanced analytics"
+          - Professional GIS features
+          - Excellent data quality
+          - Professional support
+          - Mature platform
+          - Good for enterprises
+          - Advanced analytics
         cons:
-          - "Very expensive"
-          - "Esri vendor lock-in"
-          - "Complex setup"
-          - "Not suitable for web applications"
-          - "Limited customization"
-          - "Outdated architecture"
+          - Very expensive
+          - Esri vendor lock-in
+          - Complex setup
+          - Not suitable for web applications
+          - Limited customization
+          - Outdated architecture
+        trends_id: null

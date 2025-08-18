@@ -1,0 +1,23 @@
+Feature,Databricks ML,Kubeflow,MLflow,SageMaker,Vertex AI
+Platform Type,Unified analytics platform,Open source ML platform,ML lifecycle platform,Cloud ML platform,Cloud ML platform
+Deployment Model,Cloud (SaaS),On-premise + cloud,On-premise + cloud,Cloud (AWS),Cloud (Google)
+License,Proprietary (Databricks),Apache 2.0 (free),Apache 2.0 (free),Proprietary (AWS),Proprietary (Google)
+Cost Model,Expensive (enterprise),Free + infrastructure,Free + infrastructure,Pay-per-use + compute,Pay-per-use + compute
+ML Lifecycle,Advanced (comprehensive),Advanced (comprehensive),Good (experiment tracking),Advanced (comprehensive),Advanced (comprehensive)
+Model Training,Advanced (distributed),Advanced (distributed),Basic (experiment tracking),Advanced (managed),Advanced (managed)
+Model Deployment,Advanced (MLflow integration),Advanced (Kubernetes),Basic (model serving),Advanced (managed),Advanced (managed)
+Experiment Tracking,Advanced (MLflow),Advanced (Kubeflow),Advanced (experiment tracking),Advanced (SageMaker),Advanced (Vertex AI)
+AutoML,Advanced (automated),Basic (manual),No (experiment tracking),Advanced (automated),Advanced (automated)
+Scalability,Excellent (managed),Good (Kubernetes scaling),Good (distributed),Excellent (managed),Excellent (managed)
+Performance,Excellent (optimized),Good (distributed),Good (distributed),Excellent (optimized),Excellent (optimized)
+API Access,Comprehensive APIs,Basic APIs,Python API,Comprehensive APIs,Comprehensive APIs
+Integration,Databricks ecosystem,Kubernetes ecosystem,Python ecosystem,AWS ecosystem,Google Cloud ecosystem
+Security,Enterprise security,Basic (Kubernetes),Basic (authentication),Enterprise security,Enterprise security
+Compliance,Enterprise compliance,Basic compliance,Basic compliance,Enterprise compliance,Enterprise compliance
+Learning Curve,Moderate (Databricks),Steep (Kubernetes),Moderate (Python),Moderate (AWS),Moderate (Google)
+Documentation,Excellent (Databricks),Good (comprehensive),Good (comprehensive),Excellent (AWS),Excellent (Google)
+Community Support,Good (enterprise),Good (open source),Good (open source),Good (AWS community),Good (Google community)
+Monitoring,Advanced monitoring,Basic (Kubernetes),Basic (experiment tracking),Advanced monitoring,Advanced monitoring
+Strengths,Unified analytics platform,Open source Kubernetes ML,Open source ML lifecycle,AWS integration managed service,Google Cloud integration managed service
+Weaknesses,Expensive vendor lock-in,Complex setup,Basic features,AWS lock-in,Google Cloud lock-in
+Best For,Unified analytics platform,Open source Kubernetes ML,Open source ML lifecycle,AWS shops managed ML,Google Cloud shops managed ML

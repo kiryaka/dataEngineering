@@ -1,197 +1,198 @@
-section_name: "Enrichment"
+section_name: Enrichment
 items:
-  - name: "Data Transformation"
-    description: "Tools for transforming and reshaping data structures and formats"
-    category: "transformation"
+  - name: Data Transformation
+    description: Tools for transforming and reshaping data structures and formats
+    category: transformation
     tools:
-      - name: "dbt (data build tool)"
-        status: "popular"
+      - name: dbt (data build tool)
+        status: popular
         started: 2016
-        peak_year: "*"
-        description: "SQL-first transformation workflow for analytics engineering"
+        peak_year: '*'
+        description: SQL-first transformation workflow for analytics engineering
         pros:
-          - "SQL-based transformations"
-          - "Version control integration"
-          - "Testing and documentation"
-          - "Great community and ecosystem"
+          - SQL-based transformations
+          - Version control integration
+          - Testing and documentation
+          - Great community and ecosystem
         cons:
-          - "SQL-only, limited programmability"
-          - "Complex for non-SQL users"
-          - "Limited real-time capabilities"
-      
-      - name: "Apache Spark"
-        status: "popular"
+          - SQL-only, limited programmability
+          - Complex for non-SQL users
+          - Limited real-time capabilities
+        trends_id: null
+      - name: Apache Spark
+        status: popular
         started: 2014
         peak_year: 2022
-        description: "Unified analytics engine for large-scale data processing"
+        description: Unified analytics engine for large-scale data processing
         pros:
-          - "High performance and scalability"
-          - "Multiple language support"
-          - "Rich ecosystem"
-          - "Good for complex transformations"
+          - High performance and scalability
+          - Multiple language support
+          - Rich ecosystem
+          - Good for complex transformations
         cons:
-          - "Complex setup and tuning"
-          - "Resource intensive"
-          - "Steep learning curve"
-      
-      - name: "Pandas"
-        status: "popular"
+          - Complex setup and tuning
+          - Resource intensive
+          - Steep learning curve
+        trends_id: null
+      - name: Pandas
+        status: popular
         started: 2008
         peak_year: 2020
-        description: "Python library for data manipulation and analysis"
+        description: Python library for data manipulation and analysis
         pros:
-          - "Easy to use and learn"
-          - "Excellent documentation"
-          - "Rich functionality"
-          - "Great for data exploration"
+          - Easy to use and learn
+          - Excellent documentation
+          - Rich functionality
+          - Great for data exploration
         cons:
-          - "Memory limitations for large data"
-          - "Single-threaded by default"
-          - "Not designed for distributed processing"
-
-  - name: "Data Enrichment"
-    description: "Platforms for adding external context and metadata to datasets"
-    category: "enrichment"
+          - Memory limitations for large data
+          - Single-threaded by default
+          - Not designed for distributed processing
+        trends_id: null
+  - name: Data Enrichment
+    description: Platforms for adding external context and metadata to datasets
+    category: enrichment
     tools:
-      - name: "Fivetran"
-        status: "popular"
+      - name: Fivetran
+        status: popular
         started: 2013
         peak_year: 2022
-        description: "Automated data integration platform with pre-built connectors"
+        description: Automated data integration platform with pre-built connectors
         pros:
-          - "Automated schema evolution"
-          - "Pre-built connectors"
-          - "Reliable and fast"
-          - "Good monitoring"
+          - Automated schema evolution
+          - Pre-built connectors
+          - Reliable and fast
+          - Good monitoring
         cons:
-          - "Expensive for large volumes"
-          - "Limited customization"
-          - "Vendor lock-in"
-      
-      - name: "Stitch Data"
-        status: "active"
+          - Expensive for large volumes
+          - Limited customization
+          - Vendor lock-in
+        trends_id: null
+      - name: Stitch Data
+        status: active
         started: 2016
         peak_year: 2020
-        description: "Simple, extensible ETL service for developers"
+        description: Simple, extensible ETL service for developers
         pros:
-          - "Simple setup"
-          - "Good documentation"
-          - "Reasonable pricing"
-          - "Developer-friendly"
+          - Simple setup
+          - Good documentation
+          - Reasonable pricing
+          - Developer-friendly
         cons:
-          - "Limited advanced features"
-          - "Smaller connector ecosystem"
-          - "Basic monitoring"
-      
-      - name: "Segment"
-        status: "active"
+          - Limited advanced features
+          - Smaller connector ecosystem
+          - Basic monitoring
+        trends_id: null
+      - name: Segment
+        status: active
         started: 2011
         peak_year: 2021
-        description: "Customer data platform for collecting and routing user data"
+        description: Customer data platform for collecting and routing user data
         pros:
-          - "Easy integration"
-          - "Good routing capabilities"
-          - "Privacy compliance"
-          - "Real-time processing"
+          - Easy integration
+          - Good routing capabilities
+          - Privacy compliance
+          - Real-time processing
         cons:
-          - "Expensive for high volume"
-          - "Limited transformation capabilities"
-          - "Vendor lock-in"
-
-  - name: "Data Quality Enhancement"
-    description: "Tools for improving data quality through validation and enrichment"
-    category: "quality"
+          - Expensive for high volume
+          - Limited transformation capabilities
+          - Vendor lock-in
+        trends_id: null
+  - name: Data Quality Enhancement
+    description: Tools for improving data quality through validation and enrichment
+    category: quality
     tools:
-      - name: "DataRobot"
-        status: "active"
+      - name: DataRobot
+        status: active
         started: 2012
         peak_year: 2021
-        description: "Automated machine learning platform for data science"
+        description: Automated machine learning platform for data science
         pros:
-          - "Automated ML workflows"
-          - "Good for feature engineering"
-          - "Enterprise features"
-          - "Good documentation"
+          - Automated ML workflows
+          - Good for feature engineering
+          - Enterprise features
+          - Good documentation
         cons:
-          - "Expensive enterprise pricing"
-          - "Black box approach"
-          - "Limited customization"
-      
-      - name: "Feature Store"
-        status: "emerging"
+          - Expensive enterprise pricing
+          - Black box approach
+          - Limited customization
+        trends_id: null
+      - name: Feature Store
+        status: emerging
         started: 2019
-        peak_year: "*"
-        description: "Platforms for managing and serving ML features"
+        peak_year: '*'
+        description: Platforms for managing and serving ML features
         pros:
-          - "Centralized feature management"
-          - "Version control for features"
-          - "Real-time serving"
-          - "Good for ML workflows"
+          - Centralized feature management
+          - Version control for features
+          - Real-time serving
+          - Good for ML workflows
         cons:
-          - "New technology"
-          - "Complex setup"
-          - "Limited tooling"
-      
-      - name: "Dataiku"
-        status: "active"
+          - New technology
+          - Complex setup
+          - Limited tooling
+        trends_id: null
+      - name: Dataiku
+        status: active
         started: 2013
         peak_year: 2020
-        description: "Collaborative data science platform"
+        description: Collaborative data science platform
         pros:
-          - "Visual interface"
-          - "Collaborative features"
-          - "Good for business users"
-          - "Multiple deployment options"
+          - Visual interface
+          - Collaborative features
+          - Good for business users
+          - Multiple deployment options
         cons:
-          - "Expensive licensing"
-          - "Limited advanced features"
-          - "Vendor lock-in"
-
-  - name: "Metadata Management"
-    description: "Systems for managing and organizing data metadata and lineage"
-    category: "governance"
+          - Expensive licensing
+          - Limited advanced features
+          - Vendor lock-in
+        trends_id: null
+  - name: Metadata Management
+    description: Systems for managing and organizing data metadata and lineage
+    category: governance
     tools:
-      - name: "Apache Atlas"
-        status: "active"
+      - name: Apache Atlas
+        status: active
         started: 2015
         peak_year: 2020
-        description: "Metadata management and governance platform for Hadoop"
+        description: Metadata management and governance platform for Hadoop
         pros:
-          - "Open source"
-          - "Good lineage tracking"
-          - "Hadoop integration"
-          - "REST API"
+          - Open source
+          - Good lineage tracking
+          - Hadoop integration
+          - REST API
         cons:
-          - "Hadoop-centric"
-          - "Complex setup"
-          - "Limited modern data stack support"
-      
-      - name: "DataHub"
-        status: "emerging"
+          - Hadoop-centric
+          - Complex setup
+          - Limited modern data stack support
+        trends_id: null
+      - name: DataHub
+        status: emerging
         started: 2019
-        peak_year: "*"
-        description: "LinkedIn's metadata platform for data discovery and governance"
+        peak_year: '*'
+        description: LinkedIn's metadata platform for data discovery and governance
         pros:
-          - "Modern architecture"
-          - "Good search capabilities"
-          - "Active development"
-          - "Good documentation"
+          - Modern architecture
+          - Good search capabilities
+          - Active development
+          - Good documentation
         cons:
-          - "Newer platform"
-          - "Limited enterprise features"
-          - "Smaller community"
-      
-      - name: "Collibra"
-        status: "active"
+          - Newer platform
+          - Limited enterprise features
+          - Smaller community
+        trends_id: null
+      - name: Collibra
+        status: active
         started: 2008
         peak_year: 2019
-        description: "Enterprise data governance and catalog platform"
+        description: Enterprise data governance and catalog platform
         pros:
-          - "Enterprise features"
-          - "Good workflow management"
-          - "Compliance features"
-          - "Professional support"
+          - Enterprise features
+          - Good workflow management
+          - Compliance features
+          - Professional support
         cons:
-          - "Very expensive"
-          - "Complex setup"
-          - "Vendor lock-in"
+          - Very expensive
+          - Complex setup
+          - Vendor lock-in
+        trends_id: null

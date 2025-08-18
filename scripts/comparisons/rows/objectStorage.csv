@@ -1,0 +1,27 @@
+Feature,Amazon S3,Azure Blob Storage,Google Cloud Storage
+Platform Type,Cloud object storage,Cloud object storage,Cloud object storage
+Deployment Model,Cloud (AWS),Cloud (Azure),Cloud (Google)
+License,Proprietary (AWS),Proprietary (Azure),Proprietary (Google)
+Cost Model,Pay-per-use + storage,Pay-per-use + storage,Pay-per-use + storage
+Storage Classes,Multiple (S3 Standard, IA, Glacier),Multiple (Hot, Cool, Archive),Multiple (Standard, Nearline, Coldline)
+Durability,99.999999999% (11 9s),99.999999999% (11 9s),99.999999999% (11 9s)
+Availability,99.99% (4 9s),99.9% (3 9s),99.9% (3 9s)
+Data Transfer,Advanced (Transfer Acceleration),Advanced (Azure CDN),Advanced (Cloud CDN)
+Encryption,Advanced (server-side, client-side),Advanced (server-side, client-side),Advanced (server-side, client-side)
+Access Control,IAM policies,Azure AD,Cloud IAM
+Versioning,Advanced (object versioning),Advanced (blob versioning),Advanced (object versioning)
+Lifecycle Management,Advanced (automated),Advanced (automated),Advanced (automated)
+Cross-region Replication,Advanced (automatic),Advanced (automatic),Advanced (automatic)
+API Access,REST API + SDKs,REST API + SDKs,REST API + SDKs
+Integration,AWS ecosystem,Azure ecosystem,Google Cloud ecosystem
+Security,Enterprise-grade (AWS),Enterprise-grade (Azure),Enterprise-grade (Google)
+Compliance,SOC, PCI, HIPAA, FedRAMP,SOC, PCI, HIPAA, FedRAMP,SOC, PCI, HIPAA, FedRAMP
+Scalability,Unlimited (managed),Unlimited (managed),Unlimited (managed)
+Performance,Excellent (optimized),Excellent (optimized),Excellent (optimized)
+Learning Curve,Moderate (AWS),Moderate (Azure),Moderate (Google)
+Documentation,Excellent (AWS),Excellent (Azure),Excellent (Google)
+Community Support,Good (AWS community),Good (Azure community),Good (Google community)
+Monitoring,CloudWatch integration,Azure Monitor integration,Cloud Monitoring integration
+Strengths,Market leader extensive features,Microsoft integration,Google ecosystem integration
+Weaknesses,Vendor lock-in,Microsoft lock-in,Google lock-in
+Best For,Comprehensive object storage,Microsoft shops object storage,Google ecosystem object storage

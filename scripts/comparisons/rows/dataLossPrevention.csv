@@ -1,0 +1,24 @@
+Feature,AWS Macie,Azure Information Protection,Google Workspace DLP,Microsoft 365 DLP,Symantec DLP
+Platform Type,Cloud DLP service,Cloud DLP service,Cloud DLP service,Cloud DLP service,Enterprise DLP platform
+Deployment Model,Cloud (AWS),Cloud (Azure),Cloud (Google),Cloud (Microsoft),On-premise + cloud
+License,Proprietary (AWS),Proprietary (Azure),Proprietary (Google),Proprietary (Microsoft),Proprietary (enterprise)
+Cost Model,Pay-per-use + data scanned,Pay-per-use + licenses,Pay-per-use + licenses,Pay-per-use + licenses,Expensive (enterprise)
+Data Discovery,Advanced (automated scanning),Advanced (automated scanning),Advanced (automated scanning),Advanced (automated scanning),Advanced (comprehensive)
+Content Analysis,Advanced (ML-based),Advanced (ML-based),Advanced (ML-based),Advanced (ML-based),Advanced (comprehensive)
+Policy Management,Advanced (automated),Advanced (automated),Advanced (automated),Advanced (automated),Advanced (comprehensive)
+Real-time Protection,Yes (streaming),Yes (real-time),Yes (real-time),Yes (real-time),Yes (real-time)
+Incident Response,Advanced (automated),Advanced (automated),Advanced (automated),Advanced (automated),Advanced (comprehensive)
+Compliance,GDPR, CCPA, HIPAA,GDPR, CCPA, HIPAA,GDPR, CCPA, HIPAA,GDPR, CCPA, HIPAA,GDPR, CCPA, HIPAA, SOX
+Data Types,Structured, unstructured,Structured, unstructured,Structured, unstructured,Structured, unstructured,Structured, unstructured
+Encryption,Advanced (automatic),Advanced (automatic),Advanced (automatic),Advanced (automatic),Advanced (comprehensive)
+Access Control,Advanced (IAM),Advanced (Azure AD),Advanced (Google IAM),Advanced (Microsoft 365),Advanced (comprehensive)
+Monitoring,CloudWatch integration,Azure Monitor integration,Google Cloud monitoring,Microsoft 365 monitoring,Advanced monitoring
+Reporting,Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive)
+API Access,REST API + SDKs,REST API + SDKs,REST API + SDKs,REST API + SDKs,Comprehensive APIs
+Integration,AWS ecosystem,Azure ecosystem,Google ecosystem,Microsoft ecosystem,Enterprise systems
+Scalability,Excellent (managed),Excellent (managed),Excellent (managed),Excellent (managed),Excellent (enterprise)
+Performance,Excellent (optimized),Excellent (optimized),Excellent (optimized),Excellent (optimized),Excellent (optimized)
+Learning Curve,Moderate (AWS),Moderate (Azure),Moderate (Google),Moderate (Microsoft),Steep (enterprise)
+Strengths,AWS integration managed service,Azure integration managed service,Google integration managed service,Microsoft integration managed service,Comprehensive DLP
+Weaknesses,AWS lock-in,Azure lock-in,Google lock-in,Microsoft lock-in,Expensive complex setup
+Best For,AWS shops managed DLP,Azure shops managed DLP,Google shops managed DLP,Microsoft shops managed DLP,Enterprise comprehensive DLP

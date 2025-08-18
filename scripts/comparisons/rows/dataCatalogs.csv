@@ -1,0 +1,23 @@
+Feature,Alation,Apache Atlas,Collibra,DataHub
+Platform Type,Enterprise data catalog,Open source data catalog,Enterprise data governance,Open source data catalog
+Deployment Model,Cloud + on-premise,On-premise + cloud,Cloud + on-premise,On-premise + cloud
+License,Proprietary (enterprise),Apache 2.0 (free),Proprietary (enterprise),Apache 2.0 (free)
+Data Discovery,Advanced (automated scanning),Basic (manual configuration),Advanced (automated scanning),Advanced (automated scanning)
+Data Lineage,Advanced (end-to-end),Basic (Hadoop ecosystem),Advanced (end-to-end),Advanced (end-to-end)
+Data Governance,Advanced (comprehensive),Basic (access control),Advanced (comprehensive),Advanced (comprehensive)
+Cost Model,Expensive (enterprise licensing),Free + infrastructure,Very expensive (enterprise),Free + infrastructure
+Data Sources,Enterprise databases, Hadoop,Hadoop ecosystem,Enterprise databases,Enterprise databases
+Metadata Management,Advanced (comprehensive),Basic (Hadoop metadata),Advanced (comprehensive),Advanced (comprehensive)
+Search Capabilities,Advanced (semantic search),Basic (text search),Advanced (semantic search),Advanced (semantic search)
+Collaboration,Advanced (team features),Basic (user management),Advanced (team features),Advanced (team features)
+API Access,Comprehensive APIs,Basic REST APIs,Comprehensive APIs,Comprehensive APIs
+Integration,Enterprise systems,Hadoop ecosystem,Enterprise systems,Enterprise systems
+Security,Enterprise security,Basic security,Enterprise security,Basic security
+Compliance,Enterprise compliance,Basic compliance,Enterprise compliance,Basic compliance
+Scalability,Excellent (enterprise),Good (Hadoop scaling),Excellent (enterprise),Good (horizontal scaling)
+Performance,Excellent (optimized),Good (Hadoop-based),Excellent (optimized),Good (distributed)
+Learning Curve,Moderate (enterprise),Steep (Hadoop),Moderate (enterprise),Steep (distributed systems)
+Monitoring,Advanced monitoring,Basic monitoring,Advanced monitoring,Basic monitoring
+Strengths,Advanced features enterprise,Open source,Comprehensive governance,Open source advanced features
+Weaknesses,Expensive vendor lock-in,Basic features,Very expensive,Complex setup
+Best For,Enterprise data catalog,Open source data catalog,Enterprise governance,Open source advanced features

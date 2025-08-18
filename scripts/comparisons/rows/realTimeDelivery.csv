@@ -1,0 +1,24 @@
+Feature,Apache Kafka,Apache Pulsar,RabbitMQ,Redis
+Platform Type,Distributed streaming platform,Unified messaging platform,Traditional message broker,In-memory data store
+Deployment Model,On-premise + cloud,On-premise + cloud,On-premise + cloud,On-premise + cloud
+License,Apache 2.0 (free),Apache 2.0 (free),MPL 1.1 (free),BSD (free)
+Cost Model,Free + infrastructure,Free + infrastructure,Free + infrastructure,Free + infrastructure
+Message Delivery,At-least-once delivery,At-least-once delivery,At-least-once delivery,At-least-once delivery
+Performance,Excellent (high throughput),Excellent (high throughput),Good (traditional),Excellent (in-memory)
+Scalability,Very high (horizontal scaling),Very high (horizontal scaling),Good (clustering),High (horizontal scaling)
+Message Ordering,Yes (partition-based),Yes (partition-based),Yes (queue-based),Yes (stream-based)
+Persistence,Yes (distributed log),Yes (distributed log),Yes (disk persistence),Yes (RDB, AOF)
+Real-time Processing,Yes (streaming),Yes (streaming),Yes (messaging),Yes (streaming)
+Batch Processing,Yes (batch),Yes (batch),No (messaging only),Yes (batch)
+Message Routing,Advanced (topics, partitions),Advanced (topics, partitions),Advanced (exchanges, queues),Basic (channels)
+API Access,Comprehensive APIs,Comprehensive APIs,Comprehensive APIs,Redis protocol + APIs
+Integration,Multiple platforms,Multiple platforms,Multiple platforms,Multiple platforms
+Security,Basic (authentication),Basic (authentication),Basic (authentication),Basic (authentication)
+Compliance,Basic compliance,Basic compliance,Basic compliance,Basic compliance
+Learning Curve,Steep (distributed systems),Steep (distributed systems),Moderate (messaging),Moderate (Redis)
+Documentation,Excellent (comprehensive),Good (comprehensive),Good (comprehensive),Excellent (comprehensive)
+Community Support,Excellent (large community),Good (growing community),Good (open source),Excellent (large community)
+Monitoring,Basic monitoring,Basic monitoring,Basic monitoring,Basic monitoring
+Strengths,Industry standard high performance,Unified messaging high performance,Traditional message broker,High performance cache
+Weaknesses,Complex setup,Complex setup,Lower performance,Basic messaging
+Best For,Industry standard real-time delivery,Unified messaging real-time delivery,Traditional message queuing,High performance caching

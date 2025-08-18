@@ -1,0 +1,23 @@
+Feature,Apache Atlas,Collibra,DataHub
+Platform Type,Open source metadata management,Enterprise metadata management,Open source metadata management
+Deployment Model,On-premise + cloud,On-premise + cloud,On-premise + cloud
+License,Apache 2.0 (free),Proprietary (enterprise),Apache 2.0 (free)
+Cost Model,Free + infrastructure,Very expensive (enterprise),Free + infrastructure
+Metadata Discovery,Basic (manual configuration),Advanced (automated scanning),Advanced (automated scanning)
+Data Lineage,Basic (Hadoop ecosystem),Advanced (end-to-end),Advanced (end-to-end)
+Data Governance,Basic (access control),Advanced (comprehensive),Advanced (comprehensive)
+Search Capabilities,Basic (text search),Advanced (semantic search),Advanced (semantic search)
+Collaboration,Basic (user management),Advanced (team features),Advanced (team features)
+API Access,Basic REST APIs,Comprehensive APIs,Comprehensive APIs
+Integration,Hadoop ecosystem,Enterprise systems,Enterprise systems
+Security,Basic (authentication),Enterprise security,Basic (authentication)
+Compliance,Basic compliance,Enterprise compliance,Basic compliance
+Scalability,Good (Hadoop scaling),Excellent (enterprise),Good (horizontal scaling)
+Performance,Good (Hadoop-based),Excellent (optimized),Good (distributed)
+Learning Curve,Steep (Hadoop),Moderate (enterprise),Steep (distributed systems)
+Documentation,Good (comprehensive),Excellent (enterprise),Good (comprehensive)
+Community Support,Good (Apache community),Limited (enterprise),Good (open source)
+Monitoring,Basic monitoring,Advanced monitoring,Basic monitoring
+Strengths,Open source metadata management,Comprehensive governance,Open source advanced features
+Weaknesses,Basic features,Very expensive vendor lock-in,Complex setup
+Best For,Open source metadata management,Enterprise governance,Open source advanced features

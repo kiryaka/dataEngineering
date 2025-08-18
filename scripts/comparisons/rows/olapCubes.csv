@@ -1,0 +1,25 @@
+Feature,Apache Kylin,IBM Cognos TM1,Microsoft Analysis Services,Oracle Essbase
+Platform Type,Open source OLAP,Enterprise OLAP,Enterprise OLAP,Enterprise OLAP
+Deployment Model,On-premise + cloud,On-premise + cloud,On-premise + cloud,On-premise + cloud
+License,Apache 2.0 (free),Proprietary (enterprise),Proprietary (Microsoft),Proprietary (Oracle)
+Cost Model,Free + infrastructure,Very expensive (enterprise),Expensive (Microsoft),Very expensive (Oracle)
+OLAP Engine,MOLAP (multidimensional),MOLAP (multidimensional),MOLAP (multidimensional),MOLAP (multidimensional)
+Data Sources,Hadoop ecosystem,Enterprise databases,Microsoft databases,Oracle databases
+Cube Design,Basic (manual),Advanced (automated),Advanced (automated),Advanced (automated)
+Query Performance,Good (pre-aggregated),Excellent (optimized),Excellent (optimized),Excellent (optimized)
+Scalability,Good (Hadoop scaling),Excellent (enterprise),Excellent (enterprise),Excellent (enterprise)
+Real-time Processing,Basic (batch),Advanced (real-time),Advanced (real-time),Advanced (real-time)
+Drill-down Capabilities,Basic (manual),Advanced (automated),Advanced (automated),Advanced (automated)
+Slice & Dice,Basic (manual),Advanced (automated),Advanced (automated),Advanced (automated)
+Calculated Measures,Basic (manual),Advanced (automated),Advanced (automated),Advanced (automated)
+Security,Basic (authentication),Enterprise security,Enterprise security,Enterprise security
+Compliance,Basic compliance,Enterprise compliance,Enterprise compliance,Enterprise compliance
+API Access,Basic REST APIs,Enterprise APIs,Enterprise APIs,Enterprise APIs
+Integration,Hadoop ecosystem,Enterprise systems,Microsoft ecosystem,Oracle ecosystem
+Learning Curve,Steep (Hadoop),Steep (enterprise),Steep (enterprise),Steep (enterprise)
+Documentation,Good (comprehensive),Excellent (enterprise),Excellent (Microsoft),Excellent (Oracle)
+Community Support,Good (Apache community),Limited (enterprise),Good (Microsoft),Limited (enterprise)
+Monitoring,Basic monitoring,Advanced monitoring,Advanced monitoring,Advanced monitoring
+Strengths,Open source OLAP,Enterprise OLAP,Microsoft integration,Oracle integration
+Weaknesses,Basic features,Very expensive vendor lock-in,Expensive Microsoft lock-in,Very expensive Oracle lock-in
+Best For,Open source OLAP,Enterprise OLAP,Microsoft shops OLAP,Oracle shops OLAP

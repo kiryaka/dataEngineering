@@ -1,0 +1,21 @@
+Feature,BIRT,Crystal Reports,JasperReports,Power BI Report Builder,SSRS
+Platform Type,Open-source reporting,Enterprise reporting,Open-source reporting,Microsoft reporting,Microsoft reporting
+Deployment Model,Self-hosted + embedded,On-premise + cloud,Self-hosted + cloud,Microsoft ecosystem,On-premise + cloud
+License,Eclipse Public License,Proprietary (SAP),GNU LGPL,Microsoft licensing,Microsoft licensing
+Report Design,Visual designer + Eclipse IDE,Visual designer,Visual designer + iReport,Power BI Desktop,Visual designer
+Data Sources,JDBC, ODBC, XML, CSV,Multiple enterprise sources,JDBC, JNDI, XML, CSV,Microsoft + third-party,SQL Server + enterprise
+Report Types,Standard reports, charts, cross-tabs,Standard reports, charts, sub-reports,Standard reports, charts, dashboards,Interactive reports, dashboards,Standard reports, charts, dashboards
+Export Formats,PDF, Excel, HTML, Word,PDF, Excel, Word, RTF,PDF, Excel, HTML, CSV,PDF, Excel, PowerPoint,PDF, Excel, Word, HTML
+Real-time Data,Yes (live connections),Yes (live connections),Yes (live connections),Yes (DirectQuery),Yes (live connections)
+Scheduling,Basic scheduling,Advanced scheduling,Advanced scheduling,Power BI service,Advanced scheduling
+Distribution,Email, file system, web,Email, file system, web,Email, file system, web,Power BI service,Email, file system, web
+Security,Basic authentication,Enterprise security,Basic authentication,Microsoft security,Microsoft security
+Performance,Good (Java-based),Excellent (optimized),Good (Java-based),Good (Microsoft optimized),Good (Microsoft optimized)
+Mobile Support,Limited (web-based),Good (mobile apps),Good (mobile apps),Power BI mobile,Good (mobile apps)
+Integration,Eclipse ecosystem,SAP ecosystem,Java ecosystem,Microsoft ecosystem,Microsoft ecosystem
+Cost,Free (open source),Expensive (enterprise),Free (open source),Microsoft 365,Microsoft licensing
+Learning Curve,Moderate (Eclipse),Moderate (visual),Moderate (visual),Moderate (Power BI),Moderate (visual)
+Customization,Good (Java-based),Excellent (enterprise),Good (Java-based),Good (DAX),Good (enterprise)
+Strengths,Open source flexible Java-based,Enterprise-grade comprehensive platform,Open source comprehensive reporting,Microsoft ecosystem integration,Enterprise-grade Microsoft reporting
+Weaknesses,Limited enterprise features,Expensive vendor lock-in,Limited enterprise features,Microsoft ecosystem dependency,Microsoft ecosystem dependency
+Best For,Open source reporting Java applications,Enterprise organizations SAP ecosystem,Open source reporting Java applications,Microsoft ecosystem organizations,Microsoft ecosystem enterprise reporting

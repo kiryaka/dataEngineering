@@ -1,0 +1,22 @@
+Feature,Apache Hadoop,Cloudera,Hortonworks,MapR
+Platform Type,Big data framework,Enterprise Hadoop distribution,Enterprise Hadoop distribution,Enterprise Hadoop distribution
+Deployment Model,On-premise + cloud,On-premise + cloud,On-premise + cloud,On-premise + cloud
+License,Apache 2.0 (free),Proprietary (enterprise),Proprietary (enterprise),Proprietary (enterprise)
+Cost Model,Free + infrastructure,Expensive (enterprise),Expensive (enterprise),Expensive (enterprise)
+Core Components,HDFS, YARN, MapReduce,HDFS, YARN, MapReduce + tools,HDFS, YARN, MapReduce + tools,HDFS, YARN, MapReduce + tools
+Data Processing,Batch processing,Batch + streaming,Batch + streaming,Batch + streaming
+Scalability,Very high (horizontal scaling),Very high (horizontal scaling),Very high (horizontal scaling),Very high (horizontal scaling)
+Performance,Good (distributed),Excellent (optimized),Excellent (optimized),Excellent (optimized)
+Security,Basic (authentication),Enterprise security,Enterprise security,Enterprise security
+Compliance,Basic compliance,Enterprise compliance,Enterprise compliance,Enterprise compliance
+Management Tools,Basic (command line),Advanced (Cloudera Manager),Advanced (Ambari),Advanced (MapR Control System)
+Monitoring,Basic monitoring,Advanced monitoring,Advanced monitoring,Advanced monitoring
+Learning Curve,Steep (distributed systems),Steep (enterprise),Steep (enterprise),Steep (enterprise)
+Integration,Open source ecosystem,Enterprise systems,Enterprise systems,Enterprise systems
+API Access,Basic APIs,Comprehensive APIs,Comprehensive APIs,Comprehensive APIs
+Documentation,Good (comprehensive),Excellent (enterprise),Excellent (enterprise),Excellent (enterprise)
+Community Support,Excellent (large community),Limited (enterprise),Limited (enterprise),Limited (enterprise)
+Support,Community support,Enterprise support,Enterprise support,Enterprise support
+Strengths,Open source big data,Enterprise Hadoop distribution,Enterprise Hadoop distribution,Enterprise Hadoop distribution
+Weaknesses,Complex setup,Expensive vendor lock-in,Expensive vendor lock-in,Expensive vendor lock-in
+Best For,Open source big data,Enterprise Hadoop,Enterprise Hadoop,Enterprise Hadoop

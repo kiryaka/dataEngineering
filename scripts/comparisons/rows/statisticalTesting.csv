@@ -1,0 +1,27 @@
+Feature,JMP,Minitab,R (stats package),SciPy
+Platform Type,Commercial statistical software,Commercial statistical software,Statistical programming,Python scientific library
+Deployment Model,Desktop application,Desktop application,R environment,Python environment
+License,Proprietary (commercial),Proprietary (commercial),Open source (GPL),Open source (BSD)
+Programming Language,GUI interface,GUI interface,R,Python
+Cost Model,Expensive (commercial),Expensive (commercial),Free (open source),Free (open source)
+Statistical Tests,Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive),Good (basic)
+Hypothesis Testing,Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive),Good (basic)
+Regression Analysis,Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive),Good (basic)
+ANOVA,Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive),Good (basic)
+Non-parametric Tests,Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive),Good (basic)
+Data Visualization,Advanced (built-in),Advanced (built-in),Advanced (ggplot2),Basic (matplotlib)
+Sample Size Calculation,Advanced (built-in),Advanced (built-in),Advanced (packages),Basic (manual)
+Power Analysis,Advanced (built-in),Advanced (built-in),Advanced (packages),Basic (manual)
+Quality Control,Advanced (built-in),Advanced (built-in),Advanced (packages),Basic (manual)
+Design of Experiments,Advanced (built-in),Advanced (built-in),Advanced (packages),Basic (manual)
+Performance,Good (optimized),Good (optimized),Good (R-based),Good (Python-based)
+Scalability,Limited (single machine),Limited (single machine),Limited (single machine),Limited (single machine)
+API Access,GUI interface,GUI interface,R API,Python API
+Integration,Enterprise systems,Enterprise systems,R ecosystem,Python ecosystem
+Learning Curve,Easy (user-friendly),Easy (user-friendly),Steep (programming),Moderate (Python)
+Documentation,Excellent (commercial),Excellent (commercial),Good (comprehensive),Good (comprehensive)
+Community Support,Limited (commercial),Limited (commercial),Excellent (R community),Excellent (Python community)
+Mobile Support,Poor (desktop only),Poor (desktop only),Poor (desktop only),Poor (desktop only)
+Strengths,User-friendly statistical analysis,User-friendly statistical analysis,R ecosystem statistical analysis,Python integration statistical analysis
+Weaknesses,Expensive vendor lock-in,Expensive vendor lock-in,Steep learning curve,Basic statistical testing
+Best For,User-friendly statistical analysis,User-friendly statistical analysis,R statistical analysis,Python statistical analysis

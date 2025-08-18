@@ -1,8 +1,6 @@
-version: '3.8'
-
 services:
   postgres:
-    image: postgis/postgis:15-3.4
+    image: postgres:15-alpine
     platform: linux/arm64  # Native ARM64 for Apple Silicon
     container_name: postgres
     environment:
@@ -21,7 +19,7 @@ services:
       retries: 5
 
   superset_db:
-    image: postgis/postgis:15-3.4
+    image: postgres:15-alpine
     platform: linux/arm64  # Native ARM64 for Apple Silicon
     container_name: superset_db
     environment:
@@ -65,11 +63,7 @@ services:
     depends_on:
       postgres:
         condition: service_healthy
-    command: >
-      /bin/bash -c "
-      airflow db upgrade &&
-      airflow users create --username admin --password admin --firstname Admin --lastname User --role Admin --email admin@example.com &&
-      airflow webserver"
+    command: airflow standalone
 
   superset:
     build:

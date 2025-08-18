@@ -1,0 +1,24 @@
+Feature,Amundsen,Anomalo,Data.world,Monte Carlo
+Platform Type,Open source data discovery,Data quality monitoring,Data collaboration platform,Data quality monitoring
+Deployment Model,On-premise + cloud,Cloud (SaaS),Cloud (SaaS),Cloud (SaaS)
+License,Apache 2.0 (free),Proprietary (enterprise),Proprietary (enterprise),Proprietary (enterprise)
+Cost Model,Free + infrastructure,Expensive (enterprise),Expensive (enterprise),Expensive (enterprise)
+Data Discovery,Advanced (automated),Basic (quality focus),Advanced (collaboration),Basic (quality focus)
+Data Quality Monitoring,Basic (manual),Advanced (automated),Basic (collaboration),Advanced (automated)
+Data Lineage,Basic (metadata),Advanced (quality lineage),Advanced (collaboration),Advanced (quality lineage)
+Real-time Monitoring,Basic (batch),Advanced (real-time),Basic (collaboration),Advanced (real-time)
+Anomaly Detection,Basic (manual),Advanced (ML-based),Basic (collaboration),Advanced (ML-based)
+Collaboration,Basic (metadata),Basic (quality focus),Advanced (team features),Basic (quality focus)
+API Access,Basic REST APIs,Comprehensive APIs,Comprehensive APIs,Comprehensive APIs
+Integration,Open source ecosystem,Enterprise systems,Enterprise systems,Enterprise systems
+Security,Basic (authentication),Enterprise security,Enterprise security,Enterprise security
+Compliance,Basic compliance,Enterprise compliance,Enterprise compliance,Enterprise compliance
+Scalability,Good (horizontal scaling),Excellent (managed),Excellent (managed),Excellent (managed)
+Performance,Good (distributed),Excellent (optimized),Excellent (optimized),Excellent (optimized)
+Learning Curve,Moderate (open source),Moderate (enterprise),Moderate (enterprise),Moderate (enterprise)
+Documentation,Good (comprehensive),Excellent (enterprise),Excellent (enterprise),Excellent (enterprise)
+Community Support,Good (open source),Limited (enterprise),Limited (enterprise),Limited (enterprise)
+Monitoring,Basic monitoring,Advanced monitoring,Advanced monitoring,Advanced monitoring
+Strengths,Open source data discovery,Data quality monitoring,Data collaboration,Data quality monitoring
+Weaknesses,Basic features,Expensive vendor lock-in,Expensive vendor lock-in,Expensive vendor lock-in
+Best For,Open source data discovery,Data quality monitoring,Data collaboration,Data quality monitoring

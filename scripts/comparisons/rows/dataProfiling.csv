@@ -1,0 +1,27 @@
+Feature,DataCleaner,Pandas Profiling,Sweetviz
+Platform Type,Data quality platform,Python profiling library,Python profiling library
+Deployment Model,On-premise + cloud,Python environment,Python environment
+License,Apache 2.0 (free),MIT (free),MIT (free)
+Programming Language,Java,Python,Python
+Cost Model,Free + infrastructure,Free (open source),Free (open source)
+Data Sources,Multiple databases, APIs,Pandas DataFrames,Pandas DataFrames
+Statistical Analysis,Advanced (comprehensive),Good (basic),Good (basic)
+Data Quality Assessment,Advanced (comprehensive),Basic (statistics),Basic (statistics)
+Visualization,Good (web-based),Good (matplotlib),Excellent (beautiful)
+Report Generation,Advanced (comprehensive),Good (HTML reports),Excellent (beautiful reports)
+Data Types,Multiple formats,CSV, Excel, JSON,CSV, Excel, JSON
+Missing Value Analysis,Advanced (comprehensive),Good (basic),Good (basic)
+Outlier Detection,Advanced (statistical),Basic (statistical),Basic (statistical)
+Data Distribution Analysis,Advanced (comprehensive),Good (basic),Good (basic)
+Correlation Analysis,Advanced (comprehensive),Good (basic),Good (basic)
+Data Validation,Advanced (rules-based),Basic (statistical),Basic (statistical)
+Performance,Good (Java-based),Good (Python-based),Good (Python-based)
+Scalability,Good (distributed),Limited (memory-based),Limited (memory-based)
+Learning Curve,Moderate (Java),Easy (Python),Easy (Python)
+Integration,Java ecosystem,Python ecosystem,Python ecosystem
+API Access,Basic APIs,Python API,Python API
+Documentation,Good (comprehensive),Good (comprehensive),Good (comprehensive)
+Community Support,Good (open source),Excellent (Python community),Good (Python community)
+Strengths,Open source comprehensive,Python integration easy to use,Python integration beautiful reports
+Weaknesses,Java dependency,Basic features,Basic features
+Best For,Java applications comprehensive profiling,Python data analysis,Python beautiful reports

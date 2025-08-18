@@ -61,3 +61,24 @@ infra/postgres/data/
 infra/postgres/logs/
 infra/superset_db/data/
 infra/superset_db/logs/
+
+# dbt artifacts and cache
+infra/dbt/project/target/
+infra/dbt/project/logs/
+infra/dbt/project/dbt_packages/
+infra/dbt/project/.dbt/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Superset database
+infra/superset/config/superset.db
+
+# Node.js cache
+.npm/
+.eslintcache

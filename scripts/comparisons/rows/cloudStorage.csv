@@ -1,0 +1,23 @@
+Feature,Amazon S3,Azure Blob Storage,Google Cloud Storage
+Platform Type,Object storage service,Object storage service,Object storage service
+Deployment Model,Cloud service,Cloud service,Cloud service
+License,Pay-per-use,Pay-per-use,Pay-per-use
+Storage Classes,Standard, IA, Glacier, Archive,Standard, Cool, Archive,Standard, Nearline, Coldline, Archive
+Durability,99.999999999% (11 9s),99.999999999% (11 9s),99.999999999% (11 9s)
+Availability,99.99%,99.9%,99.95%
+Global Distribution,Yes (25+ regions),Yes (60+ regions),Yes (35+ regions)
+Security,Encryption + IAM + WAF,Encryption + Azure AD + WAF,Encryption + Cloud IAM + WAF
+Versioning,Yes (object versioning),Yes (blob versioning),Yes (object versioning)
+Lifecycle Management,Yes (automated policies),Yes (automated policies),Yes (automated policies)
+Cost Model,Pay-per-use + storage classes,Pay-per-use + storage tiers,Pay-per-use + storage classes
+Performance,Excellent (optimized),Good (Microsoft optimized),Excellent (optimized)
+Data Transfer,Free ingress, paid egress,Free ingress, paid egress,Free ingress, paid egress
+API Access,REST API + SDKs,REST API + SDKs,REST API + SDKs
+Compliance,SOC, PCI, HIPAA, FedRAMP,SOC, PCI, HIPAA, FedRAMP,SOC, PCI, HIPAA, FedRAMP
+Monitoring,CloudWatch integration,Azure Monitor integration,Cloud Monitoring integration
+Backup & Recovery,Cross-region replication,Geo-redundant storage,Cross-region replication
+Access Control,Bucket policies, IAM,Container policies, Azure AD,Bucket IAM, Cloud IAM
+Data Analytics,Athena, S3 Select,Azure Synapse, BigQuery,BigQuery integration
+Strengths,Market leader extensive features,Microsoft ecosystem integration,Google ecosystem integration
+Weaknesses,Vendor lock-in,Microsoft ecosystem dependency,Google ecosystem dependency
+Best For,Comprehensive object storage,Microsoft ecosystem,Google ecosystem

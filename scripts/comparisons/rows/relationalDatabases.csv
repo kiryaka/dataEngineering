@@ -1,0 +1,27 @@
+Feature,IBM Db2,Microsoft SQL Server,MySQL,Oracle Database,PostgreSQL
+Platform Type,Enterprise database,Enterprise database,Relational database,Enterprise database,Relational database
+Deployment Model,On-premise + cloud,On-premise + cloud,On-premise + cloud,On-premise + cloud,On-premise + cloud
+License,Proprietary (enterprise),Proprietary (Microsoft),Open source (GPL),Proprietary (enterprise),Open source (PostgreSQL)
+Cost Model,Very expensive (enterprise),Expensive (Microsoft),Free + infrastructure,Very expensive (enterprise),Free + infrastructure
+ACID Compliance,Full ACID,Full ACID,Full ACID,Full ACID,Full ACID
+Performance,Excellent (enterprise),Excellent (enterprise),Good (optimized),Excellent (enterprise),Good (optimized)
+Scalability,Excellent (enterprise),Excellent (enterprise),Good (horizontal scaling),Excellent (enterprise),Good (horizontal scaling)
+High Availability,Advanced (enterprise),Advanced (enterprise),Basic (replication),Advanced (enterprise),Advanced (replication)
+Backup & Recovery,Advanced (enterprise),Advanced (enterprise),Basic (manual),Advanced (enterprise),Advanced (automated)
+Security,Enterprise security,Enterprise security,Basic (authentication),Enterprise security,Advanced (authentication)
+Compliance,Enterprise compliance,Enterprise compliance,Basic compliance,Enterprise compliance,Basic compliance
+SQL Standards,ANSI SQL compliant,ANSI SQL compliant,ANSI SQL compliant,ANSI SQL compliant,ANSI SQL compliant
+Stored Procedures,Advanced (PL/SQL),Advanced (T-SQL),Basic (MySQL),Advanced (PL/SQL),Advanced (PL/pgSQL)
+Triggers,Advanced (comprehensive),Advanced (comprehensive),Basic (limited),Advanced (comprehensive),Advanced (comprehensive)
+Views,Advanced (materialized),Advanced (materialized),Basic (simple),Advanced (materialized),Advanced (materialized)
+Indexing,Advanced (multiple types),Advanced (multiple types),Basic (B-tree),Advanced (multiple types),Advanced (multiple types)
+Partitioning,Advanced (automated),Advanced (automated),Basic (manual),Advanced (automated),Advanced (automated)
+API Access,SQL + APIs,SQL + APIs,SQL + APIs,SQL + APIs,SQL + APIs
+Integration,Enterprise systems,Microsoft ecosystem,Multiple platforms,Enterprise systems,Multiple platforms
+Learning Curve,Steep (enterprise),Steep (enterprise),Moderate (SQL),Steep (enterprise),Moderate (SQL)
+Documentation,Excellent (enterprise),Excellent (Microsoft),Excellent (comprehensive),Excellent (enterprise),Excellent (comprehensive)
+Community Support,Limited (enterprise),Good (Microsoft),Excellent (large community),Limited (enterprise),Excellent (large community)
+Monitoring,Advanced (enterprise),Advanced (enterprise),Basic (slow query log),Advanced (enterprise),Advanced (pg_stat)
+Strengths,Enterprise features high performance,Microsoft integration,Open source popular,Enterprise features high performance,Open source advanced features
+Weaknesses,Very expensive vendor lock-in,Expensive Microsoft lock-in,Limited advanced features,Very expensive vendor lock-in,Complex setup
+Best For,Enterprise relational database,Microsoft shops relational database,Open source relational database,Enterprise relational database,Open source advanced relational database

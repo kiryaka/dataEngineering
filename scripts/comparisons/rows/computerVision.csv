@@ -1,0 +1,22 @@
+Feature,EfficientNet,ResNet,Vision Transformer (ViT),YOLO
+Model Type,Convolutional Neural Network,Convolutional Neural Network,Transformer architecture,Object Detection CNN
+Primary Use Case,Image classification,Image classification,Image classification,Real-time object detection
+Architecture,CNN with compound scaling,Residual connections,Self-attention mechanism,CNN with anchor boxes
+Performance,Excellent (state-of-the-art),Excellent (proven),Excellent (state-of-the-art),Excellent (real-time)
+Computational Efficiency,High (optimized scaling),Moderate (deep network),Moderate (attention mechanism),High (optimized detection)
+Training Data Requirements,Large (ImageNet scale),Large (ImageNet scale),Large (ImageNet scale),Large (COCO scale)
+Transfer Learning,Yes (pre-trained models),Yes (pre-trained models),Yes (pre-trained models),Yes (pre-trained models)
+Real-time Inference,Yes (optimized),Yes (GPU optimized),Moderate (attention overhead),Yes (real-time optimized)
+Model Size,Medium (efficient scaling),Large (deep network),Large (transformer),Medium (detection focused)
+Memory Usage,Moderate (efficient),High (deep),High (attention),Moderate (detection)
+Training Time,Moderate (efficient),Long (deep),Long (transformer),Moderate (detection)
+Inference Speed,Fast (optimized),Fast (GPU),Moderate (attention),Very fast (real-time)
+Accuracy,Excellent (state-of-the-art),Excellent (proven),Excellent (state-of-the-art),Excellent (detection)
+Robustness,Good (generalization),Excellent (proven),Good (attention),Good (detection)
+Interpretability,Moderate (CNN),Moderate (CNN),Good (attention),Moderate (detection)
+Deployment,Cloud + edge,Cloud + edge,Cloud + edge,Edge + real-time
+Framework Support,TensorFlow, PyTorch,TensorFlow, PyTorch,TensorFlow, PyTorch,TensorFlow, PyTorch
+Hardware Requirements,GPU recommended,GPU recommended,GPU recommended,GPU recommended
+Strengths,Efficient architecture excellent performance,Residual learning excellent performance,Attention mechanism excellent performance,Fast object detection
+Weaknesses,Complex architecture,Deep network,Computational intensive,Detection only
+Best For,Efficient image classification,Image classification,Image classification,Real-time object detection

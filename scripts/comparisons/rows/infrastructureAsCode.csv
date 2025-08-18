@@ -1,0 +1,22 @@
+Feature,AWS CloudFormation,Ansible,Azure Resource Manager,Chef,Terraform
+Platform Type,Cloud IaC service,Configuration management,Cloud IaC service,Configuration management,Multi-cloud IaC
+Deployment Model,Cloud (AWS),On-premise + cloud,Cloud (Azure),On-premise + cloud,On-premise + cloud
+License,Proprietary (AWS),Apache 2.0 (free),Proprietary (Azure),Apache 2.0 (free),MPL 2.0 (free)
+Cost Model,Free + AWS resources,Free + infrastructure,Free + Azure resources,Free + infrastructure,Free + infrastructure
+Infrastructure Provisioning,Advanced (AWS resources),Basic (configuration),Advanced (Azure resources),Basic (configuration),Advanced (multi-cloud)
+Configuration Management,Basic (infrastructure),Advanced (automation),Basic (infrastructure),Advanced (automation),Basic (infrastructure)
+State Management,Managed (AWS),Stateless (agentless),Managed (Azure),Stateful (agents),Stateful (local/remote)
+Multi-cloud Support,No (AWS only),Yes (agentless),No (Azure only),Yes (agents),Yes (providers)
+Version Control,Yes (CloudFormation),Yes (Git),Yes (ARM templates),Yes (Git),Yes (Git)
+Rollback Capabilities,Advanced (stack rollback),Basic (manual),Advanced (deployment rollback),Basic (manual),Advanced (state rollback)
+Security,Enterprise-grade (AWS),Basic (SSH),Enterprise-grade (Azure),Basic (authentication),Basic (authentication)
+Compliance,Enterprise compliance,Basic compliance,Enterprise compliance,Basic compliance,Basic compliance
+Learning Curve,Moderate (AWS),Easy (YAML),Moderate (Azure),Steep (Ruby),Steep (HCL)
+Documentation,Excellent (AWS),Good (comprehensive),Excellent (Azure),Good (comprehensive),Good (comprehensive)
+Community Support,Good (AWS community),Excellent (large community),Good (Azure community),Good (community),Excellent (large community)
+API Access,REST API + SDKs,Command line,REST API + SDKs,Command line,Command line
+Integration,AWS ecosystem,Multiple platforms,Azure ecosystem,Multiple platforms,Multiple platforms
+Monitoring,CloudWatch integration,Basic (logging),Azure Monitor integration,Basic (logging),Basic (logging)
+Strengths,AWS integration managed service,Agentless configuration management,Azure integration managed service,Configuration management,Multi-cloud infrastructure
+Weaknesses,AWS lock-in,Basic infrastructure features,Azure lock-in,Complex setup,Complex setup
+Best For,AWS shops managed IaC,Configuration management,Azure shops managed IaC,Configuration management,Multi-cloud infrastructure

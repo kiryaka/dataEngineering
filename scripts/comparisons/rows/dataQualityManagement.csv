@@ -1,0 +1,26 @@
+Feature,Apache Griffin,Great Expectations,Informatica Data Quality,Microsoft Data Quality Services,Talend Data Quality
+Platform Type,Data quality platform,Data validation framework,Enterprise data quality,Data quality service,Enterprise data quality
+Deployment Model,On-premise + cloud,Python environment,On-premise + cloud,Cloud (Microsoft),On-premise + cloud
+License,Apache 2.0 (free),Apache 2.0 (free),Proprietary (enterprise),Proprietary (Microsoft),Proprietary (enterprise)
+Cost Model,Free + infrastructure,Free (open source),Expensive (enterprise),Expensive (Microsoft),Expensive (enterprise)
+Data Quality Assessment,Advanced (comprehensive),Good (validation),Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive)
+Data Validation,Advanced (rules-based),Advanced (expectations),Advanced (rules-based),Advanced (rules-based),Advanced (rules-based)
+Data Profiling,Advanced (comprehensive),Basic (statistics),Advanced (comprehensive),Advanced (comprehensive),Advanced (comprehensive)
+Data Cleansing,Advanced (automated),Basic (manual),Advanced (automated),Advanced (automated),Advanced (automated)
+Data Monitoring,Advanced (real-time),Good (batch),Advanced (real-time),Advanced (real-time),Advanced (real-time)
+Data Sources,Hadoop ecosystem,Multiple sources,Enterprise databases,Microsoft databases,Enterprise databases
+Real-time Processing,Yes (streaming),No (batch),Yes (real-time),Yes (real-time),Yes (real-time)
+Batch Processing,Yes (batch),Yes (batch),Yes (batch),Yes (batch),Yes (batch)
+Scalability,Good (Hadoop scaling),Limited (Python),Excellent (enterprise),Excellent (Microsoft),Excellent (enterprise)
+Performance,Good (distributed),Good (Python-based),Excellent (optimized),Excellent (optimized),Excellent (optimized)
+API Access,Basic REST APIs,Python API,Comprehensive APIs,Microsoft APIs,Comprehensive APIs
+Integration,Hadoop ecosystem,Python ecosystem,Enterprise systems,Microsoft ecosystem,Enterprise systems
+Security,Basic (authentication),Basic (Python),Enterprise security,Microsoft security,Enterprise security
+Compliance,Basic compliance,Basic compliance,Enterprise compliance,Microsoft compliance,Enterprise compliance
+Learning Curve,Steep (Hadoop),Moderate (Python),Steep (enterprise),Moderate (Microsoft),Steep (enterprise)
+Documentation,Good (comprehensive),Good (comprehensive),Excellent (enterprise),Excellent (Microsoft),Excellent (enterprise)
+Community Support,Good (Apache community),Good (Python community),Limited (enterprise),Good (Microsoft),Limited (enterprise)
+Monitoring,Basic monitoring,Basic monitoring,Advanced monitoring,Microsoft monitoring,Advanced monitoring
+Strengths,Open source data quality,Open source data validation,Comprehensive data quality,Microsoft integration,Comprehensive data quality
+Weaknesses,Basic features,Basic features,Expensive vendor lock-in,Expensive Microsoft lock-in,Expensive vendor lock-in
+Best For,Open source data quality,Open source data validation,Enterprise data quality,Microsoft shops data quality,Enterprise data quality

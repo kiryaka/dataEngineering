@@ -1,0 +1,22 @@
+Feature,Collibra Data Dictionary,Dataedo,IBM InfoSphere Business Glossary,SAP Data Dictionary
+Platform Type,Enterprise data governance,Data dictionary tool,Enterprise business glossary,SAP data dictionary
+Deployment Model,Cloud + on-premise,On-premise + cloud,On-premise + cloud,On-premise + cloud
+License,Proprietary (enterprise),Proprietary (commercial),Proprietary (enterprise),Proprietary (SAP)
+Integration,Multiple platforms,Multiple platforms,IBM ecosystem,SAP ecosystem
+Cost Model,Very expensive (enterprise),Expensive (commercial),Very expensive (enterprise),Expensive (SAP)
+Data Sources,Enterprise databases,Enterprise databases,IBM databases,SAP databases
+Metadata Management,Advanced (comprehensive),Good (structured),Advanced (comprehensive),Good (SAP-focused)
+Business Glossary,Advanced (comprehensive),Good (basic),Advanced (comprehensive),Good (SAP-focused)
+Data Lineage,Advanced (end-to-end),Basic (documentation),Advanced (end-to-end),Basic (SAP lineage)
+Collaboration,Advanced (team features),Good (user management),Advanced (team features),Good (SAP users)
+API Access,Comprehensive APIs,Basic APIs,Comprehensive APIs,Basic APIs
+Security,Enterprise security,Basic security,Enterprise security,SAP security
+Compliance,Enterprise compliance,Basic compliance,Enterprise compliance,SAP compliance
+Scalability,Excellent (enterprise),Good (scalable),Excellent (enterprise),Good (SAP scaling)
+Performance,Excellent (optimized),Good (efficient),Excellent (optimized),Good (SAP optimized)
+Learning Curve,Steep (enterprise),Moderate (user-friendly),Steep (enterprise),Moderate (SAP users)
+Documentation,Advanced (comprehensive),Good (structured),Advanced (comprehensive),Good (SAP-focused)
+Reporting,Advanced (comprehensive),Good (basic),Advanced (comprehensive),Good (SAP reports)
+Strengths,Comprehensive governance,User-friendly,IBM integration,SAP integration
+Weaknesses,Very expensive complex setup,Expensive,Very expensive IBM lock-in,Expensive SAP lock-in
+Best For,Enterprise governance,User-friendly data dictionary,IBM shops,SAP shops

@@ -1,29 +1,15 @@
-FROM apache/airflow:2.9.1-python3.9-pg
+FROM apache/airflow:3.0.4
 
 # Ensure ARM64 compatibility
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
 RUN echo "I am running on $BUILDPLATFORM, building for $TARGETPLATFORM"
 
-USER root
-
-# Install ClickHouse adapters and other useful packages
+# Install only essential packages that don't require compilation
+USER airflow
 RUN pip install --no-cache-dir \
-    clickhouse-connect \
     clickhouse-driver \
-    clickhouse-sqlalchemy \
-    # dbt integration
-    apache-airflow-providers-dbt-cloud \
-    apache-airflow-providers-dbt-core \
-    # Database providers
-    apache-airflow-providers-postgres \
-    apache-airflow-providers-clickhouse \
-    # Superset integration
-    apache-airflow-providers-http \
-    # Additional useful packages
     pandas \
     numpy \
     requests \
     && pip cache purge
-
-USER airflow

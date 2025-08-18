@@ -1,0 +1,24 @@
+Feature,AWS WAF,Azure Application Gateway,Cloudflare,ModSecurity,pfSense
+Platform Type,Cloud WAF service,Cloud application gateway,Global CDN security,Open source WAF,Open source firewall
+Deployment Model,Cloud (AWS),Cloud (Azure),Cloud (global),On-premise + cloud,On-premise
+License,Proprietary (AWS),Proprietary (Azure),Proprietary (Cloudflare),Apache 2.0 (free),BSD (free)
+Cost Model,Pay-per-use + requests,Pay-per-use + compute,Pay-per-use + volume,Free + infrastructure,Free + infrastructure
+Web Application Firewall,Advanced (managed),Advanced (managed),Advanced (managed),Advanced (rule-based),Basic (firewall)
+DDoS Protection,Advanced (AWS Shield),Advanced (Azure DDoS),Advanced (global),Basic (manual),Basic (manual)
+SSL/TLS Termination,Advanced (managed),Advanced (managed),Advanced (managed),Basic (manual),Advanced (manual)
+Load Balancing,Advanced (ALB/NLB),Advanced (application gateway),Advanced (global),No (WAF only),Advanced (firewall)
+Rate Limiting,Advanced (managed),Advanced (managed),Advanced (managed),Advanced (rule-based),Basic (firewall)
+Bot Protection,Advanced (managed),Advanced (managed),Advanced (managed),Basic (manual),No (firewall)
+Geographic Filtering,Advanced (managed),Advanced (managed),Advanced (global),Basic (manual),Basic (firewall)
+Real-time Monitoring,Advanced (CloudWatch),Advanced (Azure Monitor),Advanced (global),Basic (logging),Basic (logging)
+API Protection,Advanced (API Gateway),Advanced (API Management),Advanced (global),Basic (WAF),No (firewall)
+Scalability,Excellent (managed),Excellent (managed),Excellent (global),Good (horizontal scaling),Good (hardware)
+Performance,Excellent (optimized),Excellent (optimized),Excellent (global),Good (proxy),Good (hardware)
+Security Rules,Advanced (managed),Advanced (managed),Advanced (managed),Advanced (custom),Basic (firewall)
+Compliance,SOC, PCI, HIPAA, FedRAMP,SOC, PCI, HIPAA, FedRAMP,SOC, PCI, HIPAA, FedRAMP,Basic compliance,Basic compliance
+Learning Curve,Moderate (AWS),Moderate (Azure),Moderate (Cloudflare),Steep (WAF rules),Steep (firewall)
+Documentation,Excellent (AWS),Excellent (Azure),Good (Cloudflare),Good (comprehensive),Good (comprehensive)
+Community Support,Good (AWS community),Good (Azure community),Good (Cloudflare),Good (open source),Good (open source)
+Strengths,AWS integration managed service,Azure integration managed service,Global CDN security,Open source WAF,Open source firewall
+Weaknesses,AWS lock-in,Azure lock-in,Cloudflare lock-in,Complex setup,Complex setup
+Best For,AWS shops managed security,Azure shops managed security,Global CDN security,Open source WAF,Open source firewall

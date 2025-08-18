@@ -1,0 +1,25 @@
+Feature,Apache Flink,Apache Kafka,Apache Pulsar,Apache Samza
+Platform Type,Stream processing engine,Distributed streaming platform,Unified messaging platform,Stream processing framework
+Deployment Model,On-premise + cloud,On-premise + cloud,On-premise + cloud,On-premise + cloud
+License,Apache 2.0 (free),Apache 2.0 (free),Apache 2.0 (free),Apache 2.0 (free)
+Cost Model,Free + infrastructure,Free + infrastructure,Free + infrastructure,Free + infrastructure
+Stream Processing,Advanced (real-time),Basic (messaging),Advanced (streaming),Advanced (real-time)
+Event Time Processing,Advanced (event time),Basic (processing time),Advanced (event time),Advanced (event time)
+State Management,Advanced (distributed state),Basic (no state),Advanced (distributed state),Advanced (distributed state)
+Fault Tolerance,Advanced (checkpointing),Advanced (replication),Advanced (replication),Advanced (checkpointing)
+Scalability,Very high (horizontal scaling),Very high (horizontal scaling),Very high (horizontal scaling),Very high (horizontal scaling)
+Performance,Excellent (streaming),Excellent (messaging),Excellent (streaming),Excellent (streaming)
+API Access,Comprehensive APIs,Comprehensive APIs,Comprehensive APIs,Comprehensive APIs
+Integration,Multiple platforms,Multiple platforms,Multiple platforms,Hadoop ecosystem
+Programming Languages,Java, Scala, Python,Java, Scala, Python,Java, Scala, Python,Java, Scala
+Window Functions,Advanced (time windows),Basic (manual),Advanced (time windows),Advanced (time windows)
+CEP (Complex Event Processing),Advanced (CEP),Basic (manual),Advanced (CEP),Advanced (CEP)
+Security,Basic (authentication),Basic (authentication),Basic (authentication),Basic (authentication)
+Compliance,Basic compliance,Basic compliance,Basic compliance,Basic compliance
+Learning Curve,Steep (stream processing),Steep (distributed systems),Steep (distributed systems),Steep (Hadoop)
+Documentation,Good (comprehensive),Excellent (comprehensive),Good (comprehensive),Good (comprehensive)
+Community Support,Good (open source),Excellent (large community),Good (growing),Good (open source)
+Monitoring,Basic monitoring,Basic monitoring,Basic monitoring,Basic monitoring
+Strengths,Real-time stream processing,Industry standard messaging,Unified messaging stream processing,Hadoop ecosystem stream processing
+Weaknesses,Complex setup,Basic stream processing,Complex setup,Hadoop ecosystem dependency
+Best For,Real-time stream processing,Industry standard messaging,Unified messaging stream processing,Hadoop ecosystem stream processing

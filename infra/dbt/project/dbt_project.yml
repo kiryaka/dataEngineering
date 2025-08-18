@@ -3,7 +3,7 @@ version: '1.0.0'
 config-version: 2
 
 # This setting configures which "profile" dbt uses for this project.
-profile: 'default'
+profile: 'vibe_lab'
 
 # These configurations specify where dbt should look for different types of files.
 model-paths: ["models"]
@@ -26,3 +26,16 @@ models:
       +materialized: view
     marts:
       +materialized: table
+
+# Configuring seeds
+seeds:
+  vibe_lab_data_pipeline:
+    raw_tools:
+      +column_types:
+        pros: text
+        cons: text
+        tool_string_key: text
+        started_year: integer
+        peak_year: integer
+        created_at: timestamp
+        updated_at: timestamp

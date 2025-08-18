@@ -1,0 +1,23 @@
+Feature,Apache ECharts,Chart.js,D3.js,Highcharts,Plotly.js
+Library Type,JavaScript visualization,JavaScript charting,JavaScript visualization,JavaScript charting,JavaScript visualization
+License,Apache 2.0 (free),MIT (free),BSD (free),Commercial + free,MIT (free)
+Chart Types,100+ chart types,8 core chart types,Unlimited custom charts,80+ chart types,40+ chart types
+Customization,High (configuration-based),Moderate (options-based),Unlimited (programmatic),High (options-based),High (configuration-based)
+Learning Curve,Moderate (configuration),Easy (simple API),Steep (programming),Moderate (options),Moderate (configuration)
+Performance,Excellent (canvas-based),Good (canvas-based),Good (SVG-based),Excellent (optimized),Good (SVG-based)
+Mobile Support,Excellent (responsive),Good (responsive),Good (responsive),Excellent (responsive),Good (responsive)
+Browser Support,Modern browsers,Modern browsers,Modern browsers,Modern browsers,Modern browsers
+Data Sources,JSON, CSV, API,JSON, CSV, API,JSON, CSV, API,JSON, CSV, API,JSON, CSV, API
+Real-time Updates,Yes (data binding),Yes (data binding),Yes (data binding),Yes (data binding),Yes (data binding)
+Animation,Excellent (smooth animations),Good (basic animations),Custom animations,Excellent (smooth animations),Good (animations)
+Interactivity,Excellent (zoom, pan, drill-down),Good (hover, click),Unlimited (custom),Excellent (zoom, pan, drill-down),Good (interactive)
+Export Options,PNG, JPG, PDF,PNG, JPG,PNG, JPG,PNG, JPG, PDF, SVG,PNG, JPG, SVG
+Documentation,Good (Chinese + English),Excellent (comprehensive),Good (examples),Excellent (comprehensive),Good (comprehensive)
+Community Support,Good (Apache community),Excellent (large community),Excellent (large community),Good (commercial),Good (community)
+Bundle Size,Medium (500KB+),Small (200KB+),Large (1MB+),Medium (400KB+),Large (800KB+)
+Accessibility,Good (ARIA support),Basic (limited),Custom implementation,Excellent (WCAG compliant),Good (basic support)
+Theming,Excellent (theme system),Basic (color options),Unlimited (custom CSS),Excellent (theme system),Good (theme support)
+Data Binding,Excellent (reactive),Good (update methods),Manual (data joins),Excellent (reactive),Good (reactive)
+Strengths,Comprehensive chart types excellent performance,Simple easy to use lightweight,Unlimited customization flexibility,Professional quality excellent documentation,Scientific visualization capabilities
+Weaknesses,Complex configuration steep learning curve,Limited chart types,Limited chart types,Expensive commercial licensing,Complex scientific focus
+Best For,Complex data visualization enterprise applications,Simple charts web applications,Custom visualization data science,Professional applications enterprise,Scientific visualization data science

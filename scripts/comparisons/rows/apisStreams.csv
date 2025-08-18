@@ -1,0 +1,25 @@
+Feature,Apache Kafka,Apache Pulsar,REST APIs,gRPC
+Protocol Type,Distributed streaming platform (TCP),Distributed pub-sub messaging (TCP),HTTP-based (RESTful),RPC Framework (HTTP/2)
+Message Delivery,At-least-once delivery with acknowledgments,At-least-once delivery with acknowledgments,Request-response (stateless),Request-response streaming (stateful)
+Real-time Processing,Excellent (event streaming),Excellent (event streaming),Limited (polling required),Good (streaming support)
+Throughput,Very High (millions msgs/sec per partition),Very High (millions msgs/sec per partition),Moderate (HTTP overhead),High (HTTP/2 multiplexing)
+Latency,Low (sub-millisecond for local),Low (sub-millisecond for local),Moderate (network round-trip),Very Low (HTTP/2 optimization)
+Scalability,Horizontal scaling (partition-based),Horizontal scaling (partition-based),Load balancing (stateless),Horizontal scaling (connection-based)
+Persistence,Disk-based storage (replicated),BookKeeper storage (distributed),Stateless (no persistence),Stateless (no persistence)
+Message Ordering,Per-partition ordering (guaranteed),Per-partition ordering (guaranteed),Not applicable (stateless),Per-stream ordering (bidirectional)
+Schema Evolution,Schema Registry (backward compatibility),Schema Registry (backward compatibility),Manual versioning (URL/payload),Protocol Buffers (backward compatibility)
+Consumer Groups,Yes (automatic rebalancing),Yes (automatic rebalancing),Not applicable (stateless),Not applicable (connection-based)
+Partitioning,Yes (hash-based partitioning),Yes (hash-based partitioning),Not applicable (stateless),Not applicable (connection-based)
+Replication,Yes (configurable replication factor),Yes (configurable replication factor),Not applicable (stateless),Not applicable (connection-based)
+Fault Tolerance,High (leader election, replication),High (leader election, replication),Basic (load balancer failover),Basic (connection failover)
+Monitoring,Kafka Manager (JMX metrics),Prometheus metrics (built-in),Application-level (custom metrics),Application-level (custom metrics)
+Learning Curve,Steep (distributed systems concepts),Steep (distributed systems concepts),Moderate (HTTP concepts),Steep (RPC concepts)
+Language Support,Multiple (Java, Python, Go, etc.),Multiple (Java, Python, Go, etc.),Universal (any HTTP client),Multiple (Go, Java, Python, C++)
+Use Cases,Event streaming data pipelines,Event streaming unified messaging,CRUD operations public APIs,Microservices internal APIs
+Cloud Integration,Managed services (Confluent, AWS MSK),Managed services (StreamNative, AWS MSK),Universal (any cloud),Cloud-native (gRPC-Web)
+Message Retention,Configurable (time/size-based),Configurable (time/size-based),Not applicable (stateless),Not applicable (stateless)
+Compression,Yes (Snappy, GZIP, LZ4),Yes (Snappy, GZIP, LZ4),Application-level (gzip),Protocol Buffers (efficient)
+Security,SSL/TLS, SASL authentication,SSL/TLS, SASL authentication,HTTPS, OAuth, JWT,Transport security (TLS, mTLS)
+Strengths,High throughput low latency mature ecosystem,High throughput low latency unified messaging,Simple universal well-documented,High performance type-safe microservices
+Weaknesses,Complex setup steep learning curve,Complex setup newer ecosystem,Over-fetching under-fetching,Complex setup limited browser support
+Best For,Event streaming data pipelines,Event streaming unified messaging,Simple CRUD operations public APIs,High-performance microservices internal APIs

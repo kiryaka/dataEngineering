@@ -1,0 +1,24 @@
+Feature,Apache Kafka,Apache Pulsar,EventStoreDB,NATS
+Platform Type,Distributed streaming platform,Unified messaging platform,Event sourcing database,Lightweight messaging
+Deployment Model,On-premise + cloud,On-premise + cloud,On-premise + cloud,On-premise + cloud
+License,Apache 2.0 (free),Apache 2.0 (free),Proprietary (enterprise),Apache 2.0 (free)
+Cost Model,Free + infrastructure,Free + infrastructure,Expensive (enterprise),Free + infrastructure
+Event Storage,Distributed log,Distributed log,Event sourcing,Lightweight storage
+Performance,Excellent (high throughput),Excellent (high throughput),Excellent (event optimized),Excellent (lightweight)
+Scalability,Very high (horizontal scaling),Very high (horizontal scaling),High (horizontal scaling),High (horizontal scaling)
+Message Ordering,Yes (partition-based),Yes (partition-based),Yes (event sourcing),Yes (streaming)
+Persistence,Yes (distributed log),Yes (distributed log),Yes (event store),Yes (file-based)
+Real-time Processing,Yes (streaming),Yes (streaming),Yes (event sourcing),Yes (streaming)
+Batch Processing,Yes (batch),Yes (batch),Yes (batch),Limited (streaming)
+Data Retention,Configurable (TTL),Configurable (TTL),Configurable (event history),Configurable (TTL)
+Replication,Yes (distributed),Yes (distributed),Yes (distributed),Yes (clustering)
+Security,Basic (authentication),Basic (authentication),Enterprise security,Basic (authentication)
+API Access,Comprehensive APIs,Comprehensive APIs,Comprehensive APIs,Basic APIs
+Integration,Multiple platforms,Multiple platforms,Event sourcing,Multiple platforms
+Learning Curve,Steep (distributed systems),Steep (distributed systems),Moderate (event sourcing),Moderate (messaging)
+Documentation,Excellent (comprehensive),Good (comprehensive),Good (enterprise),Good (comprehensive)
+Community Support,Excellent (large community),Good (growing community),Limited (enterprise),Good (community)
+Monitoring,Basic monitoring,Basic monitoring,Advanced monitoring,Basic monitoring
+Strengths,Industry standard high performance,Unified messaging high performance,Event sourcing optimized,Lightweight high performance
+Weaknesses,Complex setup,Complex setup,Expensive vendor lock-in,Limited features
+Best For,Industry standard event streaming,Unified messaging event streaming,Event sourcing,Lightweight event streaming

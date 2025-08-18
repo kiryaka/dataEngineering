@@ -1,0 +1,24 @@
+Feature,Bokeh,Matplotlib,Plotly (Python/R),R (ggplot2)
+Platform Type,Interactive visualization library,Comprehensive plotting library,Interactive visualization library,Statistical visualization
+Deployment Model,Python environment,Python environment,Python environment,R environment
+License,Open source (BSD),Open source (PSF),Open source (Apache 2.0),Open source (GPL)
+Programming Language,Python,Python,Python, R,R
+Cost Model,Free (open source),Free (open source),Free (open source),Free (open source)
+Chart Types,Advanced (interactive),Advanced (comprehensive),Advanced (interactive),Advanced (statistical)
+Interactivity,Advanced (web-based),Basic (static),Advanced (web-based),Basic (static)
+Web Integration,Advanced (web apps),Basic (static images),Advanced (web apps),Basic (static images)
+Statistical Plots,Advanced (statistical),Advanced (statistical),Advanced (statistical),Advanced (statistical)
+3D Visualization,Advanced (3D plots),Advanced (3D plots),Advanced (3D plots),Basic (2D only)
+Animation Support,Advanced (animations),Basic (static),Advanced (animations),Basic (static)
+Export Formats,HTML, PNG, SVG,PNG, PDF, SVG,HTML, PNG, PDF,PNG, PDF, SVG
+Performance,Good (web-based),Excellent (optimized),Good (web-based),Good (R-based)
+Scalability,Good (web-based),Good (single machine),Good (web-based),Good (single machine)
+API Access,Python API,Python API,Python API, R API,R API
+Integration,Python ecosystem,Python ecosystem,Python ecosystem, R ecosystem,R ecosystem
+Learning Curve,Moderate (interactive),Moderate (comprehensive),Moderate (interactive),Moderate (statistical)
+Documentation,Good (comprehensive),Excellent (comprehensive),Good (comprehensive),Good (comprehensive)
+Community Support,Good (Python community),Excellent (Python community),Good (Python community),Excellent (R community)
+Mobile Support,Good (responsive),Poor (static),Good (responsive),Poor (static)
+Strengths,Interactive web-based visualization,Comprehensive plotting library,Interactive visualization,Statistical visualization
+Weaknesses,Complex setup,Basic interactivity,Complex setup,R dependency
+Best For,Interactive web-based visualization,Comprehensive plotting,Interactive visualization,Statistical visualization
