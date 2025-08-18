@@ -1,0 +1,21 @@
+Feature,Looker,MicroStrategy,Power BI,QlikView/Qlik Sense,Tableau
+Platform Type,+4 Modern BI platform,+4 Enterprise BI platform,+4 Microsoft BI platform,+4 Self-service BI platform,+4 Visualization-focused BI
+Deployment Model,+4 Cloud SaaS + on-premise,+3 On-premise + cloud,+4 Cloud SaaS + on-premise,+3 On-premise + cloud,+4 Cloud SaaS + on-premise
+License,-2 Subscription-based,-3 Enterprise licensing,-2 Microsoft 365 + standalone,-3 Enterprise licensing,-2 Subscription-based
+Data Modeling,+4 LookML semantic layer,+4 Metadata-driven,+3 Power Query + DAX,+4 Qlik associative model,+3 Tableau data model
+Visualization Capabilities,+3 Good (web-based),+5 Excellent (enterprise),+3 Good (Microsoft ecosystem),+5 Excellent (associative),+5 Excellent (visualization)
+Real-time Processing,+4 Yes (live connections),+4 Yes (real-time dashboards),+4 Yes (DirectQuery),+4 Yes (in-memory),+4 Yes (live connections)
+Data Sources,+4 200+ connectors,+4 Enterprise connectors,+3 Microsoft + third-party,+4 200+ connectors,+4 200+ connectors
+Scalability,+4 Cloud-native scaling,+5 Enterprise scaling,+4 Microsoft cloud scaling,+5 Enterprise scaling,+4 Cloud-native scaling
+Performance,+3 Good (cloud-optimized),+5 Excellent (enterprise),+3 Good (Microsoft optimized),+5 Excellent (in-memory),+3 Good (cloud-optimized)
+Mobile Support,+5 Excellent (responsive),+3 Good (mobile apps),+3 Good (Power BI mobile),+3 Good (mobile apps),+3 Good (mobile apps)
+Collaboration,+5 Excellent (cloud-based),+3 Good (enterprise),+5 Excellent (Microsoft 365),+3 Good (enterprise),+3 Good (cloud-based)
+Security,+4 Enterprise-grade,+5 Enterprise-grade,+4 Microsoft security,+5 Enterprise-grade,+4 Enterprise-grade
+Cost,-2 Moderate (subscription),-4 Expensive (enterprise),-2 Moderate (Microsoft 365),-4 Expensive (enterprise),-2 Moderate (subscription)
+Learning Curve,+2 Moderate (LookML),-3 Steep (enterprise),+2 Moderate (DAX),+2 Moderate (associative),+2 Moderate (visualization)
+Customization,+3 Good (LookML),+5 Excellent (enterprise),+3 Good (DAX),+5 Excellent (scripting),+3 Good (calculated fields)
+Embedding,+5 Excellent (embedded analytics),+3 Good (enterprise),+3 Good (Power BI embedded),+3 Good (enterprise),+3 Good (embedded)
+API Access,+5 Excellent (REST APIs),+3 Good (enterprise APIs),+3 Good (Power BI APIs),+3 Good (enterprise APIs),+3 Good (REST APIs)
+Strengths,+4 Modern cloud-native LookML semantic layer,+5 Enterprise-grade comprehensive platform,+4 Microsoft ecosystem integration,+5 Associative data model powerful analytics,+5 Excellent visualization capabilities
+Weaknesses,-3 Vendor lock-in limited customization,-3 Expensive complex enterprise setup,-3 Microsoft ecosystem dependency,-3 Expensive complex setup,-3 Expensive limited data modeling
+Best For,+4 Modern cloud-first organizations,+4 Enterprise organizations comprehensive BI,+4 Microsoft ecosystem organizations,+4 Self-service analytics enterprises,+4 Visualization-focused organizations

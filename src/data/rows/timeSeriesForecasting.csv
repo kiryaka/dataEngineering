@@ -1,0 +1,26 @@
+Feature,ARIMA (statsmodels),Amazon Forecast,LSTM (Keras/TensorFlow),Prophet,R (forecast package)
+Platform Type,+3 Statistical library,+4 Cloud ML service,+4 Deep learning framework,+3 Statistical library,+3 Statistical library
+Deployment Model,+3 Open source,+4 Managed cloud,+3 Open source,+3 Open source,+3 Open source
+License,+5 BSD,-2 Proprietary (AWS),+5 Apache 2.0,+5 BSD,+5 GPL
+Programming Language,+3 Python,+4 Managed service,+3 Python,+3 Python,+3 R
+Cost Model,+5 Free,-2 Pay-per-use + training,+5 Free,+5 Free,+5 Free
+Forecasting Methods,+4 ARIMA, SARIMA, AutoARIMA,+4 DeepAR, CNN-QR, Prophet,+4 RNN, LSTM, GRU,+4 Prophet, SARIMA,+4 Neural networks, ARIMA, ETS
+Seasonality Handling,+4 Yes (seasonal decomposition),+4 Automatic detection,+2 Manual configuration,+4 Yes (Fourier series),+4 Yes (seasonal decomposition)
+Trend Detection,+3 Linear/non-linear trends,+4 Automatic detection,+4 Neural network learning,+4 Automatic detection,+3 Linear/non-linear trends
+Outlier Detection,+2 Basic statistical tests,+4 Automatic detection,+2 Manual configuration,+4 Automatic detection,+2 Basic statistical tests
+Missing Data Handling,+2 Interpolation,+4 Automatic imputation,+2 Manual preprocessing,+4 Automatic imputation,+2 Interpolation
+Forecast Horizon,+3 Configurable,+4 Up to 500 time steps,+3 Configurable,+3 Configurable,+3 Configurable
+Confidence Intervals,+4 Yes (statistical),+4 Yes (probabilistic),+2 Manual implementation,+4 Yes (statistical),+4 Yes (statistical)
+Model Selection,+2 Manual/AIC,+4 Automatic (AutoML),+2 Manual architecture,+2 Manual configuration,+2 Manual/AIC
+Feature Engineering,+2 Manual,+4 Automatic,+2 Manual,+4 Automatic,+2 Manual
+Hyperparameter Tuning,+2 Manual,+4 Automatic,+2 Manual/Grid search,+2 Manual,+2 Manual
+Scalability,+2 Local processing,+4 Cloud distributed,+3 Local/GPU,+2 Local processing,+2 Local processing
+Data Requirements,+3 Minimum 2 seasons,+3 Minimum 50 data points,+2 Large datasets preferred,+3 Minimum 2 seasons,+3 Minimum 2 seasons
+Real-time Updates,+2 Manual retraining,+4 Automatic retraining,+2 Manual retraining,+2 Manual retraining,+2 Manual retraining
+Integration,+3 Python ecosystem,+3 AWS ecosystem,+3 TensorFlow ecosystem,+3 Python ecosystem,+3 R ecosystem
+Visualization,+2 Basic plots,+4 Cloud dashboard,+2 Manual plotting,+3 Interactive plots,+3 Comprehensive plots
+Model Interpretability,+4 High (statistical),+2 Medium (black box),+1 Low (neural),+4 High (statistical),+4 High (statistical)
+Performance Metrics,+3 MAPE, RMSE, MAE,+3 MAPE, RMSE, MAE,+3 MAPE, RMSE, MAE,+3 MAPE, RMSE, MAE,+3 MAPE, RMSE, MAE
+Strengths,+4 Traditional time series forecasting,+4 AWS integration managed service,+4 Deep learning time series forecasting,+4 Facebook time series forecasting,+4 R ecosystem time series forecasting
+Weaknesses,-2 Basic forecasting,-3 Expensive AWS lock-in,-3 Complex setup,-2 Basic forecasting,-2 R dependency
+Best For,+4 Traditional time series forecasting,+4 AWS shops managed forecasting,+4 Deep learning time series forecasting,+4 Facebook time series forecasting,+4 R time series forecasting

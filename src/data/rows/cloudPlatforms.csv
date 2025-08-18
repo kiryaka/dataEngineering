@@ -1,0 +1,17 @@
+Feature,AWS,Google Cloud Platform,IBM Cloud,Microsoft Azure,Oracle Cloud
+Platform Type,+5 Comprehensive cloud platform,+5 Comprehensive cloud platform,+4 Enterprise cloud platform,+5 Microsoft cloud platform,+4 Enterprise cloud platform
+Global Regions,+4 25+ regions,+4 35+ regions,+3 20+ regions,+5 60+ regions,+3 30+ regions
+Compute Services,+5 EC2, Lambda, ECS,+5 Compute Engine, Cloud Functions,+3 Cloud Functions, Virtual Servers,+5 VM, Functions, App Service,+3 Compute instances, Functions
+Storage Services,+5 S3, EBS, Glacier,+5 Cloud Storage, Cloud SQL,+3 Cloud Object Storage, Cloud Databases,+5 Blob Storage, SQL Database,+3 Object Storage, Database
+Database Services,+5 RDS, DynamoDB, Redshift,+5 Cloud SQL, BigQuery, Cloud Spanner,+3 Cloud Databases, Cloudant,+5 SQL Database, Cosmos DB,+3 Autonomous Database
+AI/ML Services,+5 SageMaker, Rekognition, Comprehend,+5 Vertex AI, AutoML, Vision AI,+4 Watson AI, Watson Studio,+5 Azure ML, Cognitive Services,+3 Oracle AI, Oracle ML
+Security Features,+5 IAM, KMS, WAF,+5 Cloud IAM, Cloud KMS, Cloud Armor,+4 Cloud IAM, Cloud Security,+5 Azure AD, Key Vault, Security Center,+4 Cloud Guard, Vault
+Cost Model,-2 Pay-per-use + reserved instances,-2 Pay-per-use + sustained use,-3 Pay-per-use + enterprise,-2 Pay-per-use + enterprise,-3 Pay-per-use + enterprise
+Learning Curve,+2 Moderate (comprehensive),+2 Moderate (Google ecosystem),+2 Moderate (enterprise),+2 Moderate (Microsoft ecosystem),+2 Moderate (enterprise)
+Integration,+5 Extensive ecosystem,+4 Google ecosystem,+3 Enterprise ecosystem,+4 Microsoft ecosystem,+3 Oracle ecosystem
+Networking,+5 VPC, CloudFront, Route 53,+5 Cloud VPC, Cloud CDN, Cloud DNS,+3 Cloud VPC, Cloud Load Balancer,+5 Azure VNet, Azure CDN, Azure DNS,+3 Cloud VCN, Cloud Load Balancer
+Monitoring,+5 CloudWatch, CloudTrail,+5 Cloud Monitoring, Cloud Logging,+3 Cloud Monitoring, Cloud Logging,+5 Azure Monitor, Application Insights,+3 Cloud Monitoring, Cloud Logging
+Compliance,+5 SOC, PCI, HIPAA, FedRAMP,+5 SOC, PCI, HIPAA, FedRAMP,+4 SOC, PCI, HIPAA, FedRAMP,+5 SOC, PCI, HIPAA, FedRAMP,+4 SOC, PCI, HIPAA, FedRAMP
+Strengths,+5 Market leader comprehensive services,+5 Excellent AI/ML Google ecosystem,+4 Enterprise focus hybrid cloud,+5 Microsoft ecosystem integration,+3 Enterprise Oracle integration
+Weaknesses,-3 Complex pricing vendor lock-in,-3 Google ecosystem dependency,-2 Smaller market share,-3 Microsoft ecosystem dependency,-2 Smaller market share
+Best For,+5 Comprehensive cloud services,+5 AI/ML Google ecosystem,+4 Enterprise hybrid cloud,+5 Microsoft ecosystem,+3 Oracle enterprise customers

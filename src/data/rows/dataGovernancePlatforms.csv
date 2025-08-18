@@ -1,0 +1,23 @@
+Feature,Alation,Apache Atlas,Collibra,DataHub,IBM InfoSphere Information Governance Catalog
+Platform Type,+4 Enterprise data governance,+4 Open source data governance,+4 Enterprise data governance,+4 Open source data governance,+4 Enterprise data governance
+Deployment Model,+4 Cloud + on-premise,+3 On-premise + cloud,+4 Cloud + on-premise,+3 On-premise + cloud,+4 On-premise + cloud
+License,-2 Proprietary (enterprise),+5 Apache 2.0 (free),-2 Proprietary (enterprise),+5 Apache 2.0 (free),-2 Proprietary (enterprise)
+Data Discovery,+4 Advanced (automated scanning),+2 Basic (manual configuration),+4 Advanced (automated scanning),+4 Advanced (automated scanning),+4 Advanced (automated scanning)
+Data Lineage,+4 Advanced (end-to-end),+2 Basic (Hadoop ecosystem),+4 Advanced (end-to-end),+4 Advanced (end-to-end),+4 Advanced (end-to-end)
+Data Governance,+4 Advanced (comprehensive),+2 Basic (access control),+4 Advanced (comprehensive),+4 Advanced (comprehensive),+4 Advanced (comprehensive)
+Cost Model,-3 Expensive (enterprise licensing),+5 Free + infrastructure,-4 Very expensive (enterprise),+5 Free + infrastructure,-4 Very expensive (enterprise)
+Data Sources,+4 Enterprise databases, Hadoop,+3 Hadoop ecosystem,+4 Enterprise databases,+3 IBM databases
+Metadata Management,+4 Advanced (comprehensive),+2 Basic (Hadoop metadata),+4 Advanced (comprehensive),+4 Advanced (comprehensive),+4 Advanced (comprehensive)
+Search Capabilities,+4 Advanced (semantic search),+2 Basic (text search),+4 Advanced (semantic search),+4 Advanced (semantic search),+4 Advanced (semantic search)
+Collaboration,+4 Advanced (team features),+2 Basic (user management),+4 Advanced (team features),+4 Advanced (team features),+4 Advanced (team features)
+API Access,+4 Comprehensive APIs,+2 Basic REST APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs
+Integration,+4 Enterprise systems,+3 Hadoop ecosystem,+4 Enterprise systems,+4 Enterprise systems,+3 IBM ecosystem
+Security,+4 Enterprise security,+2 Basic security,+4 Enterprise security,+2 Basic security,+4 Enterprise security
+Compliance,+4 Enterprise compliance,+2 Basic compliance,+4 Enterprise compliance,+2 Basic compliance,+4 Enterprise compliance
+Scalability,+4 Excellent (enterprise),+3 Good (Hadoop scaling),+4 Excellent (enterprise),+3 Good (horizontal scaling),+4 Excellent (enterprise)
+Performance,+4 Excellent (optimized),+3 Good (Hadoop-based),+4 Excellent (optimized),+3 Good (distributed),+4 Excellent (optimized)
+Learning Curve,+2 Moderate (enterprise),-2 Steep (Hadoop),+2 Moderate (enterprise),-2 Steep (distributed systems),-3 Steep (IBM)
+Monitoring,+4 Advanced monitoring,+2 Basic monitoring,+4 Advanced monitoring,+2 Basic monitoring,+4 Advanced monitoring
+Strengths,+4 Advanced features enterprise,+4 Open source,+4 Comprehensive governance,+4 Open source advanced features,+3 IBM integration
+Weaknesses,-3 Expensive vendor lock-in,-2 Basic features,-4 Very expensive,-2 Complex setup,-4 Very expensive IBM lock-in
+Best For,+4 Enterprise governance,+4 Open source governance,+4 Comprehensive governance,+4 Open source advanced features,+3 IBM shops governance

@@ -1,0 +1,26 @@
+Feature,Apache Spark,Pandas,dbt (data build tool)
+Platform Type,+4 Distributed computing framework,+3 Python data library,+4 SQL transformation tool
+Deployment Model,+3 On-premise + cloud,+4 Python environment,+3 On-premise + cloud
+License,+5 Apache 2.0 (free),+5 BSD (free),+5 Apache 2.0 (free)
+Programming Language,+4 Java, Scala, Python, R,+4 Python,+3 SQL
+Cost Model,+5 Free + infrastructure,+5 Free (open source),+5 Free + infrastructure
+Data Sources,+4 Multiple databases, APIs,+3 CSV, Excel, databases,+3 Multiple databases
+Data Processing,+4 Distributed computing,+3 In-memory processing,+3 SQL processing
+Performance,+4 Excellent (distributed),+3 Good (single machine),+3 Good (SQL optimized)
+Scalability,+4 Very high (horizontal scaling),+2 Limited (memory-based),+3 Good (database scaling)
+Real-time Processing,+4 Yes (streaming),-2 No (batch),-2 No (batch)
+Batch Processing,+4 Yes (batch),+4 Yes (batch),+4 Yes (batch)
+Data Types,+4 Structured, unstructured,+4 Structured, unstructured,+2 Structured
+Machine Learning,+4 Advanced (MLlib),+3 Good (scikit-learn),-2 No (transformation only)
+Data Visualization,+2 Basic (Spark SQL),+3 Good (matplotlib),-2 No (transformation only)
+API Access,+4 Comprehensive APIs,+4 Python API,+3 CLI + APIs
+Integration,+4 Multiple platforms,+4 Python ecosystem,+3 Data warehouse ecosystem
+Security,+2 Basic (authentication),+2 Basic (Python),+2 Basic (database)
+Compliance,+2 Basic compliance,+2 Basic compliance,+2 Basic compliance
+Learning Curve,-2 Steep (distributed systems),+4 Easy (Python),+2 Moderate (SQL)
+Documentation,+4 Excellent (comprehensive),+4 Excellent (comprehensive),+3 Good (comprehensive)
+Community Support,+4 Excellent (large community),+4 Excellent (Python community),+3 Good (community)
+Monitoring,+3 Spark UI + monitoring,+2 Basic (Python),+2 Basic (logging)
+Strengths,+4 High performance distributed computing,+4 Python integration easy to use,+4 SQL-based data transformation
+Weaknesses,-2 Complex setup,-2 Limited scalability,-2 SQL-only
+Best For,+4 Big data distributed transformation,+4 Python data transformation,+4 SQL-based data transformation

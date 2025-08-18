@@ -1,0 +1,22 @@
+Feature,EfficientNet,ResNet,Vision Transformer (ViT),YOLO
+Model Type,+4 Convolutional Neural Network,+4 Convolutional Neural Network,+4 Transformer architecture,+4 Object Detection CNN
+Primary Use Case,+4 Image classification,+4 Image classification,+4 Image classification,+5 Real-time object detection
+Architecture,+4 CNN with compound scaling,+4 Residual connections,+4 Self-attention mechanism,+4 CNN with anchor boxes
+Performance,+5 Excellent (state-of-the-art),+5 Excellent (proven),+5 Excellent (state-of-the-art),+5 Excellent (real-time)
+Computational Efficiency,+4 High (optimized scaling),+2 Moderate (deep network),+2 Moderate (attention mechanism),+4 High (optimized detection)
+Training Data Requirements,-2 Large (ImageNet scale),-2 Large (ImageNet scale),-2 Large (ImageNet scale),-2 Large (COCO scale)
+Transfer Learning,+5 Yes (pre-trained models),+5 Yes (pre-trained models),+5 Yes (pre-trained models),+5 Yes (pre-trained models)
+Real-time Inference,+4 Yes (optimized),+4 Yes (GPU optimized),+2 Moderate (attention overhead),+5 Yes (real-time optimized)
+Model Size,+3 Medium (efficient scaling),-2 Large (deep network),-2 Large (transformer),+3 Medium (detection focused)
+Memory Usage,+2 Moderate (efficient),-2 High (deep),-2 High (attention),+2 Moderate (detection)
+Training Time,+2 Moderate (efficient),-3 Long (deep),-3 Long (transformer),+2 Moderate (detection)
+Inference Speed,+4 Fast (optimized),+4 Fast (GPU),+2 Moderate (attention),+5 Very fast (real-time)
+Accuracy,+5 Excellent (state-of-the-art),+5 Excellent (proven),+5 Excellent (state-of-the-art),+5 Excellent (detection)
+Robustness,+3 Good (generalization),+5 Excellent (proven),+3 Good (attention),+3 Good (detection)
+Interpretability,+2 Moderate (CNN),+2 Moderate (CNN),+4 Good (attention),+2 Moderate (detection)
+Deployment,+4 Cloud + edge,+4 Cloud + edge,+4 Cloud + edge,+5 Edge + real-time
+Framework Support,+5 TensorFlow, PyTorch,+5 TensorFlow, PyTorch,+5 TensorFlow, PyTorch,+5 TensorFlow, PyTorch
+Hardware Requirements,-2 GPU recommended,-2 GPU recommended,-2 GPU recommended,-2 GPU recommended
+Strengths,+5 Efficient architecture excellent performance,+5 Residual learning excellent performance,+5 Attention mechanism excellent performance,+5 Fast object detection
+Weaknesses,-2 Complex architecture,-2 Deep network,-3 Computational intensive,-2 Detection only
+Best For,+4 Efficient image classification,+4 Image classification,+4 Image classification,+5 Real-time object detection

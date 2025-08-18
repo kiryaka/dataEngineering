@@ -1,0 +1,29 @@
+Feature,Apache Airflow,Apache NiFi,Dagster,Luigi,Prefect
+Platform Type,+4 Workflow orchestration,+3 Data flow orchestration,+4 Workflow orchestration,+3 Workflow orchestration,+4 Workflow orchestration
+Deployment Model,+3 Open source,+3 Open source,+3 Open source,+3 Open source,+3 Open source
+License,+5 Apache 2.0,+5 Apache 2.0,+5 Apache 2.0,+5 Apache 2.0,+5 Apache 2.0
+Cost Model,+4 Free + infrastructure,+4 Free + infrastructure,+4 Free + infrastructure,+4 Free + infrastructure,+4 Free + infrastructure
+Programming Language,+3 Python,+2 Java,+3 Python,+3 Python,+3 Python
+DAG Definition,-2 Python code,+4 Visual interface,-2 Python code,-2 Python code,-2 Python code
+Scheduling,+3 Cron expressions,+4 Real-time triggers,+3 Cron expressions,+3 Cron expressions,+3 Cron expressions
+Task Dependencies,+3 Explicit dependencies,+3 Flow-based,+3 Explicit dependencies,+3 Explicit dependencies,+3 Explicit dependencies
+Parallel Execution,+4 Yes,+4 Yes,+4 Yes,+4 Yes,+4 Yes
+Error Handling,+4 Retry policies,+3 Error routing,+4 Retry policies,+4 Retry policies,+4 Retry policies
+Monitoring,+3 Web UI,+3 Web UI,+3 Web UI,+3 Web UI,+3 Web UI
+Alerting,+3 Email, Slack, Webhooks,+3 Email, Slack, Webhooks,+3 Email, Slack, Webhooks,+3 Email, Slack, Webhooks,+3 Email, Slack, Webhooks
+Logging,+3 Centralized logging,+3 Centralized logging,+3 Centralized logging,+3 Centralized logging,+3 Centralized logging
+Version Control,+4 Git integration,+4 Git integration,+4 Git integration,+4 Git integration,+4 Git integration
+Scalability,+4 Horizontal scaling,+4 Horizontal scaling,+4 Horizontal scaling,+4 Horizontal scaling,+4 Horizontal scaling
+High Availability,+3 Clustering,+3 Clustering,+3 Clustering,+3 Clustering,+3 Clustering
+Security,+3 Authentication, Authorization,+3 Authentication, Authorization,+3 Authentication, Authorization,+3 Authentication, Authorization,+3 Authentication, Authorization
+API Access,+3 REST API,+3 REST API,+3 REST API,+3 REST API,+3 REST API
+Integration,+4 Universal connectors,+4 Universal connectors,+4 Universal connectors,+4 Universal connectors,+4 Universal connectors
+Data Lineage,+2 Basic tracking,+4 Comprehensive tracking,+4 Comprehensive tracking,+2 Basic tracking,+4 Comprehensive tracking
+Backfilling,+4 Yes,-2 No,+4 Yes,+4 Yes,+4 Yes
+Dynamic DAGs,+4 Yes,-2 No,+4 Yes,+4 Yes,+4 Yes
+Testing,+3 Unit testing,+3 Integration testing,+3 Unit testing,+3 Unit testing,+3 Unit testing
+Documentation,+2 Code comments,+4 Visual documentation,+2 Code comments,+2 Code comments,+2 Code comments
+Learning Curve,-3 Steep (Python),+2 Moderate (GUI),-3 Steep (Python),-3 Steep (Python),-3 Steep (Python)
+Strengths,+4 Industry standard workflow orchestration,+4 Real-time data flow visual interface,+4 Modern Python workflow orchestration,+3 Simple workflow orchestration,+4 Modern Python workflow orchestration
+Weaknesses,-3 Complex setup steep learning curve,-2 Complex state management,-3 Complex setup,-2 Basic features,-3 Complex setup
+Best For,+4 Industry standard workflow orchestration,+4 Real-time data flow orchestration,+4 Modern Python workflow orchestration,+3 Simple workflow orchestration,+4 Modern Python workflow orchestration

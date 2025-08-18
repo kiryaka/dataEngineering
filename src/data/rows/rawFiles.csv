@@ -1,0 +1,23 @@
+Feature,CSV,Excel (.xlsx),JSON,XML
+File Format,+3 Text-based delimited,+3 Binary spreadsheet,+3 Text-based structured,+3 Text-based structured
+Human Readable,+4 Yes (simple),-2 No (binary),+4 Yes (structured),+4 Yes (structured)
+Size Efficiency,+4 High (minimal overhead),-2 Low (binary overhead),+2 Moderate (text overhead),-2 Low (verbose)
+Schema Support,-2 No (no schema),+3 Yes (Excel schema),+3 Yes (JSON Schema),+3 Yes (XML Schema)
+Data Types,+2 Text only,+3 Mixed (text, numbers, dates),+3 Mixed (text, numbers, booleans),+3 Mixed (text, numbers, dates)
+Validation,-2 No (no validation),+2 Basic (Excel validation),+3 Yes (JSON Schema),+3 Yes (XML Schema)
+Compression,+3 Good (gzip),-2 Poor (already compressed),+3 Good (gzip),+3 Good (gzip)
+Parsing Speed,+4 Fast (simple parsing),-2 Slow (binary parsing),+4 Fast (JSON parsing),-2 Slow (XML parsing)
+Cross-platform Support,+4 Excellent (universal),+2 Good (Excel required),+4 Excellent (universal),+4 Excellent (universal)
+Programming Support,+4 Universal (all languages),+2 Limited (Excel libraries),+4 Universal (all languages),+4 Universal (all languages)
+Web Compatibility,+4 Excellent (browser support),-2 Poor (no browser support),+4 Excellent (native support),+3 Good (browser support)
+Version Control,+4 Excellent (text-based),-2 Poor (binary),+4 Excellent (text-based),+4 Excellent (text-based)
+Data Integrity,+2 Basic (no validation),+3 Good (Excel validation),+3 Good (JSON Schema),+4 Excellent (XML Schema)
+Hierarchical Data,-2 No (flat structure),+2 Limited (sheets),+4 Yes (nested objects),+4 Yes (nested elements)
+Metadata Support,-2 No (no metadata),+3 Yes (Excel properties),+2 Limited (no metadata),+3 Yes (attributes)
+API Integration,+3 Good (simple parsing),-2 Poor (complex parsing),+4 Excellent (native),+3 Good (XML parsing)
+Learning Curve,+4 Very easy (simple),+3 Easy (familiar),+3 Easy (structured),+2 Moderate (complex)
+Documentation,+4 Excellent (well-established),+3 Good (Excel docs),+4 Excellent (well-established),+4 Excellent (well-established)
+Community Support,+4 Excellent (universal),+3 Good (Excel users),+4 Excellent (universal),+4 Excellent (universal)
+Strengths,+4 Simple universal compatible,+4 Rich formatting features,+4 Flexible structured data,+4 Structured data validation
+Weaknesses,-2 No formatting no schema,-2 Proprietary format,-2 No schema validation,-2 Verbose complex
+Best For,+4 Simple data exchange,+4 Rich formatted data,+4 Flexible structured data,+4 Structured data with validation

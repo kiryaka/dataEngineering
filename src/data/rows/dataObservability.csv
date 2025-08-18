@@ -1,0 +1,24 @@
+Feature,Amundsen,Anomalo,Data.world,Monte Carlo
+Platform Type,+4 Open source data discovery,+4 Data quality monitoring,+4 Data collaboration platform,+4 Data quality monitoring
+Deployment Model,+3 On-premise + cloud,+4 Cloud (SaaS),+4 Cloud (SaaS),+4 Cloud (SaaS)
+License,+5 Apache 2.0 (free),-2 Proprietary (enterprise),-2 Proprietary (enterprise),-2 Proprietary (enterprise)
+Cost Model,+5 Free + infrastructure,-3 Expensive (enterprise),-3 Expensive (enterprise),-3 Expensive (enterprise)
+Data Discovery,+4 Advanced (automated),+2 Basic (quality focus),+4 Advanced (collaboration),+2 Basic (quality focus)
+Data Quality Monitoring,+2 Basic (manual),+4 Advanced (automated),+2 Basic (collaboration),+4 Advanced (automated)
+Data Lineage,+2 Basic (metadata),+4 Advanced (quality lineage),+4 Advanced (collaboration),+4 Advanced (quality lineage)
+Real-time Monitoring,+2 Basic (batch),+4 Advanced (real-time),+2 Basic (collaboration),+4 Advanced (real-time)
+Anomaly Detection,+2 Basic (manual),+4 Advanced (ML-based),+2 Basic (collaboration),+4 Advanced (ML-based)
+Collaboration,+2 Basic (metadata),+2 Basic (quality focus),+4 Advanced (team features),+2 Basic (quality focus)
+API Access,+2 Basic REST APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs
+Integration,+4 Open source ecosystem,+4 Enterprise systems,+4 Enterprise systems,+4 Enterprise systems
+Security,+2 Basic (authentication),+4 Enterprise security,+4 Enterprise security,+4 Enterprise security
+Compliance,+2 Basic compliance,+4 Enterprise compliance,+4 Enterprise compliance,+4 Enterprise compliance
+Scalability,+3 Good (horizontal scaling),+4 Excellent (managed),+4 Excellent (managed),+4 Excellent (managed)
+Performance,+3 Good (distributed),+4 Excellent (optimized),+4 Excellent (optimized),+4 Excellent (optimized)
+Learning Curve,+2 Moderate (open source),+2 Moderate (enterprise),+2 Moderate (enterprise),+2 Moderate (enterprise)
+Documentation,+3 Good (comprehensive),+4 Excellent (enterprise),+4 Excellent (enterprise),+4 Excellent (enterprise)
+Community Support,+3 Good (open source),+2 Limited (enterprise),+2 Limited (enterprise),+2 Limited (enterprise)
+Monitoring,+2 Basic monitoring,+4 Advanced monitoring,+4 Advanced monitoring,+4 Advanced monitoring
+Strengths,+4 Open source data discovery,+4 Data quality monitoring,+4 Data collaboration,+4 Data quality monitoring
+Weaknesses,-2 Basic features,-3 Expensive vendor lock-in,-3 Expensive vendor lock-in,-3 Expensive vendor lock-in
+Best For,+4 Open source data discovery,+4 Data quality monitoring,+4 Data collaboration,+4 Data quality monitoring

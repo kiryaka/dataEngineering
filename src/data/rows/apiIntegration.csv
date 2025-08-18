@@ -1,0 +1,28 @@
+Feature,Apache Camel,Boomi,MuleSoft Anypoint,Zapier,n8n
+Deployment Model,+2 Open Source (self-hosted),+4 Cloud SaaS (multi-tenant),+3 Cloud SaaS + On-Premise hybrid,+4 Cloud SaaS (multi-tenant),+3 Self-hosted + Cloud options
+License,+5 Apache 2.0 (free),-2 Proprietary (subscription),-3 Proprietary (enterprise),-2 Proprietary (subscription),+5 MIT (free)
+Integration Pattern,+4 Enterprise Integration Patterns (EIP),+3 Visual workflow designer,+4 Anypoint Platform ecosystem,+2 Workflow automation triggers,+3 Workflow automation with nodes
+Learning Curve,-3 Steep (Java/DSL knowledge required),+1 Moderate (visual designer),+1 Moderate (Anypoint Studio),+3 Easy (drag-and-drop),+3 Easy (visual workflow)
+Coding Required,-3 Java/XML/DSL programming,+4 No-code visual designer,+2 Low-code with DataWeave,+4 No-code web interface,+2 Low-code JavaScript expressions
+Data Transformation,+4 Powerful DSL with processors,+3 Visual mapping with functions,+4 DataWeave transformation language,+1 Basic field mapping,+2 JavaScript expressions
+Protocol Support,+4 200+ connectors (JMS, HTTP, FTP, etc.),+4 300+ pre-built connectors,+3 100+ Anypoint connectors,+5 5000+ app integrations,+3 200+ node types
+Real-time Processing,+4 Yes (event-driven architecture),+3 Yes (real-time workflows),+4 Yes (real-time APIs),+1 Limited (trigger-based),+3 Yes (webhook triggers)
+Batch Processing,+5 Excellent (file processing, polling),+3 Good (batch workflows),+5 Excellent (batch processing),+1 Limited (scheduled triggers),+3 Good (cron triggers)
+Error Handling,+4 Advanced (retry, circuit breaker, dead letter),+3 Good (error handling nodes),+4 Advanced (error handling policies),+1 Basic (retry logic),+3 Good (error nodes)
+Monitoring,+2 Basic (JMX, logging),+4 Advanced (real-time monitoring),+4 Advanced (Anypoint Monitoring),+1 Basic (execution history),+3 Good (execution logs)
+Scalability,+4 High (horizontal scaling),+4 Managed (auto-scaling),+4 High (clustering, load balancing),+1 Limited (rate limits),+3 Good (horizontal scaling)
+Cost,+5 Free (infrastructure costs),-3 Expensive (per-user licensing),-4 Very Expensive (enterprise licensing),-1 Moderate (per-action pricing),+5 Free (self-hosted)
+Enterprise Features,+2 Basic (security, clustering),+4 Advanced (SSO, governance),+5 Advanced (API governance, security),+1 Basic (team collaboration),+2 Basic (user management)
+Cloud Integration,+1 Manual setup (IaaS/PaaS),+5 Cloud-native (AWS/Azure/GCP),+4 Cloud-native (Anypoint Platform),+4 Cloud-native (AWS),+4 Multi-cloud deployment
+API Management,+2 Basic (REST/SOAP endpoints),+4 Advanced (API gateway),+5 Excellent (Anypoint API Manager),+1 Basic (webhook endpoints),+2 Basic (HTTP endpoints)
+Security,+3 Application-level (authentication, encryption),+4 Enterprise-grade (SSO, encryption),+5 Enterprise-grade (OAuth, mTLS),+1 Basic (API keys),+3 Application-level (authentication)
+Community Support,+5 Excellent (Apache community),+2 Limited (vendor support),+3 Good (MuleSoft community),+3 Good (user community),+4 Good (open source community)
+Documentation,+3 Good (Apache documentation),+4 Excellent (Boomi documentation),+4 Excellent (Anypoint documentation),+3 Good (help center),+3 Good (documentation)
+Data Mapping,+4 DSL-based transformation,+3 Visual mapping tools,+4 DataWeave language,+1 Field-level mapping,+2 JavaScript expressions
+Workflow Design,-2 Code-based routes,+4 Visual flow designer,+3 Anypoint Studio IDE,+4 Web-based designer,+4 Visual workflow editor
+Testing Capabilities,+3 Unit testing with Camel Test,+3 Workflow testing tools,+4 Anypoint Testing Framework,+1 Basic testing,+3 Workflow testing
+Deployment Options,+3 Self-hosted containers,+4 Cloud deployment,+4 Cloud + on-premise,+2 Cloud only,+4 Self-hosted + cloud
+Performance Optimization,+3 Route optimization,+4 Managed performance,+4 Performance tuning,+1 Rate-limited,+3 Performance monitoring
+Strengths,+4 Powerful flexible enterprise patterns open source,+3 User-friendly enterprise features cloud-native,+4 Comprehensive platform enterprise support,+2 Simple setup huge app ecosystem,+4 Open source flexible self-hosted
+Weaknesses,-3 Complex setup steep learning curve,-3 Expensive vendor lock-in,-4 Very expensive complex licensing,-2 Limited customization scalability,-2 Limited enterprise features
+Best For,+4 Enterprise Java applications complex integrations,+3 Medium enterprises seeking ease of use,+4 Large enterprises comprehensive platform,+2 Small businesses simple automation,+4 Developers open source advocates

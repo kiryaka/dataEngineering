@@ -1,0 +1,23 @@
+Feature,Apache Atlas,Collibra,DataHub
+Platform Type,+4 Open source metadata management,+4 Enterprise metadata management,+4 Open source metadata management
+Deployment Model,+3 On-premise + cloud,+4 On-premise + cloud,+3 On-premise + cloud
+License,+5 Apache 2.0 (free),-2 Proprietary (enterprise),+5 Apache 2.0 (free)
+Cost Model,+5 Free + infrastructure,-4 Very expensive (enterprise),+5 Free + infrastructure
+Metadata Discovery,+2 Basic (manual configuration),+4 Advanced (automated scanning),+4 Advanced (automated scanning)
+Data Lineage,+2 Basic (Hadoop ecosystem),+4 Advanced (end-to-end),+4 Advanced (end-to-end)
+Data Governance,+2 Basic (access control),+4 Advanced (comprehensive),+4 Advanced (comprehensive)
+Search Capabilities,+2 Basic (text search),+4 Advanced (semantic search),+4 Advanced (semantic search)
+Collaboration,+2 Basic (user management),+4 Advanced (team features),+4 Advanced (team features)
+API Access,+2 Basic REST APIs,+4 Comprehensive APIs,+4 Comprehensive APIs
+Integration,+3 Hadoop ecosystem,+4 Enterprise systems,+4 Enterprise systems
+Security,+2 Basic (authentication),+4 Enterprise security,+2 Basic (authentication)
+Compliance,+2 Basic compliance,+4 Enterprise compliance,+2 Basic compliance
+Scalability,+3 Good (Hadoop scaling),+4 Excellent (enterprise),+3 Good (horizontal scaling)
+Performance,+3 Good (Hadoop-based),+4 Excellent (optimized),+3 Good (distributed)
+Learning Curve,-2 Steep (Hadoop),+2 Moderate (enterprise),-2 Steep (distributed systems)
+Documentation,+3 Good (comprehensive),+4 Excellent (enterprise),+3 Good (comprehensive)
+Community Support,+3 Good (Apache community),+2 Limited (enterprise),+3 Good (open source)
+Monitoring,+2 Basic monitoring,+4 Advanced monitoring,+2 Basic monitoring
+Strengths,+4 Open source metadata management,+4 Comprehensive governance,+4 Open source advanced features
+Weaknesses,-2 Basic features,-4 Very expensive vendor lock-in,-2 Complex setup
+Best For,+4 Open source metadata management,+4 Enterprise governance,+4 Open source advanced features

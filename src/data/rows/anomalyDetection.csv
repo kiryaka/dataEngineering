@@ -1,0 +1,24 @@
+Feature,DBSCAN,Isolation Forest,Monte Carlo,One-Class SVM
+Algorithm Type,+2 Density-based clustering,+3 Ensemble isolation,+3 Statistical sampling,+2 Support Vector Machine
+Detection Method,+3 Density-based outlier detection,+4 Isolation-based anomaly scoring,+3 Statistical threshold-based,+2 Hyperplane-based separation
+Data Type Support,+2 Clustering-based (dense regions),+3 Tabular data (numerical),+4 Time series data,+4 High-dimensional data
+Scalability,+2 Moderate (O(n log n) average),+5 Excellent (O(n log n)),+3 Good (sampling-based),-2 Poor (O(n²) training)
+Memory Usage,+2 Moderate (distance matrix),+4 Low (tree structures),+4 Low (sampling),-2 High (support vectors)
+Parameter Sensitivity,-3 High (eps, minPts critical),+4 Low (robust to parameters),+1 Moderate (threshold selection),-3 High (kernel, nu critical)
+Interpretability,+3 Good (cluster visualization),-2 Poor (black box model),+5 Excellent (statistical interpretation),-2 Poor (complex hyperplanes)
+Real-time Processing,-2 No (batch processing),+4 Yes (incremental updates),+4 Yes (streaming),-2 No (batch training)
+Multivariate Support,+4 Yes (distance-based),+4 Yes (feature isolation),+4 Yes (correlation-based),+4 Yes (kernel methods)
+Outlier Scoring,+1 Binary (inlier/outlier),+4 Continuous (anomaly score),+4 Continuous (p-value),+3 Continuous (distance to hyperplane)
+Noise Handling,+3 Good (density-based),+5 Excellent (isolation-based),+3 Good (statistical),-2 Poor (sensitive to noise)
+Feature Scaling,-2 Required (distance-based),+4 Not required (tree-based),-2 Required (statistical),-2 Required (SVM-based)
+Categorical Data,-2 Not supported (numerical only),+1 Limited support,-2 Not supported (numerical only),+1 Limited support (encoding required)
+Time Series Support,-2 No (no temporal awareness),-2 No (no temporal awareness),+5 Yes (temporal patterns),-2 No (no temporal awareness)
+Computational Complexity,+2 Moderate (distance calculations),+4 Low (tree traversal),+4 Low (sampling),-3 High (quadratic programming)
+Training Time,+2 Moderate (parameter tuning),+4 Fast (tree construction),+4 Fast (sampling),-3 Slow (SVM optimization)
+Prediction Time,+2 Moderate (distance calculations),+4 Fast (tree traversal),+4 Fast (statistical test),+3 Fast (kernel evaluation)
+Robustness,+3 Good (density-based),+5 Excellent (ensemble method),+3 Good (statistical),-2 Poor (outlier sensitive)
+Visualization,+3 Good (cluster plots),-2 Poor (tree structure),+5 Excellent (statistical plots),-2 Poor (high-dimensional)
+Hyperparameter Tuning,-2 Required (eps, minPts),+4 Minimal (tree count),-2 Required (threshold),-3 Required (kernel, nu)
+Strengths,+3 Simple density-based approach no training required,+5 Excellent scalability robust to parameters,+4 Statistical foundation interpretable results,+3 Effective for high-dimensional data
+Weaknesses,-2 Sensitive to parameters poor scalability,-2 Black box model limited interpretability,-1 Assumes normal distribution,-3 Computationally expensive sensitive to noise
+Best For,+2 Clustering-based outlier detection small datasets,+5 Scalable anomaly detection large datasets,+4 Statistical anomaly detection time series,+3 High-dimensional anomaly detection

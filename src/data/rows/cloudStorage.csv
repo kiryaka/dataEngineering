@@ -1,0 +1,23 @@
+Feature,Amazon S3,Azure Blob Storage,Google Cloud Storage
+Platform Type,+5 Object storage service,+5 Object storage service,+5 Object storage service
+Deployment Model,+5 Cloud service,+5 Cloud service,+5 Cloud service
+License,-2 Pay-per-use,-2 Pay-per-use,-2 Pay-per-use
+Storage Classes,+5 Standard, IA, Glacier, Archive,+5 Standard, Cool, Archive,+5 Standard, Nearline, Coldline, Archive
+Durability,+5 99.999999999% (11 9s),+5 99.999999999% (11 9s),+5 99.999999999% (11 9s)
+Availability,+4 99.99%,+3 99.9%,+4 99.95%
+Global Distribution,+4 Yes (25+ regions),+5 Yes (60+ regions),+4 Yes (35+ regions)
+Security,+5 Encryption + IAM + WAF,+5 Encryption + Azure AD + WAF,+5 Encryption + Cloud IAM + WAF
+Versioning,+5 Yes (object versioning),+5 Yes (blob versioning),+5 Yes (object versioning)
+Lifecycle Management,+5 Yes (automated policies),+5 Yes (automated policies),+5 Yes (automated policies)
+Cost Model,-2 Pay-per-use + storage classes,-2 Pay-per-use + storage tiers,-2 Pay-per-use + storage classes
+Performance,+5 Excellent (optimized),+3 Good (Microsoft optimized),+5 Excellent (optimized)
+Data Transfer,+3 Free ingress, paid egress,+3 Free ingress, paid egress,+3 Free ingress, paid egress
+API Access,+5 REST API + SDKs,+5 REST API + SDKs,+5 REST API + SDKs
+Compliance,+5 SOC, PCI, HIPAA, FedRAMP,+5 SOC, PCI, HIPAA, FedRAMP,+5 SOC, PCI, HIPAA, FedRAMP
+Monitoring,+5 CloudWatch integration,+5 Azure Monitor integration,+5 Cloud Monitoring integration
+Backup & Recovery,+5 Cross-region replication,+5 Geo-redundant storage,+5 Cross-region replication
+Access Control,+5 Bucket policies, IAM,+5 Container policies, Azure AD,+5 Bucket IAM, Cloud IAM
+Data Analytics,+5 Athena, S3 Select,+5 Azure Synapse, BigQuery,+5 BigQuery integration
+Strengths,+5 Market leader extensive features,+4 Microsoft ecosystem integration,+4 Google ecosystem integration
+Weaknesses,-3 Vendor lock-in,-3 Microsoft ecosystem dependency,-3 Google ecosystem dependency
+Best For,+5 Comprehensive object storage,+4 Microsoft ecosystem,+4 Google ecosystem

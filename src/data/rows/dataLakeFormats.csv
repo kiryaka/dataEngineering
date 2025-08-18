@@ -1,0 +1,24 @@
+Feature,Apache Iceberg,Apache Parquet,Delta Lake
+Format Type,+4 Table format,+4 Columnar storage format,+4 Table format
+Deployment Model,+4 Open source,+4 Open source,+4 Open source
+License,+5 Apache 2.0 (free),+5 Apache 2.0 (free),+5 Apache 2.0 (free)
+Schema Evolution,+4 Yes (backward compatible),+4 Yes (backward compatible),+4 Yes (backward compatible)
+ACID Transactions,+4 Yes (full ACID),-2 No (append-only),+4 Yes (full ACID)
+Time Travel,+4 Yes (point-in-time),-2 No (versioning),+4 Yes (point-in-time)
+Compression,+4 Excellent (columnar),+4 Excellent (columnar),+4 Excellent (columnar)
+Performance,+4 Excellent (optimized),+4 Excellent (columnar),+4 Excellent (optimized)
+Data Types,+4 Rich SQL types,+4 Rich SQL types,+4 Rich SQL types
+Partitioning,+4 Advanced (partition evolution),+2 Basic (static),+4 Advanced (partition evolution)
+Indexing,+4 Advanced (metadata),+2 Basic (statistics),+4 Advanced (metadata)
+Query Optimization,+4 Advanced (metadata),+2 Basic (statistics),+4 Advanced (metadata)
+Data Skipping,+4 Advanced (metadata),+2 Basic (statistics),+4 Advanced (metadata)
+File Organization,+4 Advanced (metadata),+2 Basic (files),+4 Advanced (metadata)
+Versioning,+4 Advanced (snapshots),+2 Basic (files),+4 Advanced (snapshots)
+Rollback,+4 Yes (point-in-time),-2 No (manual),+4 Yes (point-in-time)
+Concurrent Writes,+4 Yes (optimistic),-2 No (append-only),+4 Yes (optimistic)
+Integration,+4 Multiple engines,+4 Multiple engines,+3 Spark ecosystem
+Tooling,+3 Good (growing),+4 Excellent (mature),+3 Good (Spark-focused)
+Community Support,+3 Good (growing),+4 Excellent (mature),+3 Good (Databricks)
+Strengths,+4 ACID transactions time travel,+4 Excellent compression,+4 ACID transactions time travel
+Weaknesses,-2 Complex setup,-2 No ACID transactions,-3 Vendor lock-in
+Best For,+4 ACID transactions time travel,+4 Columnar storage,+4 ACID transactions time travel

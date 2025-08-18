@@ -1,0 +1,22 @@
+Feature,Caffe,Fast.ai,Keras,PyTorch,TensorFlow
+Platform Type,+4 Deep learning framework,+3 High-level deep learning,+3 High-level deep learning,+4 Deep learning framework,+4 Deep learning framework
+Deployment Model,+3 On-premise + cloud,+4 Python environment,+4 Python environment,+3 On-premise + cloud,+3 On-premise + cloud
+License,+5 BSD (free),+5 MIT (free),+5 MIT (free),+5 BSD (free),+5 Apache 2.0 (free)
+Programming Language,+3 C++, Python,+4 Python,+4 Python,+4 Python,+4 Python
+Cost Model,+5 Free + infrastructure,+5 Free (open source),+5 Free (open source),+5 Free + infrastructure,+5 Free + infrastructure
+Model Types,+3 CNN, RNN, LSTM,+4 All types,+4 All types,+4 All types,+4 All types
+Hardware Support,+3 CPU, GPU,+4 CPU, GPU, TPU,+4 CPU, GPU, TPU,+4 CPU, GPU, TPU,+4 CPU, GPU, TPU
+Performance,+4 Excellent (optimized),+3 Good (high-level),+3 Good (high-level),+4 Excellent (dynamic),+4 Excellent (optimized)
+Scalability,+3 Good (distributed),+2 Limited (single machine),+2 Limited (single machine),+3 Good (distributed),+4 Excellent (distributed)
+Model Deployment,+3 Good (Caffe model),+2 Limited (Python),+2 Limited (Python),+3 Good (TorchScript),+4 Excellent (TensorFlow Serving)
+Production Readiness,+3 Good (optimized),+2 Limited (research),+2 Limited (research),+3 Good (production),+4 Excellent (production)
+Community Support,+2 Good (declining),+3 Good (growing),+4 Excellent (large),+4 Excellent (large),+4 Excellent (large)
+Documentation,+3 Good (comprehensive),+3 Good (comprehensive),+4 Excellent (comprehensive),+4 Excellent (comprehensive),+4 Excellent (comprehensive)
+Learning Curve,+2 Moderate (C++),+4 Easy (high-level),+4 Easy (high-level),+2 Moderate (Python),-2 Steep (complex)
+Research Support,+3 Good (computer vision),+4 Excellent (modern),+3 Good (high-level),+4 Excellent (research),+4 Excellent (research)
+Mobile Deployment,+3 Good (Caffe2),+2 Limited (Python),+2 Limited (Python),+3 Good (mobile),+4 Excellent (mobile)
+API Access,+3 C++ API, Python API,+4 Python API,+4 Python API,+4 Python API,+4 Python API
+Integration,+3 Computer vision ecosystem,+4 Python ecosystem,+4 Python ecosystem,+4 Python ecosystem,+4 Python ecosystem
+Strengths,+4 Fast inference computer vision,+4 High-level API easy to use,+4 High-level API easy to use,+4 Dynamic computation graphs research,+4 Production deployment
+Weaknesses,-2 Declining adoption,-2 High-level abstraction,-2 High-level abstraction,-2 Complex setup,-2 Complex setup
+Best For,+4 Computer vision fast inference,+4 High-level deep learning,+4 High-level deep learning,+4 Research dynamic graphs,+4 Production deployment

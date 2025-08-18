@@ -1,0 +1,55 @@
+Feature,Apache ORC,Apache Parquet,Arrow,Avro
+Format Type,+4 Columnar storage,+4 Columnar storage,+4 Columnar in-memory,+2 Row-based serialization
+Compression,+5 Excellent,+5 Excellent,+3 Good,+3 Good
+Query Performance,+5 Excellent,+5 Excellent,+5 Excellent,+3 Moderate
+Schema Evolution,+3 Yes,+3 Yes,+3 Yes,+5 Yes
+Language Support,+2 Java,+4 Multiple,+4 Multiple,+4 Multiple
+Memory Usage,+4 Low,+4 Low,-2 High,+4 Low
+File Size,+5 Very Small,+5 Very Small,+2 Moderate,+3 Small
+Read Performance,+5 Excellent,+5 Excellent,+5 Excellent,+3 Good
+Write Performance,+3 Good,+3 Good,+5 Excellent,+3 Good
+Random Access,+4 Yes,+4 Yes,+4 Yes,-2 No
+Streaming Support,+4 Yes,+4 Yes,+4 Yes,+4 Yes
+Hadoop Integration,+5 Excellent,+5 Excellent,+3 Good,+5 Excellent
+Cloud Storage,+4 Yes,+4 Yes,+4 Yes,+4 Yes
+Data Types,+4 Rich type system,+4 Rich type system,+4 Rich type system,+4 Rich type system
+Null Handling,+5 Excellent,+5 Excellent,+3 Good,+3 Good
+Nested Data,+5 Excellent,+5 Excellent,+5 Excellent,+5 Excellent
+Partitioning,+5 Excellent,+5 Excellent,+3 Good,+3 Good
+Indexing,+4 Column-level statistics,+4 Column-level statistics,+1 Limited,+1 Limited
+Metadata Storage,+4 Embedded metadata,+4 Embedded metadata,+3 Schema metadata,+3 Schema registry
+Tooling,+5 Excellent,+5 Excellent,+3 Good,+3 Good
+Cloud Integration,+5 Excellent,+5 Excellent,+3 Good,+3 Good
+Fault Tolerance,+4 Good,+4 Good,+2 Limited,+3 Good
+Concurrent Access,+4 Good,+4 Good,+5 Excellent,+3 Good
+Data Validation,+3 Good,+3 Good,+2 Limited,+4 Good
+Versioning,+3 Good,+3 Good,+1 Limited,+4 Good
+Cross-Platform,+3 Good,+4 Excellent,+4 Excellent,+4 Excellent
+Interoperability,+4 Good,+4 Good,+3 Good,+4 Good
+Performance Tuning,+4 Good,+4 Good,+3 Good,+2 Limited
+Resource Management,+3 Good,+3 Good,+2 Limited,+3 Good
+Data Lineage,+2 Limited,+2 Limited,+1 Limited,+3 Good
+Backward Compatibility,+3 Good,+3 Good,+2 Limited,+4 Good
+Forward Compatibility,+3 Good,+3 Good,+2 Limited,+4 Good
+Compression Algorithms,+5 Multiple (Snappy, ZLIB, LZ4),+5 Multiple (Snappy, ZLIB, LZ4),+3 Limited,+3 Limited
+Encoding Efficiency,+5 Excellent,+5 Excellent,+4 Good,+3 Good
+Column Pruning,+5 Excellent,+5 Excellent,+5 Excellent,+1 Limited
+Predicate Pushdown,+5 Excellent,+5 Excellent,+5 Excellent,+1 Limited
+Statistics,+4 Good,+4 Good,+2 Limited,+2 Limited
+Bloom Filters,+4 Yes,+4 Yes,+1 No,+1 No
+Dictionary Encoding,+5 Yes,+5 Yes,+4 Yes,+3 Yes
+Run-Length Encoding,+5 Yes,+5 Yes,+4 Yes,+2 Limited
+Delta Encoding,+3 Limited,+3 Limited,+2 Limited,+2 Limited
+Vectorization,+4 Good,+4 Good,+5 Excellent,+1 Limited
+Parallel Processing,+5 Excellent,+5 Excellent,+5 Excellent,+3 Good
+Distributed Computing,+5 Excellent,+5 Excellent,+4 Good,+3 Good
+Memory Mapping,+4 Good,+4 Good,+5 Excellent,+2 Limited
+Zero-Copy Reads,+4 Good,+4 Good,+5 Excellent,+2 Limited
+Cache Locality,+5 Excellent,+5 Excellent,+5 Excellent,+2 Limited
+Data Skew Handling,+4 Good,+4 Good,+3 Good,+2 Limited
+Compression Ratio,+5 Excellent,+5 Excellent,+3 Good,+3 Good
+Decompression Speed,+4 Good,+4 Good,+3 Good,+3 Good
+Compression Speed,+3 Good,+3 Good,+4 Good,+3 Good
+Strengths,+5 Excellent compression fast queries,+5 Excellent compression fast queries,+4 High performance in-memory processing,+4 Schema evolution streaming support
+Weaknesses,-2 Limited language support,-2 Complex setup,-2 High memory usage,-2 Slower query performance
+Best For,+5 Hadoop ecosystem analytics,+5 Data warehousing analytics,+4 High-performance computing,+4 Streaming data processing

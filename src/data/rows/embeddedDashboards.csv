@@ -1,0 +1,24 @@
+Feature,Chart.js Embedded,D3.js Embedded,Looker Embedded,Power BI Embedded,Tableau Embedded
+Platform Type,+3 JavaScript chart library,+3 JavaScript visualization library,+4 Embedded BI platform,+4 Embedded BI platform,+4 Embedded BI platform
+Deployment Model,+4 Client-side library,+4 Client-side library,+4 Cloud + on-premise,+4 Cloud + on-premise,+4 Cloud + on-premise
+License,+5 MIT (free),+5 BSD (free),-2 Proprietary (enterprise),-2 Proprietary (Microsoft),-2 Proprietary (enterprise)
+Cost Model,+5 Free (open source),+5 Free (open source),-3 Expensive (enterprise),-3 Expensive (Microsoft),-3 Expensive (enterprise)
+Chart Types,+2 Basic (8 core types),+4 Unlimited (custom),+4 Advanced (comprehensive),+4 Advanced (comprehensive),+4 Advanced (comprehensive)
+Customization,+2 Moderate (options-based),+4 Unlimited (programmatic),+4 Advanced (LookML),+4 Advanced (DAX),+4 Advanced (calculated fields)
+Embedding,+3 Simple (iframe/div),+3 Simple (iframe/div),+4 Advanced (embedded analytics),+4 Advanced (embedded analytics),+4 Advanced (embedded analytics)
+Data Sources,+3 JSON, CSV, API,+3 JSON, CSV, API,+4 Multiple databases, APIs,+3 Microsoft + third-party,+4 Multiple databases, APIs
+Real-time Updates,+4 Yes (data binding),+4 Yes (data binding),+4 Yes (live connections),+4 Yes (DirectQuery),+4 Yes (live connections)
+Interactive Features,+2 Basic (hover, click),+4 Unlimited (custom),+4 Advanced (drill-down),+4 Advanced (drill-down),+4 Advanced (drill-down)
+Mobile Support,+3 Good (responsive),+3 Good (responsive),+4 Excellent (responsive),+3 Good (Power BI mobile),+3 Good (mobile apps)
+Security,+2 Basic (client-side),+2 Basic (client-side),+4 Enterprise security,+3 Microsoft security,+4 Enterprise security
+API Access,+3 JavaScript API,+3 JavaScript API,+4 Comprehensive APIs,+3 Power BI APIs,+4 Comprehensive APIs
+Integration,+3 Web applications,+3 Web applications,+4 Enterprise systems,+3 Microsoft ecosystem,+4 Enterprise systems
+Performance,+3 Good (canvas-based),+3 Good (SVG-based),+3 Good (cloud-optimized),+3 Good (Microsoft optimized),+3 Good (cloud-optimized)
+Scalability,+4 Excellent (client-side),+4 Excellent (client-side),+3 Good (cloud scaling),+3 Good (Microsoft scaling),+3 Good (cloud scaling)
+Learning Curve,+4 Easy (simple API),-2 Steep (programming),+2 Moderate (LookML),+2 Moderate (DAX),+2 Moderate (visualization)
+Documentation,+4 Excellent (comprehensive),+3 Good (examples),+3 Good (comprehensive),+4 Excellent (Microsoft),+3 Good (comprehensive)
+Community Support,+4 Excellent (large community),+4 Excellent (large community),+3 Good (enterprise),+3 Good (Microsoft),+3 Good (enterprise)
+Monitoring,+2 Basic (client-side),+2 Basic (client-side),+4 Advanced monitoring,+3 Microsoft monitoring,+4 Advanced monitoring
+Strengths,+4 Simple easy to embed,+4 Unlimited customization,+4 Data modeling embedded,+4 Microsoft integration embedded,+4 Best visualizations embedded
+Weaknesses,-2 Basic chart types,-2 Complex setup,-3 Expensive vendor lock-in,-3 Microsoft lock-in,-3 Expensive vendor lock-in
+Best For,+4 Simple embedded charts,+4 Custom embedded visualizations,+4 Data modeling embedded dashboards,+4 Microsoft shops embedded dashboards,+4 Best embedded visualizations

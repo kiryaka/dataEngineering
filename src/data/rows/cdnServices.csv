@@ -1,0 +1,27 @@
+Feature,Akamai,Cloudflare
+Platform Type,+5 Global CDN network,+5 Global CDN network
+Deployment Model,+5 Cloud service,+5 Cloud service
+License,-3 Pay-per-use enterprise,+3 Free tier + pay-per-use
+Global Coverage,+5 240+ countries,+4 200+ countries
+Edge Locations,+5 4000+ locations,+3 200+ locations
+Performance,+5 Excellent (optimized routing),+5 Excellent (optimized routing)
+Security Features,+5 DDoS protection, WAF, bot management,+5 DDoS protection, WAF, bot management
+SSL/TLS Support,+5 Full SSL/TLS support,+5 Full SSL/TLS support
+Caching Strategy,+5 Intelligent caching,+5 Intelligent caching
+Real-time Analytics,+5 Advanced analytics,+3 Basic analytics
+API Access,+5 Comprehensive APIs,+3 Good APIs
+Cost Model,-4 Enterprise pricing,+3 Free tier + pay-per-use
+Learning Curve,+2 Moderate (enterprise),+4 Easy (self-service)
+Customer Support,+5 Enterprise support,+3 Community + paid support
+Content Optimization,+5 Image optimization, compression,+5 Image optimization, compression
+Load Balancing,+5 Global load balancing,+5 Global load balancing
+Geographic Targeting,+5 Advanced geo-targeting,+3 Basic geo-targeting
+Custom Rules,+5 Advanced rule engine,+3 Basic rules
+Rate Limiting,+5 Advanced rate limiting,+3 Basic rate limiting
+Origin Failover,+5 Automatic failover,+5 Automatic failover
+Real-time Purge,+5 Instant cache purging,+5 Instant cache purging
+Monitoring,+5 Advanced monitoring,+3 Basic monitoring
+Compliance,+5 Enterprise compliance,+3 Basic compliance
+Strengths,+5 Global scale enterprise features,+4 Free tier easy setup
+Weaknesses,-4 Expensive enterprise pricing,-2 Limited enterprise features
+Best For,+5 Enterprise organizations global scale,+4 Small to medium organizations

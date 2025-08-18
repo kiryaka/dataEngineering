@@ -1,0 +1,25 @@
+Feature,Apache Flink,Apache Kafka,Apache Pulsar,Apache Samza
+Platform Type,+4 Stream processing engine,+4 Distributed streaming platform,+4 Unified messaging platform,+3 Stream processing framework
+Deployment Model,+3 On-premise + cloud,+3 On-premise + cloud,+3 On-premise + cloud,+3 On-premise + cloud
+License,+5 Apache 2.0 (free),+5 Apache 2.0 (free),+5 Apache 2.0 (free),+5 Apache 2.0 (free)
+Cost Model,+4 Free + infrastructure,+4 Free + infrastructure,+4 Free + infrastructure,+4 Free + infrastructure
+Stream Processing,+5 Advanced (real-time),+2 Basic (messaging),+5 Advanced (streaming),+5 Advanced (real-time)
+Event Time Processing,+5 Advanced (event time),+2 Basic (processing time),+5 Advanced (event time),+5 Advanced (event time)
+State Management,+5 Advanced (distributed state),+1 Basic (no state),+5 Advanced (distributed state),+5 Advanced (distributed state)
+Fault Tolerance,+5 Advanced (checkpointing),+4 Advanced (replication),+4 Advanced (replication),+5 Advanced (checkpointing)
+Scalability,+5 Very high (horizontal scaling),+5 Very high (horizontal scaling),+5 Very high (horizontal scaling),+5 Very high (horizontal scaling)
+Performance,+5 Excellent (streaming),+5 Excellent (messaging),+5 Excellent (streaming),+5 Excellent (streaming)
+API Access,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs
+Integration,+4 Multiple platforms,+5 Multiple platforms,+4 Multiple platforms,+3 Hadoop ecosystem
+Programming Languages,+4 Java, Scala, Python,+4 Java, Scala, Python,+4 Java, Scala, Python,+3 Java, Scala
+Window Functions,+5 Advanced (time windows),+2 Basic (manual),+5 Advanced (time windows),+5 Advanced (time windows)
+CEP (Complex Event Processing),+5 Advanced (CEP),+2 Basic (manual),+5 Advanced (CEP),+5 Advanced (CEP)
+Security,+2 Basic (authentication),+2 Basic (authentication),+2 Basic (authentication),+2 Basic (authentication)
+Compliance,+2 Basic compliance,+2 Basic compliance,+2 Basic compliance,+2 Basic compliance
+Learning Curve,-3 Steep (stream processing),-3 Steep (distributed systems),-3 Steep (distributed systems),-3 Steep (Hadoop)
+Documentation,+3 Good (comprehensive),+5 Excellent (comprehensive),+3 Good (comprehensive),+3 Good (comprehensive)
+Community Support,+3 Good (open source),+5 Excellent (large community),+3 Good (growing),+3 Good (open source)
+Monitoring,+2 Basic monitoring,+2 Basic monitoring,+2 Basic monitoring,+2 Basic monitoring
+Strengths,+5 Real-time stream processing,+4 Industry standard messaging,+4 Unified messaging stream processing,+3 Hadoop ecosystem stream processing
+Weaknesses,-3 Complex setup,-2 Basic stream processing,-3 Complex setup,-2 Hadoop ecosystem dependency
+Best For,+5 Real-time stream processing,+4 Industry standard messaging,+4 Unified messaging stream processing,+3 Hadoop ecosystem stream processing

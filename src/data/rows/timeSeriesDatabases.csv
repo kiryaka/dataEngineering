@@ -1,0 +1,28 @@
+Feature,InfluxDB,OpenTSDB,Prometheus,QuestDB
+Platform Type,+4 Time series database,+4 Time series database,+4 Monitoring database,+4 Time series database
+Deployment Model,+3 Open source/Commercial,+3 Open source,+3 Open source,+3 Open source
+License,+5 Apache 2.0,+5 Apache 2.0,+5 Apache 2.0,+5 Apache 2.0
+Cost Model,+4 Free/Commercial,+5 Free,+5 Free,+5 Free
+Data Model,+4 Tagged time series,+4 Tagged time series,+3 Metric time series,+4 Tagged time series
+Storage Engine,+4 TSM (Time Series Merge Tree),+3 HBase,+3 LevelDB,+4 RocksDB
+Compression,+4 High compression ratio,+2 Moderate compression,+2 Moderate compression,+4 High compression ratio
+Query Language,+3 InfluxQL, SQL,+2 OpenTSDB query language,+3 PromQL,+4 SQL
+Data Retention,+3 Configurable (default 30 days),+3 Configurable,+3 Configurable (default 15 days),+3 Configurable
+Downsampling,+4 Automatic aggregation,+2 Manual aggregation,+3 Recording rules,+4 Automatic aggregation
+Sharding,+4 Automatic sharding,+2 Manual sharding,+2 Manual sharding,+4 Automatic sharding
+Replication,+3 Configurable replication,+3 Configurable replication,+3 Configurable replication,+3 Configurable replication
+High Availability,+3 Clustering,+3 Clustering,+3 Clustering,+3 Clustering
+Backup/Restore,+4 Automatic backups,+2 Manual backups,+2 Manual backups,+4 Automatic backups
+Monitoring,+4 Built-in metrics,+2 External monitoring,+4 Built-in metrics,+4 Built-in metrics
+Alerting,+4 Built-in alerting,+2 External alerting,+4 Built-in alerting,+2 External alerting
+Integration,+4 Telegraf, Collectd, StatsD,+3 Collectd, StatsD,+4 Collectd, StatsD,+3 Collectd, StatsD
+API Access,+4 REST API, HTTP API,+3 REST API, HTTP API,+4 REST API, HTTP API,+3 REST API, HTTP API
+Performance,+4 High write throughput,+2 Moderate throughput,+4 High read throughput,+4 High write throughput
+Scalability,+4 Horizontal scaling,+3 Horizontal scaling,+4 Horizontal scaling,+4 Horizontal scaling
+Data Formats,+3 Line protocol, JSON,+3 Line protocol, JSON,+3 Line protocol, JSON,+3 Line protocol, JSON
+Security,+3 Authentication, Authorization,+3 Authentication, Authorization,+3 Authentication, Authorization,+3 Authentication, Authorization
+Multi-tenancy,+3 Yes (organization isolation),+3 Yes (namespace isolation),+3 Yes (namespace isolation),+3 Yes (namespace isolation)
+Geographic Distribution,+2 Manual setup,+2 Manual setup,+2 Manual setup,+2 Manual setup
+Strengths,+4 Open source time series database,+3 Hadoop ecosystem time series database,+4 Open source monitoring time series database,+4 Open source high performance time series database
+Weaknesses,-3 Complex setup,-3 Complex setup,-2 Basic time series features,-3 Complex setup
+Best For,+4 Open source time series database,+3 Hadoop ecosystem time series database,+4 Open source monitoring time series database,+4 Open source high performance time series database

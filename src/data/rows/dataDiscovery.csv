@@ -1,0 +1,22 @@
+Feature,Apache Zeppelin,Databricks Notebooks,Google Colab,Jupyter Notebooks
+Platform Type,+3 Notebook platform,+4 Cloud notebook platform,+4 Cloud notebook platform,+3 Notebook platform
+Deployment Model,+3 Self-hosted + cloud,+4 Cloud (Databricks),+4 Cloud (Google),+3 Self-hosted + cloud
+License,+5 Apache 2.0 (free),-2 Proprietary (Databricks),-2 Proprietary (Google),+5 BSD (free)
+Programming Languages,+4 Multiple (Python, Scala, R, SQL),+4 Python, Scala, R, SQL,+2 Python,+4 Python
+Collaboration,+3 Yes (multi-user),+4 Yes (team collaboration),+4 Yes (real-time),+2 Basic (file sharing)
+Cost Model,+4 Free + infrastructure,-3 Expensive (enterprise),+4 Free (basic),+4 Free + infrastructure
+Data Sources,+4 Multiple databases, APIs,+4 Multiple databases, APIs,+3 Google services,+4 Multiple databases, APIs
+Visualization,+3 Good (built-in charts),+4 Excellent (integrated),+3 Good (matplotlib),+3 Good (matplotlib)
+Real-time Collaboration,+2 Basic (shared notebooks),+4 Advanced (real-time),+4 Advanced (real-time),+2 Basic (file sharing)
+Version Control,+2 Basic (Git integration),+4 Advanced (notebook versioning),+2 Basic (Git integration),+2 Basic (Git integration)
+Scalability,+3 Good (cluster support),+4 Excellent (managed),+4 Good (Google infrastructure),+3 Good (cluster support)
+Performance,+3 Good (distributed),+4 Excellent (optimized),+3 Good (Google optimized),+3 Good (local)
+Security,+2 Basic (authentication),+4 Enterprise security,+3 Google security,+2 Basic (authentication)
+API Access,+2 Basic REST APIs,+4 Comprehensive APIs,+2 Basic APIs,+2 Basic APIs
+Integration,+3 Hadoop ecosystem,+3 Databricks ecosystem,+3 Google ecosystem,+4 Python ecosystem
+Documentation,+3 Good (comprehensive),+4 Excellent (comprehensive),+3 Good (examples),+4 Excellent (comprehensive)
+Community Support,+3 Good (Apache community),+3 Good (enterprise),+3 Good (Google community),+5 Excellent (large community)
+Learning Curve,+2 Moderate (multiple languages),+2 Moderate (Databricks),+4 Easy (Google),+2 Moderate (Python)
+Strengths,+4 Open source multiple languages,+4 Unified analytics platform,+3 Google integration free,+4 Open source multiple languages
+Weaknesses,-2 Limited features,-3 Expensive vendor lock-in,-3 Google lock-in,-2 Basic collaboration
+Best For,+4 Open source data discovery,+4 Unified analytics platform,+3 Google ecosystem,+4 Open source data discovery

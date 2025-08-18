@@ -1,0 +1,25 @@
+Feature,Amazon SES,Mailgun,SMTP Servers,SendGrid
+Platform Type,+4 Cloud email service,+4 Cloud email service,+3 Email server,+4 Cloud email service
+Deployment Model,+4 Cloud (AWS),+4 Cloud (SaaS),+2 On-premise,+4 Cloud (SaaS)
+License,-2 Proprietary (AWS),-2 Proprietary (subscription),+5 Open source,-2 Proprietary (subscription)
+Cost Model,-2 Pay-per-use + volume,-2 Pay-per-use + volume,+5 Free + infrastructure,-2 Pay-per-use + volume
+Email Volume,+4 High (enterprise),+4 High (developer),+4 Unlimited (self-hosted),+4 High (marketing)
+Delivery Rate,+4 Excellent (AWS infrastructure),+4 Excellent (optimized),+3 Good (depends on setup),+4 Excellent (optimized)
+Spam Protection,+4 Advanced (AWS reputation),+4 Advanced (reputation),+2 Basic (manual),+4 Advanced (reputation)
+Bounce Handling,+4 Advanced (automatic),+4 Advanced (automatic),+2 Basic (manual),+4 Advanced (automatic)
+Analytics,+4 Advanced (CloudWatch),+4 Advanced (comprehensive),+2 Basic (logs),+4 Advanced (comprehensive)
+API Access,+4 REST API + SDKs,+4 REST API + SDKs,+3 SMTP protocol,+4 REST API + SDKs
+Templates,+2 Basic (text/HTML),+4 Advanced (templates),+2 Basic (manual),+4 Advanced (templates)
+Scheduling,+4 Advanced (automated),+4 Advanced (automated),+2 Basic (manual),+4 Advanced (automated)
+Rate Limiting,+4 Advanced (managed),+4 Advanced (managed),+2 Basic (manual),+4 Advanced (managed)
+Security,+4 Enterprise-grade (AWS),+3 Good (encryption),+2 Basic (manual),+3 Good (encryption)
+Compliance,+4 SOC, PCI, HIPAA,+3 GDPR, CCPA,+3 GDPR, CCPA,+3 GDPR, CCPA
+Scalability,+4 Excellent (managed),+4 Excellent (managed),+3 Good (manual scaling),+4 Excellent (managed)
+Performance,+4 Excellent (AWS infrastructure),+4 Excellent (optimized),+3 Good (server dependent),+4 Excellent (optimized)
+Learning Curve,+2 Moderate (AWS),+4 Easy (developer-friendly),-2 Steep (server admin),+4 Easy (user-friendly)
+Documentation,+4 Excellent (AWS),+3 Good (comprehensive),+3 Good (server docs),+3 Good (comprehensive)
+Community Support,+3 Good (AWS community),+3 Good (developer community),+3 Good (server community),+3 Good (user community)
+Monitoring,+4 CloudWatch integration,+4 Advanced monitoring,+2 Basic (server logs),+4 Advanced monitoring
+Strengths,+4 AWS integration managed service,+4 Developer-friendly managed service,+4 Free self-hosted,+4 User-friendly managed service
+Weaknesses,-3 AWS lock-in,-2 Vendor lock-in,-2 Complex setup,-2 Vendor lock-in
+Best For,+4 AWS shops managed email,+4 Developer-friendly email delivery,+4 Self-hosted email delivery,+4 User-friendly email delivery

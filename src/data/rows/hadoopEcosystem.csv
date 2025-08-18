@@ -1,0 +1,22 @@
+Feature,Apache Hadoop,Cloudera,Hortonworks,MapR
+Platform Type,+4 Big data framework,+4 Enterprise Hadoop distribution,+4 Enterprise Hadoop distribution,+4 Enterprise Hadoop distribution
+Deployment Model,+3 On-premise + cloud,+4 On-premise + cloud,+4 On-premise + cloud,+4 On-premise + cloud
+License,+5 Apache 2.0 (free),-2 Proprietary (enterprise),-2 Proprietary (enterprise),-2 Proprietary (enterprise)
+Cost Model,+5 Free + infrastructure,-3 Expensive (enterprise),-3 Expensive (enterprise),-3 Expensive (enterprise)
+Core Components,+4 HDFS, YARN, MapReduce,+4 HDFS, YARN, MapReduce + tools,+4 HDFS, YARN, MapReduce + tools,+4 HDFS, YARN, MapReduce + tools
+Data Processing,+3 Batch processing,+4 Batch + streaming,+4 Batch + streaming,+4 Batch + streaming
+Scalability,+4 Very high (horizontal scaling),+4 Very high (horizontal scaling),+4 Very high (horizontal scaling),+4 Very high (horizontal scaling)
+Performance,+3 Good (distributed),+4 Excellent (optimized),+4 Excellent (optimized),+4 Excellent (optimized)
+Security,+2 Basic (authentication),+4 Enterprise security,+4 Enterprise security,+4 Enterprise security
+Compliance,+2 Basic compliance,+4 Enterprise compliance,+4 Enterprise compliance,+4 Enterprise compliance
+Management Tools,+2 Basic (command line),+4 Advanced (Cloudera Manager),+4 Advanced (Ambari),+4 Advanced (MapR Control System)
+Monitoring,+2 Basic monitoring,+4 Advanced monitoring,+4 Advanced monitoring,+4 Advanced monitoring
+Learning Curve,-3 Steep (distributed systems),-3 Steep (enterprise),-3 Steep (enterprise),-3 Steep (enterprise)
+Integration,+4 Open source ecosystem,+4 Enterprise systems,+4 Enterprise systems,+4 Enterprise systems
+API Access,+2 Basic APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs
+Documentation,+3 Good (comprehensive),+4 Excellent (enterprise),+4 Excellent (enterprise),+4 Excellent (enterprise)
+Community Support,+4 Excellent (large community),+2 Limited (enterprise),+2 Limited (enterprise),+2 Limited (enterprise)
+Support,+3 Community support,+4 Enterprise support,+4 Enterprise support,+4 Enterprise support
+Strengths,+4 Open source big data,+4 Enterprise Hadoop distribution,+4 Enterprise Hadoop distribution,+4 Enterprise Hadoop distribution
+Weaknesses,-2 Complex setup,-3 Expensive vendor lock-in,-3 Expensive vendor lock-in,-3 Expensive vendor lock-in
+Best For,+4 Open source big data,+4 Enterprise Hadoop,+4 Enterprise Hadoop,+4 Enterprise Hadoop

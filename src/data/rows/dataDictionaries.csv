@@ -1,0 +1,22 @@
+Feature,Collibra Data Dictionary,Dataedo,IBM InfoSphere Business Glossary,SAP Data Dictionary
+Platform Type,+4 Enterprise data governance,+3 Data dictionary tool,+4 Enterprise business glossary,+3 SAP data dictionary
+Deployment Model,+4 Cloud + on-premise,+3 On-premise + cloud,+4 On-premise + cloud,+3 On-premise + cloud
+License,-2 Proprietary (enterprise),-2 Proprietary (commercial),-2 Proprietary (enterprise),-2 Proprietary (SAP)
+Integration,+4 Multiple platforms,+4 Multiple platforms,+3 IBM ecosystem,+2 SAP ecosystem
+Cost Model,-4 Very expensive (enterprise),-3 Expensive (commercial),-4 Very expensive (enterprise),-3 Expensive (SAP)
+Data Sources,+4 Enterprise databases,+4 Enterprise databases,+3 IBM databases,+2 SAP databases
+Metadata Management,+4 Advanced (comprehensive),+3 Good (structured),+4 Advanced (comprehensive),+3 Good (SAP-focused)
+Business Glossary,+4 Advanced (comprehensive),+3 Good (basic),+4 Advanced (comprehensive),+3 Good (SAP-focused)
+Data Lineage,+4 Advanced (end-to-end),+2 Basic (documentation),+4 Advanced (end-to-end),+2 Basic (SAP lineage)
+Collaboration,+4 Advanced (team features),+3 Good (user management),+4 Advanced (team features),+3 Good (SAP users)
+API Access,+4 Comprehensive APIs,+2 Basic APIs,+4 Comprehensive APIs,+2 Basic APIs
+Security,+4 Enterprise security,+2 Basic security,+4 Enterprise security,+3 SAP security
+Compliance,+4 Enterprise compliance,+2 Basic compliance,+4 Enterprise compliance,+3 SAP compliance
+Scalability,+4 Excellent (enterprise),+3 Good (scalable),+4 Excellent (enterprise),+3 Good (SAP scaling)
+Performance,+4 Excellent (optimized),+3 Good (efficient),+4 Excellent (optimized),+3 Good (SAP optimized)
+Learning Curve,-3 Steep (enterprise),+2 Moderate (user-friendly),-3 Steep (enterprise),+2 Moderate (SAP users)
+Documentation,+4 Advanced (comprehensive),+3 Good (structured),+4 Advanced (comprehensive),+3 Good (SAP-focused)
+Reporting,+4 Advanced (comprehensive),+3 Good (basic),+4 Advanced (comprehensive),+3 Good (SAP reports)
+Strengths,+4 Comprehensive governance,+3 User-friendly,+3 IBM integration,+3 SAP integration
+Weaknesses,-4 Very expensive complex setup,-3 Expensive,-4 Very expensive IBM lock-in,-3 Expensive SAP lock-in
+Best For,+4 Enterprise governance,+3 User-friendly data dictionary,+3 IBM shops,+3 SAP shops

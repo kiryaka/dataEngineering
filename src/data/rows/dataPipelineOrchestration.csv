@@ -1,0 +1,22 @@
+Feature,AWS Glue,Apache Beam,Apache Flink,Apache Spark,Kafka Streams
+Platform Type,+4 Managed ETL service,+4 Unified processing framework,+4 Stream processing engine,+4 Distributed computing,+3 Stream processing library
+Deployment Model,+4 Cloud (AWS),+3 On-premise + cloud,+3 On-premise + cloud,+3 On-premise + cloud,+3 On-premise + cloud
+License,-2 Proprietary (AWS),+5 Apache 2.0 (free),+5 Apache 2.0 (free),+5 Apache 2.0 (free),+5 Apache 2.0 (free)
+Processing Type,+4 Batch + streaming,+4 Batch + streaming,+4 Batch + streaming,+4 Batch + streaming,+2 Streaming only
+Cost Model,-2 Pay-per-use + compute,+5 Free + infrastructure,+5 Free + infrastructure,+5 Free + infrastructure,+5 Free + infrastructure
+Data Sources,+4 S3, databases, APIs,+4 Multiple sources,+4 Multiple sources,+4 Multiple sources,+2 Kafka topics
+Real-time Processing,+4 Yes (streaming),+4 Yes (streaming),+4 Yes (real-time),+4 Yes (structured streaming),+4 Yes (real-time)
+Batch Processing,+4 Yes (ETL jobs),+4 Yes (batch),+4 Yes (batch),+4 Yes (batch),-2 No (streaming only)
+Scalability,+4 Excellent (managed),+4 High (horizontal scaling),+4 High (horizontal scaling),+4 Very high (horizontal scaling),+3 High (Kafka scaling)
+Performance,+3 Good (managed),+3 Good (distributed),+4 Excellent (streaming),+4 Excellent (distributed),+4 Excellent (streaming)
+Programming Languages,+4 Python, Scala, Java,+4 Java, Python, Go,+4 Java, Scala, Python,+4 Java, Scala, Python, R,+3 Java, Scala
+Data Transformation,+4 Advanced (ETL),+4 Advanced (unified),+4 Advanced (streaming),+4 Advanced (distributed),+2 Basic (streaming)
+Monitoring,+4 CloudWatch integration,+2 Basic monitoring,+2 Basic monitoring,+3 Spark UI + monitoring,+2 Basic monitoring
+API Access,+4 REST API + SDKs,+2 Basic APIs,+2 Basic APIs,+2 Basic APIs,+2 Basic APIs
+Integration,+3 AWS ecosystem,+4 Multiple platforms,+4 Multiple platforms,+4 Multiple platforms,+3 Kafka ecosystem
+Learning Curve,+2 Moderate (AWS),-2 Steep (unified),-2 Steep (streaming),-2 Steep (distributed),+2 Moderate (Kafka)
+Documentation,+4 Excellent (AWS),+3 Good (comprehensive),+3 Good (comprehensive),+4 Excellent (comprehensive),+3 Good (comprehensive)
+Community Support,+3 Good (AWS community),+3 Good (open source),+3 Good (open source),+4 Excellent (open source),+3 Good (open source)
+Strengths,+4 AWS integration managed service,+4 Unified batch stream,+4 Real-time stream processing,+4 High performance batch stream,+3 Kafka ecosystem stream processing
+Weaknesses,-3 AWS lock-in,-2 Complex setup,-2 Complex setup,-2 Complex setup,-3 Kafka ecosystem lock-in
+Best For,+4 AWS shops managed orchestration,+4 Unified batch stream processing,+4 Real-time stream processing,+4 High performance batch stream,+3 Kafka ecosystem stream processing

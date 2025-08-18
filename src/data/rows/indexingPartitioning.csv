@@ -1,0 +1,24 @@
+Feature,MySQL Partitioning,Oracle Partitioning,PostgreSQL Indexing,SQL Server Partitioning
+Platform Type,+3 Database partitioning,+3 Database partitioning,+3 Database indexing,+3 Database partitioning
+Deployment Model,+3 Database feature,+3 Database feature,+3 Database feature,+3 Database feature
+License,+5 Open source (GPL),-2 Proprietary (enterprise),+5 Open source (PostgreSQL),-2 Proprietary (Microsoft)
+Cost Model,+5 Free (open source),-3 Expensive (enterprise),+5 Free (open source),-3 Expensive (Microsoft)
+Partitioning Types,+3 Range, hash, list,+4 Range, hash, list, composite,+3 Range, hash, list,+4 Range, hash, list, composite
+Indexing Types,+3 B-tree, hash, full-text,+4 B-tree, bitmap, function-based,+4 B-tree, hash, GIN, GiST, SP-GiST,+3 B-tree, hash, full-text
+Performance Impact,+3 Good (query optimization),+4 Excellent (enterprise),+3 Good (query optimization),+4 Excellent (enterprise)
+Scalability,+3 Good (single database),+4 Excellent (enterprise),+3 Good (single database),+4 Excellent (enterprise)
+Maintenance,+2 Basic (manual),+4 Advanced (automated),+2 Basic (manual),+4 Advanced (automated)
+Query Optimization,+3 Good (partition pruning),+4 Excellent (advanced),+3 Good (index usage),+4 Excellent (advanced)
+Data Distribution,+3 Range-based,+3 Range-based,+3 Index-based,+3 Range-based
+Storage Management,+2 Basic (manual),+4 Advanced (automated),+2 Basic (manual),+4 Advanced (automated)
+Backup & Recovery,+2 Basic (database level),+4 Advanced (partition level),+2 Basic (database level),+4 Advanced (partition level)
+Monitoring,+2 Basic (slow query log),+4 Advanced (AWR),+2 Basic (pg_stat),+4 Advanced (DMVs)
+Learning Curve,+2 Moderate (MySQL),-2 Steep (Oracle),+2 Moderate (PostgreSQL),-2 Steep (SQL Server)
+Documentation,+3 Good (comprehensive),+4 Excellent (enterprise),+3 Good (comprehensive),+4 Excellent (Microsoft)
+Community Support,+4 Excellent (MySQL community),+2 Limited (enterprise),+4 Excellent (PostgreSQL community),+3 Good (Microsoft)
+Integration,+3 MySQL ecosystem,+3 Oracle ecosystem,+3 PostgreSQL ecosystem,+3 Microsoft ecosystem
+Security,+2 Basic (database security),+4 Enterprise security,+2 Basic (database security),+4 Enterprise security
+Compliance,+2 Basic compliance,+4 Enterprise compliance,+2 Basic compliance,+4 Enterprise compliance
+Strengths,+4 Open source database partitioning,+4 Enterprise database partitioning,+4 Open source database indexing,+4 Enterprise database partitioning
+Weaknesses,-2 Limited partitioning features,-3 Expensive vendor lock-in,-2 Limited partitioning features,-3 Expensive vendor lock-in
+Best For,+4 MySQL database partitioning,+4 Oracle database partitioning,+4 PostgreSQL database indexing,+4 SQL Server database partitioning

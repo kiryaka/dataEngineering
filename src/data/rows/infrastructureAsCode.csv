@@ -1,0 +1,22 @@
+Feature,AWS CloudFormation,Ansible,Azure Resource Manager,Chef,Terraform
+Platform Type,+4 Cloud IaC service,+3 Configuration management,+4 Cloud IaC service,+3 Configuration management,+4 Multi-cloud IaC
+Deployment Model,+4 Cloud (AWS),+3 On-premise + cloud,+4 Cloud (Azure),+3 On-premise + cloud,+3 On-premise + cloud
+License,-2 Proprietary (AWS),+5 Apache 2.0 (free),-2 Proprietary (Azure),+5 Apache 2.0 (free),+5 MPL 2.0 (free)
+Cost Model,+4 Free + AWS resources,+5 Free + infrastructure,+4 Free + Azure resources,+5 Free + infrastructure,+5 Free + infrastructure
+Infrastructure Provisioning,+4 Advanced (AWS resources),+2 Basic (configuration),+4 Advanced (Azure resources),+2 Basic (configuration),+4 Advanced (multi-cloud)
+Configuration Management,+2 Basic (infrastructure),+4 Advanced (automation),+2 Basic (infrastructure),+4 Advanced (automation),+2 Basic (infrastructure)
+State Management,+4 Managed (AWS),+3 Stateless (agentless),+4 Managed (Azure),+3 Stateful (agents),+3 Stateful (local/remote)
+Multi-cloud Support,-2 No (AWS only),+4 Yes (agentless),-2 No (Azure only),+4 Yes (agents),+4 Yes (providers)
+Version Control,+4 Yes (CloudFormation),+4 Yes (Git),+4 Yes (ARM templates),+4 Yes (Git),+4 Yes (Git)
+Rollback Capabilities,+4 Advanced (stack rollback),+2 Basic (manual),+4 Advanced (deployment rollback),+2 Basic (manual),+4 Advanced (state rollback)
+Security,+4 Enterprise-grade (AWS),+2 Basic (SSH),+4 Enterprise-grade (Azure),+2 Basic (authentication),+2 Basic (authentication)
+Compliance,+4 Enterprise compliance,+2 Basic compliance,+4 Enterprise compliance,+2 Basic compliance,+2 Basic compliance
+Learning Curve,+2 Moderate (AWS),+4 Easy (YAML),+2 Moderate (Azure),-2 Steep (Ruby),-2 Steep (HCL)
+Documentation,+4 Excellent (AWS),+3 Good (comprehensive),+4 Excellent (Azure),+3 Good (comprehensive),+3 Good (comprehensive)
+Community Support,+3 Good (AWS community),+4 Excellent (large community),+3 Good (Azure community),+3 Good (community),+4 Excellent (large community)
+API Access,+4 REST API + SDKs,+3 Command line,+4 REST API + SDKs,+3 Command line,+3 Command line
+Integration,+3 AWS ecosystem,+4 Multiple platforms,+3 Azure ecosystem,+4 Multiple platforms,+4 Multiple platforms
+Monitoring,+4 CloudWatch integration,+2 Basic (logging),+4 Azure Monitor integration,+2 Basic (logging),+2 Basic (logging)
+Strengths,+4 AWS integration managed service,+4 Agentless configuration management,+4 Azure integration managed service,+4 Configuration management,+4 Multi-cloud infrastructure
+Weaknesses,-3 AWS lock-in,-2 Basic infrastructure features,-3 Azure lock-in,-2 Complex setup,-2 Complex setup
+Best For,+4 AWS shops managed IaC,+4 Configuration management,+4 Azure shops managed IaC,+4 Configuration management,+4 Multi-cloud infrastructure

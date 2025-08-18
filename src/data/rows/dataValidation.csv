@@ -1,0 +1,26 @@
+Feature,Deequ,Great Expectations,Pydantic
+Platform Type,+4 Data quality library,+4 Data validation framework,+3 Type validation library
+Deployment Model,+3 On-premise + cloud,+4 Python environment,+4 Python environment
+License,+5 Apache 2.0 (free),+5 Apache 2.0 (free),+5 MIT (free)
+Programming Language,+4 Scala, Python,+4 Python,+4 Python
+Cost Model,+5 Free + infrastructure,+5 Free (open source),+5 Free (open source)
+Data Sources,+3 Spark DataFrames,+4 Multiple sources,+3 Python objects
+Data Validation,+4 Advanced (statistical),+4 Advanced (expectations),+2 Basic (type validation)
+Data Quality Assessment,+4 Advanced (comprehensive),+3 Good (validation),+2 Basic (type checking)
+Statistical Validation,+4 Advanced (comprehensive),+3 Good (statistical),-2 No (type only)
+Schema Validation,+4 Advanced (comprehensive),+3 Good (schema),+4 Advanced (type schema)
+Real-time Validation,+4 Yes (streaming),-2 No (batch),+4 Yes (runtime)
+Batch Validation,+4 Yes (batch),+4 Yes (batch),+4 Yes (runtime)
+Performance,+3 Good (Spark-based),+3 Good (Python-based),+4 Excellent (runtime)
+Scalability,+3 Good (Spark scaling),+2 Limited (Python),+4 Excellent (runtime)
+API Access,+3 Spark API,+4 Python API,+4 Python API
+Integration,+3 Spark ecosystem,+4 Python ecosystem,+4 Python ecosystem
+Security,+2 Basic (Spark),+2 Basic (Python),+2 Basic (Python)
+Compliance,+2 Basic compliance,+2 Basic compliance,+2 Basic compliance
+Learning Curve,+2 Moderate (Spark),+2 Moderate (Python),+4 Easy (Python)
+Documentation,+3 Good (comprehensive),+3 Good (comprehensive),+4 Excellent (comprehensive)
+Community Support,+3 Good (Spark community),+3 Good (Python community),+4 Excellent (Python community)
+Monitoring,+2 Basic (Spark),+2 Basic (Python),+2 Basic (Python)
+Strengths,+4 Spark integration data quality,+4 Python integration data validation,+4 Python integration type validation
+Weaknesses,-2 Spark dependency,-2 Basic features,-2 Type validation only
+Best For,+4 Spark ecosystem data quality,+4 Python data validation,+4 Python type validation

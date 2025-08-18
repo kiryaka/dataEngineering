@@ -1,0 +1,24 @@
+Feature,Apache Flume,Apache Oozie,Apache Sqoop,Apache Storm
+Platform Type,+3 Data ingestion,+3 Workflow orchestration,+3 Data transfer,+4 Stream processing
+Processing Model,+3 Event-driven ingestion,+2 Workflow coordination,+3 ETL data transfer,+5 Real-time streaming
+Deployment Model,+3 Distributed agents,+2 Centralized server,+2 Client-server,+4 Distributed cluster
+License,+5 Apache 2.0 (free),+5 Apache 2.0 (free),+5 Apache 2.0 (free),+5 Apache 2.0 (free)
+Data Sources,+3 Multiple sources (logs, events),+3 Hadoop ecosystem,+3 Relational databases,+4 Streaming sources
+Data Sinks,+3 HDFS, HBase, Kafka,+3 Hadoop ecosystem,+3 HDFS, HBase, Kafka,+4 Streaming sinks
+Scalability,+4 Horizontal scaling (agents),+2 Centralized (limited),+2 Client-based (limited),+4 Horizontal scaling (workers)
+Performance,+3 Good (event streaming),+2 Good (workflow overhead),+3 Good (batch transfer),+5 Excellent (real-time)
+Fault Tolerance,+3 Good (agent reliability),+3 Good (workflow recovery),+3 Good (transfer reliability),+5 Excellent (streaming)
+Programming Model,+2 Configuration-based,+1 Workflow XML,+3 Command-line,-2 Java/Clojure
+Real-time Processing,+4 Yes (event streaming),-2 No (batch workflows),-2 No (batch transfer),+5 Yes (real-time streaming)
+Batch Processing,+3 Yes (batch sinks),+3 Yes (batch workflows),+3 Yes (batch transfer),+2 Limited (micro-batching)
+Data Transformation,+1 Limited (basic routing),+2 Workflow-based,+3 ETL transformations,+1 Limited (streaming)
+Monitoring,+3 Agent monitoring,+3 Workflow monitoring,+3 Transfer monitoring,+4 Stream monitoring
+Integration,+4 Hadoop ecosystem,+4 Hadoop ecosystem,+4 Hadoop ecosystem,+3 Streaming ecosystem
+Cost,+5 Free + infrastructure,+5 Free + infrastructure,+5 Free + infrastructure,+5 Free + infrastructure
+Learning Curve,+2 Moderate (configuration),+2 Moderate (workflow),+3 Easy (command-line),-3 Steep (streaming)
+Data Volume,+3 Medium to large,+3 Medium to large,+3 Medium to large,+4 Large (streaming)
+Latency,+3 Low (event streaming),-2 High (workflow overhead),-2 High (batch transfer),+5 Very low (real-time)
+Reliability,+3 Good (agent-based),+3 Good (workflow-based),+3 Good (transfer-based),+5 Excellent (streaming)
+Strengths,+3 Reliable data ingestion Hadoop integration,+3 Workflow orchestration Hadoop integration,+3 Simple data transfer Hadoop integration,+5 High-performance real-time streaming
+Weaknesses,-2 Limited transformation capabilities,-2 Complex workflow management,-2 Limited transformation capabilities,-3 Complex streaming setup
+Best For,+3 Data ingestion log collection,+3 Workflow orchestration Hadoop jobs,+3 Data transfer database integration,+5 Real-time stream processing

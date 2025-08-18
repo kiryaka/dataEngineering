@@ -1,0 +1,27 @@
+Feature,IBM Db2,Microsoft SQL Server,MySQL,Oracle Database,PostgreSQL
+Platform Type,+4 Enterprise database,+4 Enterprise database,+3 Relational database,+4 Enterprise database,+3 Relational database
+Deployment Model,+4 On-premise + cloud,+4 On-premise + cloud,+3 On-premise + cloud,+4 On-premise + cloud,+3 On-premise + cloud
+License,-2 Proprietary (enterprise),-2 Proprietary (Microsoft),+5 Open source (GPL),-2 Proprietary (enterprise),+5 Open source (PostgreSQL)
+Cost Model,-4 Very expensive (enterprise),-3 Expensive (Microsoft),+5 Free + infrastructure,-4 Very expensive (enterprise),+5 Free + infrastructure
+ACID Compliance,+4 Full ACID,+4 Full ACID,+4 Full ACID,+4 Full ACID,+4 Full ACID
+Performance,+4 Excellent (enterprise),+4 Excellent (enterprise),+3 Good (optimized),+4 Excellent (enterprise),+3 Good (optimized)
+Scalability,+4 Excellent (enterprise),+4 Excellent (enterprise),+3 Good (horizontal scaling),+4 Excellent (enterprise),+3 Good (horizontal scaling)
+High Availability,+4 Advanced (enterprise),+4 Advanced (enterprise),+2 Basic (replication),+4 Advanced (enterprise),+4 Advanced (replication)
+Backup & Recovery,+4 Advanced (enterprise),+4 Advanced (enterprise),+2 Basic (manual),+4 Advanced (enterprise),+4 Advanced (automated)
+Security,+4 Enterprise security,+4 Enterprise security,+2 Basic (authentication),+4 Enterprise security,+4 Advanced (authentication)
+Compliance,+4 Enterprise compliance,+4 Enterprise compliance,+2 Basic compliance,+4 Enterprise compliance,+2 Basic compliance
+SQL Standards,+4 ANSI SQL compliant,+4 ANSI SQL compliant,+4 ANSI SQL compliant,+4 ANSI SQL compliant,+4 ANSI SQL compliant
+Stored Procedures,+4 Advanced (PL/SQL),+4 Advanced (T-SQL),+2 Basic (MySQL),+4 Advanced (PL/SQL),+4 Advanced (PL/pgSQL)
+Triggers,+4 Advanced (comprehensive),+4 Advanced (comprehensive),+2 Basic (limited),+4 Advanced (comprehensive),+4 Advanced (comprehensive)
+Views,+4 Advanced (materialized),+4 Advanced (materialized),+2 Basic (simple),+4 Advanced (materialized),+4 Advanced (materialized)
+Indexing,+4 Advanced (multiple types),+4 Advanced (multiple types),+2 Basic (B-tree),+4 Advanced (multiple types),+4 Advanced (multiple types)
+Partitioning,+4 Advanced (automated),+4 Advanced (automated),+2 Basic (manual),+4 Advanced (automated),+4 Advanced (automated)
+API Access,+4 SQL + APIs,+4 SQL + APIs,+4 SQL + APIs,+4 SQL + APIs,+4 SQL + APIs
+Integration,+4 Enterprise systems,+3 Microsoft ecosystem,+4 Multiple platforms,+4 Enterprise systems,+4 Multiple platforms
+Learning Curve,-3 Steep (enterprise),-3 Steep (enterprise),+2 Moderate (SQL),-3 Steep (enterprise),+2 Moderate (SQL)
+Documentation,+4 Excellent (enterprise),+4 Excellent (Microsoft),+4 Excellent (comprehensive),+4 Excellent (enterprise),+4 Excellent (comprehensive)
+Community Support,+2 Limited (enterprise),+3 Good (Microsoft),+4 Excellent (large community),+2 Limited (enterprise),+4 Excellent (large community)
+Monitoring,+4 Advanced (enterprise),+4 Advanced (enterprise),+2 Basic (slow query log),+4 Advanced (enterprise),+4 Advanced (pg_stat)
+Strengths,+4 Enterprise features high performance,+4 Microsoft integration,+4 Open source popular,+4 Enterprise features high performance,+4 Open source advanced features
+Weaknesses,-4 Very expensive vendor lock-in,-3 Expensive Microsoft lock-in,-2 Limited advanced features,-4 Very expensive vendor lock-in,-2 Complex setup
+Best For,+4 Enterprise relational database,+4 Microsoft shops relational database,+4 Open source relational database,+4 Enterprise relational database,+4 Open source advanced relational database

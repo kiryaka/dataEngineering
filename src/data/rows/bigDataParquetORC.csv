@@ -1,0 +1,22 @@
+Feature,Apache ORC,Apache Parquet,Arrow,Avro
+File Format,+4 Columnar storage format,+4 Columnar storage format,+4 In-memory columnar,+2 Row-based serialization
+Compression,+5 Excellent (multiple algorithms),+5 Excellent (multiple algorithms),+3 Good (compression support),+3 Good (compression support)
+Schema Evolution,+3 Good (schema evolution),+3 Good (schema evolution),+1 Limited (fixed schema),+5 Excellent (schema evolution)
+Performance,+5 Excellent (columnar compression),+5 Excellent (columnar compression),+5 Excellent (in-memory),+3 Good (row-based)
+Storage Efficiency,+5 Very high (columnar + compression),+5 Very high (columnar + compression),+4 High (in-memory),+2 Moderate (row-based)
+Query Performance,+5 Excellent (columnar access),+5 Excellent (columnar access),+5 Excellent (vectorized),+3 Good (row-based)
+Language Support,+3 Java, Python, C++,+4 Multiple languages,+4 Multiple languages,+4 Multiple languages
+Ecosystem Integration,+5 Excellent (Hadoop ecosystem),+5 Excellent (Hadoop ecosystem),+3 Good (data science),+3 Good (Hadoop ecosystem)
+Random Access,+3 Good (columnar access),+3 Good (columnar access),+5 Excellent (in-memory),-2 Poor (row-based)
+Sequential Access,+5 Excellent (columnar streaming),+5 Excellent (columnar streaming),+5 Excellent (in-memory),+3 Good (row-based)
+Metadata Storage,+4 Embedded metadata,+4 Embedded metadata,+3 Schema metadata,+3 Schema registry
+Data Types,+4 Rich type system,+4 Rich type system,+4 Rich type system,+4 Rich type system
+Null Handling,+5 Excellent (null-aware),+5 Excellent (null-aware),+3 Good (null support),+3 Good (null support)
+Nested Data,+5 Excellent (complex types),+5 Excellent (complex types),+5 Excellent (complex types),+5 Excellent (complex types)
+Partitioning,+5 Excellent (partition pruning),+5 Excellent (partition pruning),+3 Good (partitioning),+3 Good (partitioning)
+Indexing,+4 Column-level statistics,+4 Column-level statistics,+1 Limited (in-memory),+1 Limited (row-based)
+Tooling,+5 Excellent (Hadoop tools),+5 Excellent (Hadoop tools),+3 Good (data science),+3 Good (Hadoop tools)
+Cloud Integration,+5 Excellent (cloud storage),+5 Excellent (cloud storage),+3 Good (cloud compute),+3 Good (cloud storage)
+Strengths,+5 Excellent compression columnar performance,+5 Excellent compression columnar performance,+4 High-performance in-memory processing,+4 Excellent schema evolution flexibility
+Weaknesses,-2 Limited schema evolution,-2 Limited schema evolution,-2 Limited persistence,-2 Limited query performance
+Best For,+5 Data warehousing analytics,+5 Data warehousing analytics,+4 In-memory data processing,+4 Schema evolution data exchange

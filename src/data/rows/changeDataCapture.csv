@@ -1,0 +1,22 @@
+Feature,AWS DMS,Confluent Connect,Debezium,Oracle GoldenGate
+Platform Type,+4 Cloud migration service,+4 Streaming platform,+4 Open-source CDC,+4 Enterprise CDC
+Deployment Model,+4 AWS cloud service,+3 Self-hosted + cloud,+3 Self-hosted + cloud,+3 On-premise + cloud
+License,-2 Pay-per-use,+5 Apache 2.0 (free),+5 Apache 2.0 (free),-3 Proprietary (enterprise)
+Supported Databases,+3 Multiple RDS + Aurora,+4 Multiple databases,+4 Multiple databases,+3 Oracle + enterprise
+Real-time Processing,+4 Yes (continuous replication),+5 Yes (streaming),+5 Yes (streaming),+5 Yes (real-time)
+Latency,+4 Low (cloud-optimized),+5 Very low (streaming),+5 Very low (streaming),+5 Very low (optimized)
+Scalability,+4 Managed (auto-scaling),+4 Horizontal scaling,+4 Horizontal scaling,+4 Enterprise scaling
+Fault Tolerance,+4 High (AWS managed),+4 High (Kafka-based),+4 High (Kafka-based),+4 High (enterprise)
+Data Transformation,+1 Limited (basic mapping),+3 Good (Kafka Connect),+3 Good (Kafka Connect),+4 Advanced (enterprise)
+Monitoring,+4 AWS CloudWatch,+4 Confluent Control Center,+2 Basic monitoring,+4 Enterprise monitoring
+Cost,-2 Pay-per-use + data transfer,+4 Free + infrastructure,+5 Free + infrastructure,-4 Expensive licensing
+Learning Curve,+2 Moderate (AWS),-3 Steep (Kafka),-3 Steep (Kafka),-3 Steep (enterprise)
+Integration,+4 AWS ecosystem,+4 Kafka ecosystem,+4 Kafka ecosystem,+3 Enterprise ecosystem
+Schema Evolution,+1 Limited support,+5 Excellent (Schema Registry),+5 Excellent (Schema Registry),+4 Advanced support
+Data Validation,+2 Basic validation,+4 Advanced validation,+4 Advanced validation,+4 Enterprise validation
+Performance Impact,+4 Minimal (read replicas),+4 Minimal (log-based),+4 Minimal (log-based),+4 Minimal (log-based)
+Security,+4 Encryption + IAM,+4 Encryption + authentication,+4 Encryption + authentication,+5 Enterprise security
+Backup & Recovery,+4 AWS managed,+2 Manual configuration,+2 Manual configuration,+4 Enterprise managed
+Strengths,+4 AWS managed service simple setup,+4 Open source streaming platform,+4 Open source streaming platform,+4 Enterprise-grade comprehensive
+Weaknesses,-3 AWS lock-in limited customization,-3 Complex Kafka setup,-3 Complex Kafka setup,-3 Expensive vendor lock-in
+Best For,+4 AWS cloud migrations,+4 Streaming data pipelines,+4 Open source streaming,+4 Enterprise Oracle environments

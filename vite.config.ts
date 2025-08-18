@@ -6,6 +6,20 @@ import yaml from '@rollup/plugin-yaml'
 export default defineConfig({
   plugins: [
     react(),
-    yaml()
+    yaml(),
+    {
+      name: 'csv-loader',
+      transform(code, id) {
+        if (id.endsWith('.csv')) {
+          return {
+            code: `export default ${JSON.stringify(code)};`,
+            map: null
+          }
+        }
+      }
+    }
   ],
+  define: {
+    global: 'globalThis',
+  },
 })

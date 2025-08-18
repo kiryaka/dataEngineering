@@ -1,0 +1,24 @@
+Feature,AWS IAM,Google Cloud IAM,Keycloak,Microsoft Azure AD,Okta
+Platform Type,+4 Cloud IAM service,+4 Cloud IAM service,+4 Open source IAM,+4 Cloud IAM service,+4 Cloud identity platform
+Deployment Model,+4 Cloud (AWS),+4 Cloud (Google),+3 On-premise + cloud,+4 Cloud (Microsoft),+4 Cloud (SaaS)
+License,-2 Proprietary (AWS),-2 Proprietary (Google),+5 Apache 2.0 (free),-2 Proprietary (Microsoft),-2 Proprietary (subscription)
+Cost Model,-2 Pay-per-use + compute,-2 Pay-per-use + compute,+5 Free + infrastructure,-2 Pay-per-use + licenses,-2 Pay-per-use + licenses
+Authentication Methods,+4 Multiple (MFA, SSO),+4 Multiple (MFA, SSO),+4 Multiple (MFA, SSO),+4 Multiple (MFA, SSO),+4 Multiple (MFA, SSO)
+Authorization,+4 Role-based access control,+4 Role-based access control,+4 Role-based access control,+4 Role-based access control,+4 Role-based access control
+Single Sign-On,+4 Yes (SAML, OIDC),+4 Yes (SAML, OIDC),+4 Yes (SAML, OIDC),+4 Yes (SAML, OIDC),+4 Yes (SAML, OIDC)
+Multi-factor Authentication,+4 Advanced (hardware, software),+4 Advanced (hardware, software),+4 Advanced (hardware, software),+4 Advanced (hardware, software),+4 Advanced (hardware, software)
+User Provisioning,+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (automated)
+Directory Services,+2 Basic (users, groups),+2 Basic (users, groups),+4 Advanced (LDAP),+4 Advanced (Active Directory),+4 Advanced (comprehensive)
+API Access,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs
+Integration,+3 AWS ecosystem,+3 Google Cloud ecosystem,+4 Multiple platforms,+3 Microsoft ecosystem,+4 Multiple platforms
+Security,+4 Enterprise-grade (AWS),+4 Enterprise-grade (Google),+4 Enterprise-grade (open source),+4 Enterprise-grade (Microsoft),+4 Enterprise-grade (cloud)
+Compliance,+4 SOC, PCI, HIPAA, FedRAMP,+4 SOC, PCI, HIPAA, FedRAMP,+4 SOC, PCI, HIPAA, FedRAMP,+4 SOC, PCI, HIPAA, FedRAMP,+4 SOC, PCI, HIPAA, FedRAMP
+Scalability,+4 Excellent (managed),+4 Excellent (managed),+3 Good (horizontal scaling),+4 Excellent (managed),+4 Excellent (managed)
+Performance,+4 Excellent (optimized),+4 Excellent (optimized),+3 Good (distributed),+4 Excellent (optimized),+4 Excellent (optimized)
+Learning Curve,+2 Moderate (AWS),+2 Moderate (Google),-2 Steep (open source),+2 Moderate (Microsoft),+2 Moderate (comprehensive)
+Documentation,+4 Excellent (AWS),+4 Excellent (Google),+3 Good (comprehensive),+4 Excellent (Microsoft),+3 Good (comprehensive)
+Community Support,+3 Good (AWS community),+3 Good (Google community),+3 Good (open source),+3 Good (Microsoft),+3 Good (user community)
+Monitoring,+4 CloudWatch integration,+4 Google Cloud monitoring,+2 Basic monitoring,+4 Azure Monitor integration,+4 Advanced monitoring
+Strengths,+4 AWS integration managed service,+4 Google Cloud integration managed service,+4 Open source comprehensive,+4 Microsoft integration managed service,+4 Comprehensive identity platform
+Weaknesses,-3 AWS lock-in,-3 Google Cloud lock-in,-2 Complex setup,-3 Microsoft lock-in,-3 Expensive vendor lock-in
+Best For,+4 AWS shops managed IAM,+4 Google Cloud shops managed IAM,+4 Open source IAM,+4 Microsoft shops managed IAM,+4 Comprehensive identity management

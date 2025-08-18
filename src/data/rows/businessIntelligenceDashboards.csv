@@ -1,0 +1,20 @@
+Feature,Looker,MicroStrategy,Power BI,QlikView/Qlik Sense,Tableau
+Dashboard Type,+4 Web-based dashboards,+4 Enterprise dashboards,+4 Microsoft ecosystem dashboards,+4 Associative dashboards,+4 Visualization dashboards
+Deployment Model,+4 Cloud SaaS + on-premise,+3 On-premise + cloud,+4 Cloud SaaS + on-premise,+3 On-premise + cloud,+4 Cloud SaaS + on-premise
+License,-2 Subscription-based,-3 Enterprise licensing,-2 Microsoft 365 + standalone,-3 Enterprise licensing,-2 Subscription-based
+Dashboard Creation,+3 LookML + visual editor,+4 Enterprise designer,+3 Power BI Desktop,+4 Associative designer,+4 Visual designer
+Real-time Updates,+4 Yes (live connections),+4 Yes (real-time refresh),+4 Yes (DirectQuery),+4 Yes (in-memory),+4 Yes (live connections)
+Interactive Features,+3 Drill-down, filtering,+5 Advanced interactivity,+3 Microsoft ecosystem,+5 Associative exploration,+5 Advanced visualization
+Mobile Responsiveness,+5 Excellent (responsive design),+3 Good (mobile apps),+3 Good (Power BI mobile),+3 Good (mobile apps),+3 Good (mobile apps)
+Collaboration,+5 Excellent (cloud-based sharing),+3 Good (enterprise sharing),+5 Excellent (Microsoft 365),+3 Good (enterprise sharing),+3 Good (cloud-based sharing)
+Security,+4 Row-level security,+5 Enterprise security,+4 Microsoft security,+5 Enterprise security,+4 Enterprise security
+Performance,+3 Good (cloud-optimized),+5 Excellent (enterprise),+3 Good (Microsoft optimized),+5 Excellent (in-memory),+3 Good (cloud-optimized)
+Data Refresh,+4 Automated scheduling,+4 Enterprise scheduling,+4 Power BI service,+4 Enterprise scheduling,+4 Automated scheduling
+Customization,+3 Good (LookML),+5 Excellent (enterprise),+3 Good (DAX),+5 Excellent (scripting),+3 Good (calculated fields)
+Embedding,+5 Excellent (embedded dashboards),+3 Good (enterprise embedding),+3 Good (Power BI embedded),+3 Good (enterprise embedding),+3 Good (embedded)
+API Access,+5 Excellent (REST APIs),+3 Good (enterprise APIs),+3 Good (Power BI APIs),+3 Good (enterprise APIs),+3 Good (REST APIs)
+Export Options,+3 PDF, Excel, CSV,+4 Enterprise export,+3 Microsoft export,+4 Enterprise export,+3 Multiple formats
+Alerting,+3 Yes (data alerts),+4 Enterprise alerting,+3 Yes (Power BI alerts),+4 Enterprise alerting,+3 Yes (subscriptions)
+Strengths,+4 Modern cloud-native responsive design,+5 Enterprise-grade comprehensive dashboards,+4 Microsoft ecosystem integration,+5 Associative data exploration,+5 Excellent visualization capabilities
+Weaknesses,-3 Vendor lock-in limited customization,-3 Expensive complex enterprise setup,-3 Microsoft ecosystem dependency,-3 Expensive complex setup,-3 Expensive limited data modeling
+Best For,+4 Modern cloud-first organizations,+4 Enterprise organizations comprehensive dashboards,+4 Microsoft ecosystem organizations,+4 Self-service analytics enterprises,+4 Visualization-focused organizations

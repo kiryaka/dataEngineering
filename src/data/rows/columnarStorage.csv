@@ -1,0 +1,23 @@
+Feature,Amazon Redshift,Apache Druid,ClickHouse,Google BigQuery,Snowflake
+Platform Type,+5 Cloud data warehouse,+4 Real-time analytics database,+4 Columnar database,+5 Cloud data warehouse,+5 Cloud data warehouse
+Deployment Model,+4 Cloud (AWS),+3 On-premise + cloud,+3 On-premise + cloud,+4 Cloud (GCP),+4 Cloud (multi-cloud)
+License,-2 Proprietary (AWS),+5 Apache 2.0 (free),+5 Apache 2.0 (free),-2 Proprietary (Google),-3 Proprietary (enterprise)
+Query Language,+4 SQL (PostgreSQL compatible),+3 SQL (custom dialect),+3 SQL (custom dialect),+3 SQL (BigQuery dialect),+5 SQL (ANSI compatible)
+Real-time Analytics,-2 No (batch processing),+5 Yes (streaming ingestion),+5 Yes (real-time queries),-2 No (batch processing),+4 Yes (streaming)
+Data Volume,+5 Very large (petabytes),+5 Very large (petabytes),+5 Very large (petabytes),+5 Very large (petabytes),+5 Very large (petabytes)
+Performance,+5 Excellent (columnar + compression),+5 Excellent (columnar + indexing),+5 Excellent (columnar + vectorization),+5 Excellent (distributed),+5 Excellent (distributed)
+Cost Model,-2 Pay-per-use + storage,+4 Free + infrastructure,+4 Free + infrastructure,-2 Pay-per-use + storage,-3 Pay-per-use + storage
+Scalability,+4 High (auto-scaling),+4 High (horizontal scaling),+4 High (horizontal scaling),+5 Very high (managed),+5 Very high (auto-scaling)
+Compression,+5 Excellent (columnar compression),+5 Excellent (columnar compression),+5 Excellent (columnar compression),+5 Excellent (columnar compression),+5 Excellent (columnar compression)
+Indexing,+4 Automatic indexing,+4 Advanced indexing,+4 Advanced indexing,+4 Automatic indexing,+4 Automatic indexing
+Partitioning,+4 Automatic partitioning,+2 Manual partitioning,+2 Manual partitioning,+4 Automatic partitioning,+4 Automatic partitioning
+Security,+4 Encryption + IAM,+2 Basic security,+2 Basic security,+4 Encryption + Cloud IAM,+5 Encryption + enterprise security
+Monitoring,+4 CloudWatch integration,+2 Basic monitoring,+2 Basic monitoring,+4 Cloud Monitoring integration,+4 Enterprise monitoring
+Backup & Recovery,+4 Automatic backups,+2 Manual configuration,+2 Manual configuration,+4 Automatic backups,+4 Automatic backups
+Data Types,+4 Rich SQL types,+4 Rich SQL types,+4 Rich SQL types,+4 Rich SQL types,+4 Rich SQL types
+Integration,+4 AWS ecosystem,+3 Open source ecosystem,+3 Open source ecosystem,+4 Google Cloud ecosystem,+5 Multi-cloud ecosystem
+API Access,+4 REST API + SDKs,+3 REST API,+3 REST API,+4 REST API + SDKs,+4 REST API + SDKs
+Compliance,+4 SOC, PCI, HIPAA, FedRAMP,+1 Basic compliance,+1 Basic compliance,+4 SOC, PCI, HIPAA, FedRAMP,+4 SOC, PCI, HIPAA, FedRAMP
+Strengths,+4 AWS integration managed service,+4 Real-time analytics open source,+4 High performance open source,+4 Google Cloud integration managed service,+5 Multi-cloud managed service
+Weaknesses,-3 AWS lock-in,-3 Complex setup,-3 Complex setup,-3 Google Cloud lock-in,-3 Expensive vendor lock-in
+Best For,+4 AWS shops data warehouse,+4 Real-time analytics open source,+4 High performance analytics,+4 Google Cloud shops data warehouse,+5 Multi-cloud data warehouse

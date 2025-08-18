@@ -1,0 +1,27 @@
+Feature,DataCleaner,Pandas Profiling,Sweetviz
+Platform Type,+4 Data quality platform,+3 Python profiling library,+3 Python profiling library
+Deployment Model,+3 On-premise + cloud,+4 Python environment,+4 Python environment
+License,+5 Apache 2.0 (free),+5 MIT (free),+5 MIT (free)
+Programming Language,+3 Java,+4 Python,+4 Python
+Cost Model,+5 Free + infrastructure,+5 Free (open source),+5 Free (open source)
+Data Sources,+4 Multiple databases, APIs,+3 Pandas DataFrames,+3 Pandas DataFrames
+Statistical Analysis,+4 Advanced (comprehensive),+3 Good (basic),+3 Good (basic)
+Data Quality Assessment,+4 Advanced (comprehensive),+2 Basic (statistics),+2 Basic (statistics)
+Visualization,+3 Good (web-based),+3 Good (matplotlib),+4 Excellent (beautiful)
+Report Generation,+4 Advanced (comprehensive),+3 Good (HTML reports),+4 Excellent (beautiful reports)
+Data Types,+4 Multiple formats,+3 CSV, Excel, JSON,+3 CSV, Excel, JSON
+Missing Value Analysis,+4 Advanced (comprehensive),+3 Good (basic),+3 Good (basic)
+Outlier Detection,+4 Advanced (statistical),+2 Basic (statistical),+2 Basic (statistical)
+Data Distribution Analysis,+4 Advanced (comprehensive),+3 Good (basic),+3 Good (basic)
+Correlation Analysis,+4 Advanced (comprehensive),+3 Good (basic),+3 Good (basic)
+Data Validation,+4 Advanced (rules-based),+2 Basic (statistical),+2 Basic (statistical)
+Performance,+3 Good (Java-based),+3 Good (Python-based),+3 Good (Python-based)
+Scalability,+3 Good (distributed),+2 Limited (memory-based),+2 Limited (memory-based)
+Learning Curve,+2 Moderate (Java),+4 Easy (Python),+4 Easy (Python)
+Integration,+3 Java ecosystem,+4 Python ecosystem,+4 Python ecosystem
+API Access,+2 Basic APIs,+4 Python API,+4 Python API
+Documentation,+3 Good (comprehensive),+3 Good (comprehensive),+3 Good (comprehensive)
+Community Support,+3 Good (open source),+4 Excellent (Python community),+3 Good (Python community)
+Strengths,+4 Open source comprehensive,+4 Python integration easy to use,+4 Python integration beautiful reports
+Weaknesses,-2 Java dependency,-2 Basic features,-2 Basic features
+Best For,+4 Java applications comprehensive profiling,+4 Python data analysis,+4 Python beautiful reports

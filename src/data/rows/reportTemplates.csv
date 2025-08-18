@@ -1,0 +1,22 @@
+Feature,Adobe InDesign,HTML/CSS,LaTeX,Markdown,Microsoft Word
+Platform Type,+4 Professional design software,+3 Web markup language,+4 Document preparation system,+2 Markup language,+3 Word processor
+Deployment Model,+2 Desktop application,+4 Web browser,+2 Desktop application,+3 Text editor,+2 Desktop application
+License,-3 Proprietary (Adobe),+5 Open source,+5 Open source (LPPL),+5 Open source,-3 Proprietary (Microsoft)
+Cost Model,-4 Expensive (subscription),+5 Free (open source),+5 Free (open source),+5 Free (open source),-4 Expensive (subscription)
+Layout Control,+5 Advanced (professional),+4 Advanced (CSS),+5 Advanced (LaTeX),+2 Basic (markdown),+4 Advanced (WYSIWYG)
+Typography,+5 Advanced (professional),+4 Advanced (web fonts),+5 Advanced (LaTeX),+2 Basic (limited),+4 Advanced (Word fonts)
+Graphics Support,+5 Advanced (vector, raster),+4 Advanced (web graphics),+4 Advanced (LaTeX graphics),+2 Basic (images),+4 Advanced (Word graphics)
+Templates,+5 Advanced (professional),+4 Advanced (CSS frameworks),+4 Advanced (LaTeX packages),+2 Basic (markdown),+4 Advanced (Word templates)
+Output Formats,+4 PDF, print, digital,+4 HTML, web,+4 PDF, print,+3 HTML, markdown,+4 PDF, Word, HTML
+Collaboration,+2 Basic (file sharing),+4 Advanced (version control),+2 Basic (file sharing),+4 Advanced (version control),+4 Advanced (Word online)
+Version Control,-2 Poor (binary),+5 Excellent (text-based),+3 Good (text-based),+5 Excellent (text-based),-2 Poor (binary)
+Cross-platform Support,+3 Good (Mac, Windows),+5 Excellent (web),+3 Good (cross-platform),+5 Excellent (universal),+3 Good (Mac, Windows)
+Learning Curve,-3 Steep (professional),+2 Moderate (web),-3 Steep (LaTeX),+4 Easy (simple),+4 Easy (familiar)
+Documentation,+4 Excellent (Adobe),+5 Excellent (web docs),+3 Good (LaTeX docs),+5 Excellent (comprehensive),+4 Excellent (Microsoft)
+Community Support,+3 Good (design community),+5 Excellent (web community),+3 Good (academic),+5 Excellent (developer),+3 Good (Microsoft)
+Automation,+2 Basic (scripts),+4 Advanced (JavaScript),+4 Advanced (LaTeX macros),+2 Basic (scripts),+2 Basic (macros)
+Accessibility,+3 Good (professional),+5 Excellent (web standards),+3 Good (LaTeX),+3 Good (markdown),+3 Good (Word)
+Mobile Support,-2 Poor (desktop only),+5 Excellent (responsive),-2 Poor (desktop only),+5 Excellent (mobile),+3 Good (mobile apps)
+Strengths,+5 Professional design layout,+4 Web-based flexible,+4 Academic publishing,+3 Simple markdown,+4 User-friendly word processing
+Weaknesses,-3 Expensive complex setup,-2 Basic formatting,-3 Complex setup,-2 Basic formatting,-3 Expensive vendor lock-in
+Best For,+5 Professional design layout,+4 Web-based reports,+4 Academic publishing,+3 Simple documentation,+4 User-friendly word processing

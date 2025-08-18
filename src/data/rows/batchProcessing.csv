@@ -1,0 +1,24 @@
+Feature,Apache Airflow,Apache NiFi,Apache Spark,Informatica PowerCenter,Talend
+Platform Type,+4 Workflow orchestration,+3 Data flow automation,+5 Distributed computing,+4 Enterprise ETL platform,+4 Data integration platform
+Processing Model,+3 Task orchestration,+3 Flow-based processing,+5 In-memory distributed,+4 ETL pipeline,+4 ETL pipeline
+Deployment Model,+3 Self-hosted + cloud,+3 Self-hosted + cloud,+4 Cluster-based,+3 On-premise + cloud,+3 On-premise + cloud
+License,+5 Apache 2.0 (free),+5 Apache 2.0 (free),+5 Apache 2.0 (free),-3 Proprietary (enterprise),-3 Proprietary (enterprise)
+Data Processing,+3 Task-based workflows,+3 Flow-based processing,+5 In-memory distributed,+4 ETL processing,+4 ETL processing
+Scalability,+4 Horizontal scaling,+4 Horizontal scaling,+5 Massive scale (1000s nodes),+4 Enterprise scaling,+4 Enterprise scaling
+Performance,+3 Good (orchestration overhead),+3 Good (flow overhead),+5 Excellent (in-memory),+3 Good (ETL optimized),+3 Good (ETL optimized)
+Memory Usage,+4 Low (orchestration),+3 Moderate (flow state),-2 High (in-memory),+3 Moderate (ETL),+3 Moderate (ETL)
+Fault Tolerance,+4 Retry mechanisms,+3 Error routing,+5 Excellent (RDD lineage),+4 Enterprise fault tolerance,+4 Enterprise fault tolerance
+Programming Model,-2 Python DAGs,+4 Visual designer,+3 Java/Scala/Python,+4 Visual designer,+4 Visual designer
+Data Sources,+4 200+ connectors,+4 200+ processors,+4 Multiple formats,+4 Enterprise connectors,+4 Enterprise connectors
+Data Sinks,+4 200+ connectors,+4 200+ processors,+4 Multiple formats,+4 Enterprise connectors,+4 Enterprise connectors
+Transformation Capabilities,+1 Limited (task-based),+3 Good (processors),+5 Excellent (DataFrames),+4 Advanced (mapping),+4 Advanced (mapping)
+Monitoring,+3 Dashboard + logs,+4 Real-time monitoring,+4 Spark UI + metrics,+4 Enterprise monitoring,+4 Enterprise monitoring
+Cost,+5 Free + infrastructure,+5 Free + infrastructure,+4 Free + cluster,-4 Expensive licensing,-4 Expensive licensing
+Learning Curve,-3 Steep (Python + DAGs),+2 Moderate (visual),-3 Steep (distributed computing),-3 Steep (enterprise),+2 Moderate (visual)
+Real-time Integration,+1 Limited (batch focus),+5 Excellent (real-time),+4 Structured streaming,+3 Real-time ETL,+3 Real-time ETL
+Batch Optimization,+3 Task-level optimization,+3 Flow optimization,+5 Spark optimization,+4 ETL optimization,+4 ETL optimization
+Error Handling,+4 Retry + alerting,+3 Error routing,+4 Automatic recovery,+4 Enterprise error handling,+4 Enterprise error handling
+Resource Management,+3 Task-level resources,+3 Flow-level resources,+4 Cluster resource management,+4 Enterprise resource management,+4 Enterprise resource management
+Strengths,+4 Flexible workflow orchestration open source,+4 Real-time data flow visual design,+5 High-performance distributed processing,+4 Enterprise-grade comprehensive ETL,+4 Visual design enterprise features
+Weaknesses,-2 Complex setup orchestration overhead,-2 Limited transformation capabilities,-3 Complex distributed setup,-3 Expensive vendor lock-in,-3 Expensive vendor lock-in
+Best For,+4 Workflow orchestration task scheduling,+4 Real-time data flow automation,+5 High-performance batch processing,+4 Enterprise ETL requirements,+4 Enterprise data integration

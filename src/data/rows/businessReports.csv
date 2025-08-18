@@ -1,0 +1,21 @@
+Feature,BIRT,Crystal Reports,JasperReports,Power BI Report Builder,SSRS
+Platform Type,+3 Open-source reporting,+4 Enterprise reporting,+3 Open-source reporting,+4 Microsoft reporting,+4 Microsoft reporting
+Deployment Model,+3 Self-hosted + embedded,+3 On-premise + cloud,+3 Self-hosted + cloud,+4 Microsoft ecosystem,+3 On-premise + cloud
+License,+5 Eclipse Public License,-3 Proprietary (SAP),+5 GNU LGPL,-2 Microsoft licensing,-2 Microsoft licensing
+Report Design,+2 Visual designer + Eclipse IDE,+4 Visual designer,+3 Visual designer + iReport,+3 Power BI Desktop,+4 Visual designer
+Data Sources,+3 JDBC, ODBC, XML, CSV,+4 Multiple enterprise sources,+3 JDBC, JNDI, XML, CSV,+3 Microsoft + third-party,+3 SQL Server + enterprise
+Report Types,+3 Standard reports, charts, cross-tabs,+4 Standard reports, charts, sub-reports,+3 Standard reports, charts, dashboards,+4 Interactive reports, dashboards,+3 Standard reports, charts, dashboards
+Export Formats,+4 PDF, Excel, HTML, Word,+4 PDF, Excel, Word, RTF,+4 PDF, Excel, HTML, CSV,+4 PDF, Excel, PowerPoint,+4 PDF, Excel, Word, HTML
+Real-time Data,+4 Yes (live connections),+4 Yes (live connections),+4 Yes (live connections),+4 Yes (DirectQuery),+4 Yes (live connections)
+Scheduling,+2 Basic scheduling,+4 Advanced scheduling,+4 Advanced scheduling,+4 Power BI service,+4 Advanced scheduling
+Distribution,+3 Email, file system, web,+4 Email, file system, web,+3 Email, file system, web,+4 Power BI service,+4 Email, file system, web
+Security,+2 Basic authentication,+5 Enterprise security,+2 Basic authentication,+4 Microsoft security,+4 Microsoft security
+Performance,+3 Good (Java-based),+5 Excellent (optimized),+3 Good (Java-based),+3 Good (Microsoft optimized),+3 Good (Microsoft optimized)
+Mobile Support,+1 Limited (web-based),+3 Good (mobile apps),+3 Good (mobile apps),+3 Power BI mobile,+3 Good (mobile apps)
+Integration,+3 Eclipse ecosystem,+4 SAP ecosystem,+3 Java ecosystem,+4 Microsoft ecosystem,+4 Microsoft ecosystem
+Cost,+5 Free (open source),-4 Expensive (enterprise),+5 Free (open source),-2 Microsoft 365,-2 Microsoft licensing
+Learning Curve,+2 Moderate (Eclipse),+2 Moderate (visual),+2 Moderate (visual),+2 Moderate (Power BI),+2 Moderate (visual)
+Customization,+3 Good (Java-based),+5 Excellent (enterprise),+3 Good (Java-based),+3 Good (DAX),+3 Good (enterprise)
+Strengths,+4 Open source flexible Java-based,+5 Enterprise-grade comprehensive platform,+4 Open source comprehensive reporting,+4 Microsoft ecosystem integration,+4 Enterprise-grade Microsoft reporting
+Weaknesses,-2 Limited enterprise features,-3 Expensive vendor lock-in,-2 Limited enterprise features,-3 Microsoft ecosystem dependency,-3 Microsoft ecosystem dependency
+Best For,+4 Open source reporting Java applications,+4 Enterprise organizations SAP ecosystem,+4 Open source reporting Java applications,+4 Microsoft ecosystem organizations,+4 Microsoft ecosystem enterprise reporting

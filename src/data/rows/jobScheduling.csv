@@ -1,0 +1,22 @@
+Feature,AWS EventBridge,Apache Airflow,Azure Scheduler,Cron,Quartz
+Platform Type,+4 Cloud event service,+4 Workflow orchestration,+4 Cloud scheduler,+3 OS scheduler,+3 Java scheduler
+Deployment Model,+4 Cloud (AWS),+3 On-premise + cloud,+4 Cloud (Azure),+3 OS-level,+2 On-premise
+License,-2 Proprietary (AWS),+5 Apache 2.0 (free),-2 Proprietary (Azure),+5 Free (OS),+5 Apache 2.0 (free)
+Cost Model,-2 Pay-per-use + events,+5 Free + infrastructure,-2 Pay-per-use + jobs,+5 Free (OS),+5 Free + infrastructure
+Scheduling Types,+4 Event-driven, Cron,+4 Complex workflows, Cron,+3 Cron,+3 Cron,+3 Cron
+Job Dependencies,+2 Basic (event chains),+4 Advanced (DAGs),+2 Basic (sequential),-2 No (independent),+4 Advanced (job chains)
+Retry Logic,+4 Advanced (automatic),+4 Advanced (configurable),+2 Basic (automatic),-2 No (manual),+4 Advanced (configurable)
+Monitoring,+4 CloudWatch integration,+4 Advanced (web UI),+4 Azure Monitor integration,+2 Basic (logs),+2 Basic (logging)
+Scalability,+4 Excellent (managed),+3 Good (horizontal scaling),+4 Excellent (managed),+2 Limited (single machine),+3 Good (clustering)
+Performance,+4 Excellent (event-driven),+3 Good (distributed),+4 Excellent (managed),+3 Good (OS-level),+3 Good (JVM)
+API Access,+4 REST API + SDKs,+4 Comprehensive APIs,+4 REST API + SDKs,+3 Command line,+3 Java API
+Integration,+3 AWS ecosystem,+4 Multiple platforms,+3 Azure ecosystem,+3 OS commands,+3 Java ecosystem
+Security,+4 Enterprise-grade (AWS),+2 Basic (authentication),+4 Enterprise-grade (Azure),+3 OS security,+2 Basic (authentication)
+Compliance,+4 Enterprise compliance,+2 Basic compliance,+4 Enterprise compliance,+3 OS compliance,+2 Basic compliance
+Learning Curve,+2 Moderate (AWS),-2 Steep (workflows),+2 Moderate (Azure),+4 Easy (cron syntax),+2 Moderate (Java)
+Documentation,+4 Excellent (AWS),+3 Good (comprehensive),+4 Excellent (Azure),+3 Good (man pages),+3 Good (comprehensive)
+Community Support,+3 Good (AWS community),+3 Good (open source),+3 Good (Azure community),+4 Excellent (universal),+3 Good (Java community)
+Error Handling,+4 Advanced (event routing),+4 Advanced (task retries),+4 Advanced (job retries),+2 Basic (exit codes),+4 Advanced (job recovery)
+Strengths,+4 AWS integration managed service,+4 Complex workflow orchestration,+4 Azure integration managed service,+4 Simple reliable scheduling,+4 Java integration
+Weaknesses,-3 AWS lock-in,-2 Complex setup,-3 Azure lock-in,-2 Limited functionality,-2 Java dependency
+Best For,+4 AWS shops managed scheduling,+4 Complex workflow orchestration,+4 Azure shops managed scheduling,+4 Simple scheduling,+4 Java applications

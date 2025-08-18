@@ -1,0 +1,26 @@
+Feature,Amazon Kinesis,Apache Kafka,Apache Pulsar,ClickHouse,Google Cloud Pub/Sub
+Platform Type,+4 Cloud streaming service,+5 Distributed streaming platform,+4 Unified messaging platform,+4 Columnar database,+4 Cloud messaging service
+Deployment Model,+4 Managed cloud,+3 Self-hosted/Cloud,+3 Self-hosted/Cloud,+3 Self-hosted/Cloud,+4 Managed cloud
+License,-2 Proprietary (AWS),+5 Apache 2.0,+5 Apache 2.0,+5 Apache 2.0,-2 Proprietary (Google)
+Cost Model,-2 Pay-per-use + throughput,+4 Free + infrastructure,+4 Free + infrastructure,+4 Free + infrastructure,-2 Pay-per-use + throughput
+Data Retention,+3 24 hours to 365 days,+3 Configurable (default 7 days),+2 Configurable (default 4 hours),+3 Configurable,+3 7 days (configurable)
+Throughput,+3 Up to 2MB/s per shard,+5 Millions of messages/second,+5 Millions of messages/second,+5 Millions of rows/second,+3 Up to 10MB/s per partition
+Partitioning,+4 Automatic sharding,+3 Manual partitioning,+3 Automatic/manual,+4 Automatic sharding,+4 Automatic partitioning
+Message Ordering,+3 Per-shard ordering,+3 Per-partition ordering,+3 Per-partition ordering,+0 Not applicable,+3 Per-partition ordering
+Durability,+4 99.9% availability,+3 Configurable replication,+3 Configurable replication,+3 Configurable replication,+4 99.9% availability
+Scalability,+4 Automatic scaling,+3 Manual scaling,+3 Manual scaling,+4 Automatic scaling,+4 Automatic scaling
+Consumer Groups,+3 Yes (Kinesis Consumer Library),+4 Yes (built-in),+4 Yes (built-in),+0 Not applicable,+4 Yes (built-in)
+Real-time Processing,+4 Yes (Kinesis Data Streams),+5 Yes,+5 Yes,+4 Yes (streaming queries),+4 Yes
+Batch Processing,+3 Yes (Kinesis Data Firehose),+4 Yes (Kafka Connect),+4 Yes (Pulsar Functions),+4 Yes,+3 Yes (Dataflow)
+Schema Registry,+1 No (external needed),+4 Yes (Confluent Schema Registry),+4 Yes (built-in),+1 No,+4 Yes (Cloud Schema Registry)
+Monitoring,+4 CloudWatch integration,+3 Prometheus/JMX,+3 Prometheus/JMX,+3 Built-in metrics,+4 Cloud Monitoring
+Security,+4 Encryption at rest/transit,+3 IAM/Kerberos,+3 IAM/Kerberos,+3 Encryption at rest/transit,+4 Encryption at rest/transit
+Multi-tenancy,+3 Yes (stream isolation),+3 Yes (topic isolation),+3 Yes (namespace isolation),+3 Yes (database isolation),+3 Yes (topic isolation)
+Geographic Distribution,+4 Global (multi-region),+2 Manual setup,+2 Manual setup,+2 Manual setup,+4 Global (multi-region)
+API Access,+4 REST API + SDKs,+4 Multiple protocols,+4 REST API + SDKs,+3 HTTP/SQL,+4 REST API + SDKs
+Integration,+3 AWS ecosystem,+5 Universal,+5 Universal,+5 Universal,+3 Google Cloud ecosystem
+Performance Latency,+3 Sub-second,+5 Milliseconds,+5 Milliseconds,+5 Milliseconds,+3 Sub-second
+Data Formats,+4 JSON, Avro, Protobuf,+4 JSON, Avro, Protobuf,+4 JSON, Avro, Protobuf,+4 JSON, Avro, Protobuf,+4 JSON, Avro, Protobuf
+Strengths,+4 AWS integration managed service,+5 Industry standard streaming,+4 Unified messaging streaming,+4 High performance streaming,+4 Google Cloud integration managed service
+Weaknesses,-3 AWS lock-in,-3 Complex setup,-3 Complex setup,-3 Complex setup,-3 Google Cloud lock-in
+Best For,+4 AWS shops managed streaming,+5 Industry standard streaming,+4 Unified messaging streaming,+4 High performance streaming,+4 Google Cloud shops managed streaming

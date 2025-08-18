@@ -1,0 +1,24 @@
+Feature,Apache Superset,Chart.js,D3.js,Metabase,Plotly
+Platform Type,+4 BI dashboard platform,+3 JavaScript chart library,+4 JavaScript visualization library,+4 BI dashboard platform,+3 JavaScript chart library
+Deployment Model,+3 Self-hosted + cloud,+4 Client-side library,+4 Client-side library,+3 Self-hosted + cloud,+4 Client-side library
+License,+5 Apache 2.0 (free),+5 MIT (free),+5 BSD (free),+5 GPL (free),+5 Apache 2.0 (free)
+Primary Use Case,+4 BI dashboard creation,+3 Chart creation,+4 Data visualization,+4 BI dashboard creation,+3 Chart creation
+Chart Types,+5 Extensive (100+ types),+2 Basic (8 core types),+5 Unlimited (custom),+2 Basic (20+ types),+3 Extensive (40+ types)
+Customization,+2 Moderate (configuration),+2 Moderate (options),+5 Unlimited (programmatic),+1 Basic (limited),+3 High (configuration)
+Learning Curve,+2 Moderate (SQL + UI),+4 Easy (simple API),-3 Steep (programming),+4 Easy (no-code),+2 Moderate (configuration)
+Cost Model,+5 Free (open source),+5 Free (open source),+5 Free (open source),+5 Free (open source),+5 Free (open source)
+Data Sources,+4 SQL databases, APIs,+3 JSON, CSV, API,+3 JSON, CSV, API,+4 SQL databases, APIs,+3 JSON, CSV, API
+Real-time Updates,+4 Yes (live connections),+4 Yes (data binding),+4 Yes (data binding),+4 Yes (live connections),+4 Yes (data binding)
+Interactive Features,+4 Drill-down, filtering,+2 Basic (hover, click),+5 Unlimited (custom),+4 Drill-down, filtering,+4 Advanced (zoom, pan)
+Mobile Support,+3 Good (responsive),+3 Good (responsive),+3 Good (responsive),+3 Good (responsive),+3 Good (responsive)
+Export Options,+4 PDF, CSV, images,+2 PNG, JPG,+2 PNG, JPG,+4 PDF, CSV, images,+3 PNG, JPG, SVG
+API Access,+4 REST API + Python,+3 JavaScript API,+3 JavaScript API,+4 REST API + JavaScript,+3 JavaScript API
+Security,+2 Basic authentication,+1 Client-side security,+1 Client-side security,+2 Basic authentication,+1 Client-side security
+Performance,+3 Good (server-side),+5 Excellent (client-side),+3 Good (client-side),+3 Good (server-side),+3 Good (client-side)
+Scalability,+3 Good (horizontal scaling),+5 Excellent (client-side),+5 Excellent (client-side),+3 Good (horizontal scaling),+5 Excellent (client-side)
+Integration,+3 Python ecosystem,+4 Web applications,+4 Web applications,+3 JavaScript ecosystem,+4 Web applications
+Community Support,+3 Good (Apache community),+5 Excellent (large community),+5 Excellent (large community),+3 Good (community),+3 Good (community)
+Documentation,+3 Good (comprehensive),+5 Excellent (comprehensive),+3 Good (examples),+3 Good (comprehensive),+3 Good (comprehensive)
+Strengths,+4 Open source BI dashboard,+4 Simple easy to use,+5 Unlimited customization,+4 User-friendly BI dashboard,+3 Extensive charts
+Weaknesses,-2 Limited customization,-2 Basic chart types,-3 Steep learning curve,-2 Basic chart types,-2 Moderate learning curve
+Best For,+4 Open source BI dashboard,+4 Simple charts,+5 Custom visualizations,+4 User-friendly BI dashboard,+3 Extensive charts

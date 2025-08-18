@@ -1,0 +1,23 @@
+Feature,Apache Ranger,BigID,Collibra Privacy & Risk,OneTrust,TrustArc
+Platform Type,+2 Access control platform,+3 Data discovery platform,+4 Data governance platform,+3 Privacy management platform,+3 Privacy compliance platform
+Deployment Model,+3 On-premise + cloud,+4 Cloud + on-premise,+4 Cloud + on-premise,+4 Cloud + on-premise,+4 Cloud + on-premise
+License,+5 Apache 2.0 (free),-2 Proprietary (enterprise),-2 Proprietary (enterprise),-2 Proprietary (enterprise),-2 Proprietary (enterprise)
+Primary Focus,+3 Access control & security,+4 Data discovery & privacy,+4 Data governance & privacy,+4 Privacy management,+4 Privacy compliance
+Compliance Standards,+3 GDPR, HIPAA, SOX,+4 GDPR, CCPA, LGPD,+4 GDPR, CCPA, LGPD,+4 GDPR, CCPA, LGPD,+4 GDPR, CCPA, LGPD
+Data Discovery,+2 Basic (manual configuration),+4 Advanced (automated scanning),+4 Advanced (automated scanning),+4 Advanced (automated scanning),+4 Advanced (automated scanning)
+Access Control,+4 Advanced (fine-grained policies),+2 Basic (discovery-based),+3 Moderate (governance-based),+2 Basic (privacy-focused),+2 Basic (compliance-focused)
+Privacy Management,+2 Basic (access control),+4 Advanced (data classification),+4 Advanced (data governance),+4 Advanced (privacy automation),+4 Advanced (compliance automation)
+Risk Assessment,+2 Basic (access risk),+4 Advanced (data risk),+4 Advanced (governance risk),+4 Advanced (privacy risk),+4 Advanced (compliance risk)
+Data Classification,+2 Basic (manual),+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (automated)
+Audit Logging,+4 Advanced (comprehensive),+3 Good (discovery logs),+3 Good (governance logs),+3 Good (privacy logs),+3 Good (compliance logs)
+Reporting,+2 Basic (access reports),+4 Advanced (compliance reports),+4 Advanced (governance reports),+4 Advanced (privacy reports),+4 Advanced (compliance reports)
+Integration,+3 Hadoop ecosystem,+4 Enterprise systems,+4 Enterprise systems,+4 Enterprise systems,+4 Enterprise systems
+API Access,+2 Basic REST APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs
+Cost Model,+5 Free + infrastructure,-3 Expensive (enterprise),-4 Very expensive (enterprise),-3 Expensive (enterprise),-3 Expensive (enterprise)
+Learning Curve,+2 Moderate (Hadoop),-3 Steep (enterprise),-3 Steep (enterprise),-3 Steep (enterprise),-3 Steep (enterprise)
+Scalability,+3 Good (Hadoop scaling),+4 Excellent (enterprise),+4 Excellent (enterprise),+4 Excellent (enterprise),+4 Excellent (enterprise)
+Security,+2 Basic (authentication),+4 Enterprise security,+4 Enterprise security,+4 Enterprise security,+4 Enterprise security
+Monitoring,+2 Basic monitoring,+4 Advanced monitoring,+4 Advanced monitoring,+4 Advanced monitoring,+4 Advanced monitoring
+Strengths,+4 Open source access control,+4 Advanced data discovery,+4 Comprehensive governance,+4 Privacy-focused automation,+4 Privacy compliance automation
+Weaknesses,-2 Limited privacy features,-3 Expensive complex setup,-4 Very expensive,-3 Expensive,-3 Expensive
+Best For,+4 Access control open source,+4 Data discovery privacy,+4 Comprehensive governance,+4 Privacy management,+4 Privacy compliance

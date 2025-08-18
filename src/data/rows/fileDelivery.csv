@@ -1,0 +1,28 @@
+Feature,FTP/SFTP
+Platform Type,+3 File transfer protocol
+Deployment Model,+3 On-premise + cloud
+License,+5 Open source (free)
+Cost Model,+5 Free + infrastructure
+File Transfer Protocol,+4 FTP (port 21), SFTP (port 22)
+Security,+2 Basic (FTP), +3 Good (SFTP encryption)
+Authentication,+3 Username/password,+4 SSH key-based
+Data Encryption,-2 No (FTP), +4 Yes (SFTP)
+File Types,+4 All file types supported
+Transfer Modes,+3 ASCII, Binary
+Resume Capability,+4 Yes (resume interrupted transfers)
+Batch Processing,+4 Yes (scriptable)
+Directory Operations,+4 Yes (create, delete, list)
+File Permissions,+2 Basic (FTP), +4 Advanced (SFTP)
+Compression,-2 No (FTP), +4 Yes (SFTP)
+Speed,+3 Good (depends on network)
+Reliability,+4 Good (established protocol)
+Cross-platform Support,+4 Excellent (universal)
+Learning Curve,+4 Easy (simple protocol)
+Integration,+4 Universal (standard protocol)
+API Access,+3 Command line, GUI clients
+Documentation,+4 Excellent (well-established)
+Community Support,+4 Excellent (decades of use)
+Monitoring,+2 Basic (log files)
+Strengths,+4 Simple reliable file transfer
+Weaknesses,-2 Basic features limited security
+Best For,+4 Simple file transfer

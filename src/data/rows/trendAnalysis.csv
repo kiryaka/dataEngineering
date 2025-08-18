@@ -1,0 +1,29 @@
+Feature,ARIMA (statsmodels),Power BI,Prophet,R (forecast package),Tableau
+Platform Type,+3 Statistical library,+4 Business intelligence,+3 Statistical library,+3 Statistical library,+4 Business intelligence
+Deployment Model,+3 Open source,+3 Commercial,+3 Open source,+3 Open source,+3 Commercial
+License,+5 BSD,-2 Proprietary (Microsoft),+5 BSD,+5 GPL,-2 Proprietary (Salesforce)
+Programming Language,+3 Python,+4 GUI,+3 Python,+3 R,+4 GUI
+Cost Model,+5 Free,-2 Per user/month,+5 Free,+5 Free,-2 Per user/month
+Analysis Methods,+4 ARIMA, SARIMA, AutoARIMA,+3 DAX, M, Power Query,+4 Prophet, SARIMA,+4 Neural networks, ARIMA, ETS,+3 DAX, Tableau Prep
+Trend Detection,+4 Statistical decomposition,+3 Visual analysis,+4 Statistical decomposition,+4 Statistical decomposition,+3 Visual analysis
+Seasonality Analysis,+4 Seasonal decomposition,+3 Visual analysis,+4 Seasonal decomposition,+4 Seasonal decomposition,+3 Visual analysis
+Outlier Detection,+4 Statistical tests,+3 Visual analysis,+4 Statistical tests,+4 Statistical tests,+3 Visual analysis
+Data Sources,+3 CSV, API, Database,+4 Multiple connectors,+3 CSV, API, Database,+3 CSV, API, Database,+4 Multiple connectors
+Data Preparation,+2 Manual preprocessing,+4 Power Query,+2 Manual preprocessing,+2 Manual preprocessing,+4 Tableau Prep
+Visualization,+2 Basic plots,+4 Rich interactive charts,+2 Basic plots,+2 Basic plots,+4 Rich interactive charts
+Dashboard Creation,+1 Manual coding,+4 Drag-and-drop,+1 Manual coding,+1 Manual coding,+4 Drag-and-drop
+Real-time Updates,+1 Manual refresh,+4 Automatic refresh,+1 Manual refresh,+1 Manual refresh,+4 Automatic refresh
+Collaboration,+2 Code sharing,+4 Cloud sharing,+2 Code sharing,+2 Code sharing,+4 Cloud sharing
+Mobile Access,-2 No,+4 Yes,-2 No,-2 No,+4 Yes
+Integration,+3 Python ecosystem,+3 Microsoft ecosystem,+3 Python ecosystem,+3 R ecosystem,+4 Universal
+Performance,+2 Local processing,+4 Cloud processing,+2 Local processing,+2 Local processing,+4 Cloud processing
+Scalability,+2 Local processing,+4 Cloud distributed,+2 Local processing,+2 Local processing,+4 Cloud distributed
+Security,+2 Local security,+4 Enterprise security,+2 Local security,+2 Local security,+4 Enterprise security
+Multi-tenancy,-2 No,+4 Yes,-2 No,-2 No,+4 Yes
+Geographic Distribution,+2 Local,+4 Global cloud,+2 Local,+2 Local,+4 Global cloud
+API Access,+3 Python API,+4 REST API,+3 Python API,+3 R API,+4 REST API
+Customization,+4 Full code control,+2 Limited customization,+4 Full code control,+4 Full code control,+2 Limited customization
+Learning Curve,-3 Steep (programming),+2 Moderate (GUI),-3 Steep (programming),-3 Steep (programming),+2 Moderate (GUI)
+Strengths,+4 Traditional trend analysis,+4 Microsoft integration user-friendly,+4 Facebook trend analysis,+4 R ecosystem trend analysis,+4 Best visualizations trend analysis
+Weaknesses,-2 Basic trend analysis,-3 Expensive Microsoft lock-in,-2 Basic trend analysis,-2 R dependency,-3 Expensive vendor lock-in
+Best For,+4 Traditional trend analysis,+4 Microsoft shops trend analysis,+4 Facebook trend analysis,+4 R trend analysis,+4 Best visualizations trend analysis

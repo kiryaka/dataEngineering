@@ -1,0 +1,22 @@
+Feature,AWS KMS,Azure Key Vault,Google Cloud KMS,HashiCorp Vault,OpenSSL
+Platform Type,+4 Cloud key management,+4 Cloud key management,+4 Cloud key management,+4 Secrets management,+3 Encryption library
+Deployment Model,+4 Cloud (AWS),+4 Cloud (Azure),+4 Cloud (GCP),+3 On-premise + cloud,+2 On-premise
+License,-2 Proprietary (AWS),-2 Proprietary (Azure),-2 Proprietary (Google),+4 MPL 2.0 (free),+5 Apache 2.0 (free)
+Key Management,+4 Managed (AWS),+4 Managed (Azure),+4 Managed (Google),+3 Self-managed,+2 Self-managed
+Cost Model,-2 Pay-per-use + requests,-2 Pay-per-use + requests,-2 Pay-per-use + requests,+4 Free + infrastructure,+5 Free
+Encryption Algorithms,+4 AES, RSA, ECC,+4 AES, RSA, ECC,+4 AES, RSA, ECC,+4 AES, RSA, ECC,+4 AES, RSA, ECC
+Key Types,+4 Symmetric, Asymmetric,+4 Symmetric, Asymmetric,+4 Symmetric, Asymmetric,+4 Symmetric, Asymmetric,+4 Symmetric, Asymmetric
+Hardware Security Module,+4 Yes (CloudHSM),+4 Yes (Azure HSM),+4 Yes (Cloud HSM),+4 Yes (HSM support),-2 No (software only)
+Key Rotation,+4 Automatic,+4 Automatic,+4 Automatic,+2 Manual configuration,+1 Manual implementation
+Access Control,+4 IAM policies,+4 Azure AD,+4 Cloud IAM,+4 RBAC,+2 File permissions
+Audit Logging,+4 CloudTrail integration,+4 Azure Monitor,+4 Cloud Logging,+4 Comprehensive logging,+2 Manual logging
+Compliance,+4 SOC, PCI, HIPAA, FedRAMP,+4 SOC, PCI, HIPAA, FedRAMP,+4 SOC, PCI, HIPAA, FedRAMP,+4 SOC, PCI, HIPAA, FedRAMP,+2 Basic compliance
+API Access,+4 REST API + SDKs,+4 REST API + SDKs,+4 REST API + SDKs,+4 REST API + SDKs,+2 Command line
+Integration,+3 AWS ecosystem,+3 Azure ecosystem,+3 Google Cloud ecosystem,+4 Multi-cloud,+4 Open source
+Performance,+4 Excellent (cloud optimized),+4 Excellent (cloud optimized),+4 Excellent (cloud optimized),+3 Good (network overhead),+4 Excellent (local)
+Scalability,+4 Excellent (managed),+4 Excellent (managed),+4 Excellent (managed),+3 Good (horizontal scaling),+3 Good (local)
+Security,+4 Enterprise-grade,+4 Enterprise-grade,+4 Enterprise-grade,+4 Enterprise-grade,+2 Basic (implementation dependent)
+Monitoring,+4 CloudWatch integration,+4 Azure Monitor integration,+4 Cloud Monitoring integration,+3 Basic monitoring,+2 Manual monitoring
+Strengths,+4 AWS integration managed service,+4 Azure integration managed service,+4 Google Cloud integration managed service,+4 Multi-cloud open source,+4 Open source standard
+Weaknesses,-3 AWS lock-in,-3 Azure lock-in,-3 Google Cloud lock-in,-2 Complex setup,-2 Complex setup
+Best For,+4 AWS shops managed encryption,+4 Azure shops managed encryption,+4 Google Cloud shops managed encryption,+4 Multi-cloud encryption,+4 Open source encryption

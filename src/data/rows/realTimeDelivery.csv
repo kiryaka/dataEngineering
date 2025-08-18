@@ -1,0 +1,24 @@
+Feature,Apache Kafka,Apache Pulsar,RabbitMQ,Redis
+Platform Type,+4 Distributed streaming platform,+4 Unified messaging platform,+3 Traditional message broker,+3 In-memory data store
+Deployment Model,+3 On-premise + cloud,+3 On-premise + cloud,+3 On-premise + cloud,+3 On-premise + cloud
+License,+5 Apache 2.0 (free),+5 Apache 2.0 (free),+5 MPL 1.1 (free),+5 BSD (free)
+Cost Model,+5 Free + infrastructure,+5 Free + infrastructure,+5 Free + infrastructure,+5 Free + infrastructure
+Message Delivery,+4 At-least-once delivery,+4 At-least-once delivery,+4 At-least-once delivery,+4 At-least-once delivery
+Performance,+4 Excellent (high throughput),+4 Excellent (high throughput),+3 Good (traditional),+4 Excellent (in-memory)
+Scalability,+4 Very high (horizontal scaling),+4 Very high (horizontal scaling),+3 Good (clustering),+4 High (horizontal scaling)
+Message Ordering,+4 Yes (partition-based),+4 Yes (partition-based),+4 Yes (queue-based),+4 Yes (stream-based)
+Persistence,+4 Yes (distributed log),+4 Yes (distributed log),+4 Yes (disk persistence),+4 Yes (RDB, AOF)
+Real-time Processing,+4 Yes (streaming),+4 Yes (streaming),+4 Yes (messaging),+4 Yes (streaming)
+Batch Processing,+4 Yes (batch),+4 Yes (batch),-2 No (messaging only),+4 Yes (batch)
+Message Routing,+4 Advanced (topics, partitions),+4 Advanced (topics, partitions),+4 Advanced (exchanges, queues),+2 Basic (channels)
+API Access,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+3 Redis protocol + APIs
+Integration,+4 Multiple platforms,+4 Multiple platforms,+4 Multiple platforms,+4 Multiple platforms
+Security,+2 Basic (authentication),+2 Basic (authentication),+2 Basic (authentication),+2 Basic (authentication)
+Compliance,+2 Basic compliance,+2 Basic compliance,+2 Basic compliance,+2 Basic compliance
+Learning Curve,-2 Steep (distributed systems),-2 Steep (distributed systems),+2 Moderate (messaging),+2 Moderate (Redis)
+Documentation,+4 Excellent (comprehensive),+3 Good (comprehensive),+3 Good (comprehensive),+4 Excellent (comprehensive)
+Community Support,+4 Excellent (large community),+3 Good (growing community),+3 Good (open source),+4 Excellent (large community)
+Monitoring,+2 Basic monitoring,+2 Basic monitoring,+2 Basic monitoring,+2 Basic monitoring
+Strengths,+4 Industry standard high performance,+4 Unified messaging high performance,+4 Traditional message broker,+4 High performance cache
+Weaknesses,-2 Complex setup,-2 Complex setup,-2 Lower performance,-2 Basic messaging
+Best For,+4 Industry standard real-time delivery,+4 Unified messaging real-time delivery,+4 Traditional message queuing,+4 High performance caching

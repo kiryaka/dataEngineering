@@ -1,0 +1,27 @@
+Feature,JMP,Minitab,R (stats package),SciPy
+Platform Type,+4 Commercial statistical software,+4 Commercial statistical software,+3 Statistical programming,+3 Python scientific library
+Deployment Model,+2 Desktop application,+2 Desktop application,+3 R environment,+3 Python environment
+License,-3 Proprietary (commercial),-3 Proprietary (commercial),+5 Open source (GPL),+5 Open source (BSD)
+Programming Language,+4 GUI interface,+4 GUI interface,+3 R,+3 Python
+Cost Model,-4 Expensive (commercial),-4 Expensive (commercial),+5 Free (open source),+5 Free (open source)
+Statistical Tests,+5 Advanced (comprehensive),+5 Advanced (comprehensive),+5 Advanced (comprehensive),+3 Good (basic)
+Hypothesis Testing,+5 Advanced (comprehensive),+5 Advanced (comprehensive),+5 Advanced (comprehensive),+3 Good (basic)
+Regression Analysis,+5 Advanced (comprehensive),+5 Advanced (comprehensive),+5 Advanced (comprehensive),+3 Good (basic)
+ANOVA,+5 Advanced (comprehensive),+5 Advanced (comprehensive),+5 Advanced (comprehensive),+3 Good (basic)
+Non-parametric Tests,+5 Advanced (comprehensive),+5 Advanced (comprehensive),+5 Advanced (comprehensive),+3 Good (basic)
+Data Visualization,+4 Advanced (built-in),+4 Advanced (built-in),+4 Advanced (ggplot2),+2 Basic (matplotlib)
+Sample Size Calculation,+4 Advanced (built-in),+4 Advanced (built-in),+3 Advanced (packages),+2 Basic (manual)
+Power Analysis,+4 Advanced (built-in),+4 Advanced (built-in),+3 Advanced (packages),+2 Basic (manual)
+Quality Control,+4 Advanced (built-in),+4 Advanced (built-in),+3 Advanced (packages),+2 Basic (manual)
+Design of Experiments,+4 Advanced (built-in),+4 Advanced (built-in),+3 Advanced (packages),+2 Basic (manual)
+Performance,+3 Good (optimized),+3 Good (optimized),+3 Good (R-based),+3 Good (Python-based)
+Scalability,+2 Limited (single machine),+2 Limited (single machine),+2 Limited (single machine),+2 Limited (single machine)
+API Access,+2 GUI interface,+2 GUI interface,+3 R API,+3 Python API
+Integration,+3 Enterprise systems,+3 Enterprise systems,+3 R ecosystem,+3 Python ecosystem
+Learning Curve,+4 Easy (user-friendly),+4 Easy (user-friendly),-3 Steep (programming),+2 Moderate (Python)
+Documentation,+5 Excellent (commercial),+5 Excellent (commercial),+3 Good (comprehensive),+3 Good (comprehensive)
+Community Support,+2 Limited (commercial),+2 Limited (commercial),+5 Excellent (R community),+5 Excellent (Python community)
+Mobile Support,-2 Poor (desktop only),-2 Poor (desktop only),-2 Poor (desktop only),-2 Poor (desktop only)
+Strengths,+4 User-friendly statistical analysis,+4 User-friendly statistical analysis,+4 R ecosystem statistical analysis,+3 Python integration statistical analysis
+Weaknesses,-3 Expensive vendor lock-in,-3 Expensive vendor lock-in,-3 Steep learning curve,-2 Basic statistical testing
+Best For,+4 User-friendly statistical analysis,+4 User-friendly statistical analysis,+4 R statistical analysis,+3 Python statistical analysis

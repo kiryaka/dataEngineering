@@ -1,0 +1,24 @@
+Feature,AWS Macie,Azure Information Protection,Google Workspace DLP,Microsoft 365 DLP,Symantec DLP
+Platform Type,+4 Cloud DLP service,+4 Cloud DLP service,+4 Cloud DLP service,+4 Cloud DLP service,+4 Enterprise DLP platform
+Deployment Model,+4 Cloud (AWS),+4 Cloud (Azure),+4 Cloud (Google),+4 Cloud (Microsoft),+3 On-premise + cloud
+License,-2 Proprietary (AWS),-2 Proprietary (Azure),-2 Proprietary (Google),-2 Proprietary (Microsoft),-2 Proprietary (enterprise)
+Cost Model,-2 Pay-per-use + data scanned,-2 Pay-per-use + licenses,-2 Pay-per-use + licenses,-2 Pay-per-use + licenses,-3 Expensive (enterprise)
+Data Discovery,+4 Advanced (automated scanning),+4 Advanced (automated scanning),+4 Advanced (automated scanning),+4 Advanced (automated scanning),+4 Advanced (comprehensive)
+Content Analysis,+4 Advanced (ML-based),+4 Advanced (ML-based),+4 Advanced (ML-based),+4 Advanced (ML-based),+4 Advanced (comprehensive)
+Policy Management,+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (comprehensive)
+Real-time Protection,+4 Yes (streaming),+4 Yes (real-time),+4 Yes (real-time),+4 Yes (real-time),+4 Yes (real-time)
+Incident Response,+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (automated),+4 Advanced (comprehensive)
+Compliance,+4 GDPR, CCPA, HIPAA,+4 GDPR, CCPA, HIPAA,+4 GDPR, CCPA, HIPAA,+4 GDPR, CCPA, HIPAA,+4 GDPR, CCPA, HIPAA, SOX
+Data Types,+4 Structured, unstructured,+4 Structured, unstructured,+4 Structured, unstructured,+4 Structured, unstructured,+4 Structured, unstructured
+Encryption,+4 Advanced (automatic),+4 Advanced (automatic),+4 Advanced (automatic),+4 Advanced (automatic),+4 Advanced (comprehensive)
+Access Control,+4 Advanced (IAM),+4 Advanced (Azure AD),+4 Advanced (Google IAM),+4 Advanced (Microsoft 365),+4 Advanced (comprehensive)
+Monitoring,+4 CloudWatch integration,+4 Azure Monitor integration,+4 Google Cloud monitoring,+4 Microsoft 365 monitoring,+4 Advanced monitoring
+Reporting,+4 Advanced (comprehensive),+4 Advanced (comprehensive),+4 Advanced (comprehensive),+4 Advanced (comprehensive),+4 Advanced (comprehensive)
+API Access,+4 REST API + SDKs,+4 REST API + SDKs,+4 REST API + SDKs,+4 REST API + SDKs,+4 Comprehensive APIs
+Integration,+3 AWS ecosystem,+3 Azure ecosystem,+3 Google ecosystem,+3 Microsoft ecosystem,+4 Enterprise systems
+Scalability,+4 Excellent (managed),+4 Excellent (managed),+4 Excellent (managed),+4 Excellent (managed),+4 Excellent (enterprise)
+Performance,+4 Excellent (optimized),+4 Excellent (optimized),+4 Excellent (optimized),+4 Excellent (optimized),+4 Excellent (optimized)
+Learning Curve,+2 Moderate (AWS),+2 Moderate (Azure),+2 Moderate (Google),+2 Moderate (Microsoft),-2 Steep (enterprise)
+Strengths,+4 AWS integration managed service,+4 Azure integration managed service,+4 Google integration managed service,+4 Microsoft integration managed service,+4 Comprehensive DLP
+Weaknesses,-3 AWS lock-in,-3 Azure lock-in,-3 Google lock-in,-3 Microsoft lock-in,-3 Expensive complex setup
+Best For,+4 AWS shops managed DLP,+4 Azure shops managed DLP,+4 Google shops managed DLP,+4 Microsoft shops managed DLP,+4 Enterprise comprehensive DLP

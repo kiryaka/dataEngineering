@@ -1,0 +1,22 @@
+Feature,Amazon ECS,Apache Mesos,Azure Kubernetes Service,Docker Swarm,Kubernetes
+Platform Type,+4 Container orchestration service,+3 Cluster management,+4 Container orchestration service,+3 Container orchestration,+5 Container orchestration
+Deployment Model,+4 Cloud (AWS),+3 On-premise + cloud,+4 Cloud (Azure),+3 On-premise + cloud,+3 On-premise + cloud
+License,-2 Proprietary (AWS),+5 Apache 2.0 (free),-2 Proprietary (Azure),+5 Apache 2.0 (free),+5 Apache 2.0 (free)
+Scalability,+4 High (auto-scaling),+5 Very high (resource efficiency),+4 High (auto-scaling),+2 Moderate (simple scaling),+5 Very high (horizontal scaling)
+Learning Curve,+2 Moderate (AWS ecosystem),-3 Steep (distributed systems),+2 Moderate (Azure ecosystem),+4 Easy (Docker native),-3 Steep (complex concepts)
+Community Support,+3 Good (AWS community),+1 Limited (declining),+3 Good (Azure community),+3 Good (Docker community),+5 Excellent (large community)
+Cost Model,-2 Pay-per-use + compute,+4 Free + infrastructure,-2 Pay-per-use + compute,+4 Free + infrastructure,+4 Free + infrastructure
+Service Discovery,+4 Integrated (AWS),+1 Manual configuration,+4 Integrated (Azure),+3 Built-in (Docker),+4 Built-in (DNS)
+Load Balancing,+4 Integrated (ALB/NLB),+1 Manual configuration,+4 Integrated (Azure LB),+3 Built-in (Docker),+4 Built-in (services)
+Auto-scaling,+4 Automatic (AWS),+1 Manual configuration,+4 Automatic (Azure),+1 Limited (manual),+4 Automatic (HPA)
+Resource Management,+4 Managed (AWS),+4 Advanced (Mesos),+4 Managed (Azure),+2 Basic (Docker),+4 Advanced (scheduling)
+Networking,+4 Integrated (VPC),+1 Manual configuration,+4 Integrated (Azure VNet),+3 Built-in (Docker),+4 Advanced (CNI)
+Storage,+4 Integrated (EBS),+1 Manual configuration,+4 Integrated (Azure Disk),+2 Basic (volumes),+4 Advanced (PV/PVC)
+Security,+4 Integrated (IAM),+1 Manual configuration,+4 Integrated (Azure AD),+2 Basic (Docker),+4 Advanced (RBAC)
+Monitoring,+4 CloudWatch integration,+1 Manual configuration,+4 Azure Monitor integration,+2 Basic (Docker),+4 Advanced (Prometheus)
+Logging,+4 CloudWatch Logs,+1 Manual configuration,+4 Azure Monitor Logs,+2 Basic (Docker),+4 Advanced (ELK)
+API Access,+4 REST API + SDKs,+3 REST API,+4 REST API + SDKs,+3 REST API,+4 REST API + SDKs
+Integration,+4 AWS ecosystem,+3 Open source ecosystem,+4 Azure ecosystem,+3 Docker ecosystem,+5 Multi-cloud ecosystem
+Strengths,+4 AWS integration managed service,+4 High scalability resource efficiency,+4 Azure integration managed service,+3 Simple setup Docker integration,+5 Industry standard extensive ecosystem
+Weaknesses,-3 AWS lock-in,-3 Complex setup declining adoption,-3 Azure lock-in,-2 Limited features,-3 Complex setup
+Best For,+4 AWS shops managed orchestration,+4 High scalability resource efficiency,+4 Azure shops managed orchestration,+3 Simple container orchestration,+5 Industry standard container orchestration

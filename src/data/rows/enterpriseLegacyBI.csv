@@ -1,0 +1,25 @@
+Feature,Business Objects,Cognos,Crystal Reports,Hyperion
+Platform Type,+4 Enterprise BI platform,+4 Enterprise BI platform,+3 Enterprise reporting,+4 Enterprise planning
+Deployment Model,+4 On-premise + cloud,+4 On-premise + cloud,+4 On-premise + cloud,+4 On-premise + cloud
+License,-2 Proprietary (enterprise),-2 Proprietary (enterprise),-2 Proprietary (enterprise),-2 Proprietary (enterprise)
+Cost Model,-4 Very expensive (enterprise),-4 Very expensive (enterprise),-3 Expensive (enterprise),-4 Very expensive (enterprise)
+Data Sources,+4 Enterprise databases,+4 Enterprise databases,+4 Enterprise databases,+4 Enterprise databases
+Reporting Capabilities,+4 Advanced (comprehensive),+4 Advanced (comprehensive),+4 Advanced (comprehensive),+4 Advanced (planning)
+Dashboard Creation,+4 Advanced (enterprise),+4 Advanced (enterprise),+2 Basic (reporting),+4 Advanced (planning)
+Data Modeling,+4 Advanced (semantic layer),+4 Advanced (framework),+2 Basic (reporting),+4 Advanced (planning)
+Real-time Processing,+4 Yes (live connections),+4 Yes (live connections),+4 Yes (live connections),+4 Yes (real-time)
+Mobile Support,+3 Good (mobile apps),+3 Good (mobile apps),+3 Good (mobile apps),+3 Good (mobile apps)
+Collaboration,+4 Advanced (enterprise),+4 Advanced (enterprise),+2 Basic (sharing),+4 Advanced (enterprise)
+Security,+4 Enterprise security,+4 Enterprise security,+4 Enterprise security,+4 Enterprise security
+Compliance,+4 Enterprise compliance,+4 Enterprise compliance,+4 Enterprise compliance,+4 Enterprise compliance
+Scalability,+4 Excellent (enterprise),+4 Excellent (enterprise),+3 Good (enterprise),+4 Excellent (enterprise)
+Performance,+4 Excellent (optimized),+4 Excellent (optimized),+3 Good (optimized),+4 Excellent (optimized)
+Learning Curve,-3 Steep (enterprise),-3 Steep (enterprise),-2 Moderate (enterprise),-3 Steep (enterprise)
+Integration,+4 Enterprise systems,+4 Enterprise systems,+4 Enterprise systems,+4 Enterprise systems
+API Access,+4 Enterprise APIs,+4 Enterprise APIs,+4 Enterprise APIs,+4 Enterprise APIs
+Documentation,+4 Excellent (enterprise),+4 Excellent (enterprise),+3 Good (enterprise),+4 Excellent (enterprise)
+Community Support,+2 Limited (enterprise),+2 Limited (enterprise),+2 Limited (enterprise),+2 Limited (enterprise)
+Monitoring,+4 Advanced monitoring,+4 Advanced monitoring,+4 Advanced monitoring,+4 Advanced monitoring
+Strengths,+4 Mature enterprise BI,+4 Mature enterprise BI,+4 Mature reporting,+4 Mature enterprise planning
+Weaknesses,-4 Very expensive legacy,-4 Very expensive legacy,-3 Expensive legacy,-4 Very expensive legacy
+Best For,+4 Enterprise legacy BI,+4 Enterprise legacy BI,+4 Enterprise legacy reporting,+4 Enterprise legacy planning

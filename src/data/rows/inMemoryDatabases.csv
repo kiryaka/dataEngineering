@@ -1,0 +1,23 @@
+Feature,Apache Ignite,Hazelcast,MemSQL,Redis
+Platform Type,+4 Distributed in-memory platform,+4 Distributed in-memory platform,+4 In-memory SQL database,+3 In-memory data store
+Deployment Model,+3 On-premise + cloud,+3 On-premise + cloud,+3 On-premise + cloud,+3 On-premise + cloud
+License,+5 Apache 2.0 (free),-2 Proprietary (enterprise),-2 Proprietary (enterprise),+5 BSD (free)
+Cost Model,+5 Free + infrastructure,-3 Expensive (enterprise),-3 Expensive (enterprise),+5 Free + infrastructure
+Data Model,+4 Key-value, document, SQL,+4 Key-value, document, SQL,+4 SQL database,+3 Key-value, data structures
+Performance,+4 Excellent (in-memory),+4 Excellent (in-memory),+4 Excellent (in-memory),+4 Excellent (in-memory)
+Scalability,+4 Very high (horizontal scaling),+4 Very high (horizontal scaling),+4 High (horizontal scaling),+4 High (horizontal scaling)
+Persistence,+4 Yes (disk persistence),+4 Yes (disk persistence),+4 Yes (disk persistence),+4 Yes (RDB, AOF)
+SQL Support,+4 Advanced (distributed SQL),+4 Advanced (distributed SQL),+4 Advanced (MySQL compatible),+2 Basic (Redis modules)
+Caching,+4 Advanced (distributed cache),+4 Advanced (distributed cache),+4 Advanced (query cache),+4 Advanced (cache)
+Real-time Processing,+4 Yes (streaming),+4 Yes (streaming),+4 Yes (real-time),+4 Yes (streaming)
+API Access,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 SQL + APIs,+3 Redis protocol + APIs
+Integration,+4 Multiple platforms,+4 Multiple platforms,+3 SQL ecosystem,+4 Multiple platforms
+Security,+2 Basic (authentication),+4 Enterprise security,+4 Enterprise security,+2 Basic (authentication)
+Compliance,+2 Basic compliance,+4 Enterprise compliance,+4 Enterprise compliance,+2 Basic compliance
+Learning Curve,-2 Steep (distributed systems),-2 Steep (distributed systems),+2 Moderate (SQL),+4 Easy (Redis)
+Documentation,+3 Good (comprehensive),+3 Good (enterprise),+3 Good (enterprise),+4 Excellent (comprehensive)
+Community Support,+3 Good (open source),+2 Limited (enterprise),+2 Limited (enterprise),+4 Excellent (large community)
+Monitoring,+2 Basic monitoring,+4 Advanced monitoring,+4 Advanced monitoring,+2 Basic monitoring
+Strengths,+4 Open source distributed cache,+4 High performance distributed cache,+4 High performance SQL database,+4 Open source cache database
+Weaknesses,-2 Complex setup,-3 Expensive vendor lock-in,-3 Expensive vendor lock-in,-2 Limited SQL features
+Best For,+4 Open source distributed cache,+4 High performance distributed cache,+4 High performance SQL database,+4 Open source cache database

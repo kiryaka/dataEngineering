@@ -1,0 +1,25 @@
+Feature,GraphQL,REST APIs,WebSockets,gRPC
+Protocol Type,+4 Query Language with Schema Definition,+2 HTTP-based Resource-Oriented,+1 WebSocket Protocol (RFC 6455),+3 RPC Framework with Protocol Buffers
+Data Fetching,+4 Declarative queries with field selection,+2 Multiple endpoints with HTTP methods,+3 Real-time bidirectional streaming,+4 Structured RPC calls with type safety
+Over-fetching,+4 Prevented through precise field selection,-2 Common issue requiring multiple endpoints,+0 Not applicable (streaming),+3 Minimal due to contract-based calls
+Under-fetching,+4 Prevented through nested queries,-2 Common issue requiring multiple requests,+0 Not applicable (streaming),+3 Minimal due to contract-based calls
+Real-time Updates,+3 Subscriptions with pub/sub pattern,-2 Not natively supported (polling required),+5 Excellent bidirectional communication,+4 Streaming support with unary/streaming calls
+Schema Definition,+4 Strong typing with SDL (Schema Definition Language),+2 OpenAPI/Swagger with JSON Schema,-1 No schema (raw message passing),+4 Protocol Buffers with .proto files
+Learning Curve,-3 Steep (query language + schema design),+0 Moderate (HTTP + JSON conventions),+2 Easy (simple message passing),-3 Steep (protobuf + RPC concepts)
+Browser Support,+4 Excellent (Apollo Client, Relay),+5 Universal (native fetch/XMLHttpRequest),+4 Excellent (native WebSocket API),-2 Limited (requires gRPC-Web proxy)
+Mobile Support,+4 Excellent (Apollo iOS/Android),+5 Universal (native HTTP clients),+3 Good (native WebSocket support),-2 Limited (requires gRPC-Web or native)
+Performance,+4 Excellent for complex nested queries,+2 Good for simple CRUD operations,+5 Excellent for real-time low-latency,+5 Excellent for high-throughput microservices
+Caching,+3 Client-side caching with normalization,+4 HTTP caching (ETags, Cache-Control),-1 No standard caching mechanism,+1 Application-level caching required
+Versioning,+3 Schema evolution with deprecation,+2 URL versioning (/v1, /v2),+1 Protocol versioning in handshake,+4 Schema evolution with backward compatibility
+Documentation,+4 Self-documenting with introspection,+4 Swagger/OpenAPI with interactive docs,-2 Manual documentation required,+3 Protocol Buffers with generated docs
+Ecosystem,+3 Growing rapidly (Apollo, Relay, Prisma),+5 Mature and extensive (Postman, Insomnia),+3 Well-established (Socket.io, ws),+2 Growing (gRPC-Web, grpcurl)
+Language Support,+3 Multiple clients (JavaScript, Python, Java),+5 Universal (any HTTP client),+4 Universal (any WebSocket client),+3 Multiple languages (Go, Java, Python, C++)
+Use Cases,+4 Complex data fetching with relationships,+2 CRUD operations and resource management,+5 Real-time applications (chat, gaming),+4 High-performance microservices
+API Gateway Support,+4 Excellent (Apollo Federation, Hasura),+5 Universal (Kong, AWS API Gateway),+2 Good (Socket.io Gateway),+3 Good (Envoy, Istio)
+Security,+3 Standard HTTP security + query depth limits,+3 Standard HTTP security (OAuth, JWT),+2 WebSocket security (WSS, origin validation),+4 Transport security (TLS, mTLS)
+Scalability,+4 Excellent (single endpoint, efficient queries),+3 Good (load balancing, caching),+4 Excellent (connection pooling, clustering),+5 Excellent (connection multiplexing)
+Query Complexity,+4 Handles complex nested queries efficiently,-2 Requires multiple requests for complex data,+1 Simple message passing,+3 Structured method calls
+Error Handling,+4 GraphQL errors with field-level granularity,+3 HTTP status codes with error responses,+1 Connection-level error handling,+3 Status codes with error details
+Strengths,+4 Flexible queries prevent over/under-fetching strong typing single endpoint,+3 Simple universal well-documented mature ecosystem,+5 Real-time bidirectional communication low latency simple protocol,+4 High performance type-safe microservices efficient serialization
+Weaknesses,-3 Complex setup steep learning curve N+1 query problem,-2 Over-fetching under-fetching multiple requests versioning complexity,-2 Complex state management limited browser support connection overhead,-3 Complex setup limited browser support steep learning curve
+Best For,+4 Complex data requirements modern web apps mobile apps,+3 Simple CRUD operations public APIs third-party integrations,+5 Real-time applications chat gaming live dashboards,+4 High-performance microservices internal APIs cloud-native apps

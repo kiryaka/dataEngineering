@@ -1,0 +1,24 @@
+Feature,Bokeh,Matplotlib,Plotly (Python/R),R (ggplot2)
+Platform Type,+4 Interactive visualization library,+4 Comprehensive plotting library,+4 Interactive visualization library,+3 Statistical visualization
+Deployment Model,+3 Python environment,+3 Python environment,+3 Python environment,+3 R environment
+License,+5 Open source (BSD),+5 Open source (PSF),+5 Open source (Apache 2.0),+5 Open source (GPL)
+Programming Language,+3 Python,+3 Python,+3 Python, R,+3 R
+Cost Model,+5 Free (open source),+5 Free (open source),+5 Free (open source),+5 Free (open source)
+Chart Types,+4 Advanced (interactive),+5 Advanced (comprehensive),+4 Advanced (interactive),+4 Advanced (statistical)
+Interactivity,+5 Advanced (web-based),+1 Basic (static),+5 Advanced (web-based),+1 Basic (static)
+Web Integration,+5 Advanced (web apps),+1 Basic (static images),+5 Advanced (web apps),+1 Basic (static images)
+Statistical Plots,+4 Advanced (statistical),+4 Advanced (statistical),+4 Advanced (statistical),+5 Advanced (statistical)
+3D Visualization,+4 Advanced (3D plots),+4 Advanced (3D plots),+4 Advanced (3D plots),+1 Basic (2D only)
+Animation Support,+4 Advanced (animations),+1 Basic (static),+4 Advanced (animations),+1 Basic (static)
+Export Formats,+4 HTML, PNG, SVG,+4 PNG, PDF, SVG,+4 HTML, PNG, PDF,+3 PNG, PDF, SVG
+Performance,+3 Good (web-based),+5 Excellent (optimized),+3 Good (web-based),+3 Good (R-based)
+Scalability,+3 Good (web-based),+3 Good (single machine),+3 Good (web-based),+3 Good (single machine)
+API Access,+3 Python API,+3 Python API,+3 Python API, R API,+3 R API
+Integration,+3 Python ecosystem,+3 Python ecosystem,+3 Python ecosystem, R ecosystem,+3 R ecosystem
+Learning Curve,+2 Moderate (interactive),+2 Moderate (comprehensive),+2 Moderate (interactive),+2 Moderate (statistical)
+Documentation,+3 Good (comprehensive),+5 Excellent (comprehensive),+3 Good (comprehensive),+3 Good (comprehensive)
+Community Support,+3 Good (Python community),+5 Excellent (Python community),+3 Good (Python community),+5 Excellent (R community)
+Mobile Support,+3 Good (responsive),-2 Poor (static),+3 Good (responsive),-2 Poor (static)
+Strengths,+4 Interactive web-based visualization,+5 Comprehensive plotting library,+4 Interactive visualization,+4 Statistical visualization
+Weaknesses,-2 Complex setup,-2 Basic interactivity,-2 Complex setup,-2 R dependency
+Best For,+4 Interactive web-based visualization,+5 Comprehensive plotting,+4 Interactive visualization,+4 Statistical visualization

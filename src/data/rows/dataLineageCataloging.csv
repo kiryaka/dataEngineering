@@ -1,0 +1,24 @@
+Feature,Apache Atlas,Collibra Data Lineage,DataLineage.io,Manta,Octopai
+Platform Type,+4 Open source data governance,+4 Enterprise data governance,+4 Enterprise data lineage,+4 Enterprise data lineage,+4 Enterprise data lineage
+Deployment Model,+3 On-premise + cloud,+4 Cloud + on-premise,+4 Cloud + on-premise,+4 Cloud + on-premise,+4 Cloud + on-premise
+License,+5 Apache 2.0 (free),-2 Proprietary (enterprise),-2 Proprietary (enterprise),-2 Proprietary (enterprise),-2 Proprietary (enterprise)
+Data Catalog,+4 Yes (comprehensive),+4 Yes (comprehensive),-2 No (lineage only),-2 No (lineage only),-2 No (lineage only)
+Data Lineage,+3 Yes (Hadoop ecosystem),+4 Yes (end-to-end),+4 Yes (end-to-end),+4 Yes (end-to-end),+4 Yes (end-to-end)
+Cost Model,+5 Free + infrastructure,-4 Very expensive (enterprise),-3 Expensive (enterprise),-3 Expensive (enterprise),-3 Expensive (enterprise)
+Data Sources,+3 Hadoop ecosystem,+4 Enterprise databases,+4 Enterprise databases,+4 Enterprise databases,+4 Enterprise databases
+Metadata Management,+4 Advanced (comprehensive),+4 Advanced (comprehensive),+2 Basic (lineage metadata),+2 Basic (lineage metadata),+2 Basic (lineage metadata)
+Search Capabilities,+4 Advanced (semantic search),+4 Advanced (semantic search),+2 Basic (lineage search),+2 Basic (lineage search),+2 Basic (lineage search)
+Collaboration,+4 Advanced (team features),+4 Advanced (team features),+2 Basic (lineage sharing),+2 Basic (lineage sharing),+2 Basic (lineage sharing)
+API Access,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs,+4 Comprehensive APIs
+Integration,+3 Hadoop ecosystem,+4 Enterprise systems,+4 Enterprise systems,+4 Enterprise systems,+4 Enterprise systems
+Security,+4 Enterprise security,+4 Enterprise security,+4 Enterprise security,+4 Enterprise security,+4 Enterprise security
+Compliance,+4 Enterprise compliance,+4 Enterprise compliance,+4 Enterprise compliance,+4 Enterprise compliance,+4 Enterprise compliance
+Scalability,+3 Good (Hadoop scaling),+4 Excellent (enterprise),+4 Excellent (enterprise),+4 Excellent (enterprise),+4 Excellent (enterprise)
+Performance,+3 Good (distributed),+4 Excellent (optimized),+4 Excellent (optimized),+4 Excellent (optimized),+4 Excellent (optimized)
+Learning Curve,-2 Steep (Hadoop),+2 Moderate (enterprise),+2 Moderate (enterprise),+2 Moderate (enterprise),+2 Moderate (enterprise)
+Documentation,+3 Good (comprehensive),+4 Excellent (enterprise),+4 Excellent (enterprise),+4 Excellent (enterprise),+4 Excellent (enterprise)
+Community Support,+3 Good (Apache community),+2 Limited (enterprise),+2 Limited (enterprise),+2 Limited (enterprise),+2 Limited (enterprise)
+Monitoring,+4 Advanced monitoring,+4 Advanced monitoring,+4 Advanced monitoring,+4 Advanced monitoring,+4 Advanced monitoring
+Strengths,+4 Open source comprehensive,+4 Comprehensive governance,+4 Advanced lineage,+4 Advanced lineage,+4 Advanced lineage
+Weaknesses,-2 Basic features,-4 Very expensive vendor lock-in,-3 Expensive vendor lock-in,-3 Expensive vendor lock-in,-3 Expensive vendor lock-in
+Best For,+4 Open source comprehensive,+4 Enterprise governance,+4 Enterprise lineage,+4 Enterprise lineage,+4 Enterprise lineage

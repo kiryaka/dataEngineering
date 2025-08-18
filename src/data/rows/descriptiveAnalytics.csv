@@ -1,0 +1,24 @@
+Feature,NumPy,Pandas,R (Base),SAS
+Platform Type,+3 Numerical computing library,+3 Data manipulation library,+4 Statistical programming,+4 Statistical software
+Deployment Model,+4 Python environment,+4 Python environment,+4 R environment,+2 Desktop application
+License,+5 BSD (free),+5 BSD (free),+5 GPL (free),-2 Proprietary (commercial)
+Programming Language,+4 Python,+4 Python,+4 R,+1 Proprietary
+Cost Model,+5 Free (open source),+5 Free (open source),+5 Free (open source),-3 Expensive (licensing)
+Statistical Functions,+2 Basic (numerical),+3 Good (data analysis),+4 Advanced (comprehensive),+4 Advanced (comprehensive)
+Data Manipulation,+2 Basic (arrays),+4 Advanced (DataFrames),+4 Advanced (data frames),+4 Advanced (datasets)
+Data Visualization,-2 No (numerical only),+3 Good (matplotlib),+4 Excellent (ggplot2),+4 Excellent (built-in)
+Performance,+4 Excellent (optimized),+3 Good (Python-based),+3 Good (R-based),+4 Excellent (optimized)
+Scalability,+2 Limited (single machine),+2 Limited (single machine),+2 Limited (single machine),+3 Good (enterprise)
+Data Types,+2 Numerical arrays,+3 Structured data,+3 Structured data,+3 Structured data
+Machine Learning,+2 Basic (numerical),+3 Good (scikit-learn),+4 Advanced (packages),+4 Advanced (built-in)
+API Access,+4 Python API,+4 Python API,+4 R API,+1 Limited (proprietary)
+Integration,+4 Python ecosystem,+4 Python ecosystem,+4 R ecosystem,+3 Enterprise systems
+Security,+2 Basic (Python),+2 Basic (Python),+2 Basic (R),+4 Enterprise security
+Compliance,+2 Basic compliance,+2 Basic compliance,+2 Basic compliance,+4 Enterprise compliance
+Learning Curve,+4 Easy (Python),+4 Easy (Python),+2 Moderate (R),-2 Steep (proprietary)
+Documentation,+4 Excellent (comprehensive),+4 Excellent (comprehensive),+3 Good (comprehensive),+4 Excellent (enterprise)
+Community Support,+4 Excellent (Python community),+4 Excellent (Python community),+4 Excellent (R community),+2 Limited (enterprise)
+Monitoring,+2 Basic (Python),+2 Basic (Python),+2 Basic (R),+4 Advanced (enterprise)
+Strengths,+4 Python integration numerical computing,+4 Python integration data manipulation,+4 R ecosystem statistical analysis,+4 Enterprise statistical analysis
+Weaknesses,-2 Limited statistical functions,-2 Limited statistical functions,-2 Steep learning curve,-3 Expensive vendor lock-in
+Best For,+4 Python numerical computing,+4 Python data manipulation,+4 R statistical analysis,+4 Enterprise statistical analysis
